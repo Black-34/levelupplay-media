@@ -89,3 +89,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - Bagger: YouTube https://www.youtube.com/watch?v=XW7c0qxCo8c (öffentlich ab 28.11. 18:00 MEZ), TikTok geplant 18:00 MEZ
 - Bestes Auto Kap. 2: YouTube https://www.youtube.com/watch?v=rZ2rTykcQo8 (öffentlich ab 28.11. 20:00 MEZ), TikTok geplant 20:00 MEZ
 - Figur Brian: YouTube https://www.youtube.com/watch?v=EYT_OzWBJXw (öffentlich ab 14.12. 13:15 MEZ)
+
+# 28.11. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Region Vice City (queue/33-region-vicecity) – "Vice City in GTA 6 🌃 Hier schläft das Neon nie (Region 1/6) #shorts" | 7f972ffd-514b-41d0-a6c8-0727224ea0ea | 84adae6a | 16.12. 13:15 MEZ |
