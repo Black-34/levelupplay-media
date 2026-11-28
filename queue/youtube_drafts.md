@@ -98,3 +98,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 28.11. – Nutzer hat "Ja" gesagt (alle offenen Entwürfe); Tageslimit erreicht
 - Veröffentlichung am 29.11. ab 09:05 MEZ: Vice City, Raul, Jason
 - Veröffentlichung am 30.11. ab 09:05 MEZ: Lucia, DreQuan, Real Dimez
+
+# 28.11. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Region Leonida Keys (queue/34-region-keys) – "Leonida Keys in GTA 6 🏝️ Paradies oder Versteck? (Region 2/6) #shorts" | 560653e3-0040-4001-ab5f-caaaec472170 | a9499147 | 17.12. 13:15 MEZ |
