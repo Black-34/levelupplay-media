@@ -94,3 +94,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Region Vice City (queue/33-region-vicecity) – "Vice City in GTA 6 🌃 Hier schläft das Neon nie (Region 1/6) #shorts" | 7f972ffd-514b-41d0-a6c8-0727224ea0ea | 84adae6a | 16.12. 13:15 MEZ |
+
+# 28.11. – Nutzer hat "Ja" gesagt (alle offenen Entwürfe); Tageslimit erreicht
+- Veröffentlichung am 29.11. ab 09:05 MEZ: Vice City, Raul, Jason
+- Veröffentlichung am 30.11. ab 09:05 MEZ: Lucia, DreQuan, Real Dimez
