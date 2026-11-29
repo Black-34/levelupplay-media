@@ -114,3 +114,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - Figur Raul: https://www.youtube.com/watch?v=HBEdgN9Iw3Y (öffentlich ab 10.12. 13:15 MEZ)
 - Figur Jason: https://www.youtube.com/watch?v=U64unt7ra2w (öffentlich ab 11.12. 13:15 MEZ)
 - Offen für 30.11.: Lucia, DreQuan, Real Dimez
+
+# 29.11. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Region Grassrivers (queue/35-region-grassrivers) – "Grassrivers in GTA 6 🐊 Schlimmer als Alligatoren? (Region 3/6) #shorts" | e7dc91c8-6a17-4aa7-a23d-6785b4fb2038 | b0281cf9 | 18.12. 13:15 MEZ |
