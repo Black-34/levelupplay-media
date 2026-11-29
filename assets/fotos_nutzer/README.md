@@ -16,3 +16,4 @@
 | ambrosia.webp | Ambrosia (Visit-Leonida-Bild) | Regionen-Serie |
 Karte Bigfoot: assets/maps/bigfoot_location.webp
 Karte Leonida komplett (vom Nutzer, 29.11.): assets/maps/leonida_karte_nutzer.jpg – Countys, Orte, 9 Fitnessstudio-Symbole in Vice City/Vice Beach; Version mit roten Fitnessstudios: assets/maps/leonida_karte_fitness_rot.jpg
+| koerper_jason_lucia.jpg | Jason & Lucia: normal / Muskeln / viel Fett (Körper-System) | Fitness-Reel (queue/34a) |

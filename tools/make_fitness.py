@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"{REPO}/queue/42-guide-fitness"
 TMP = OUT + "/_frames"; os.makedirs(TMP, exist_ok=True)
-W, H, FPS, DUR = 1080, 1920, 30, 14.5
+W, H, FPS, DUR = 1080, 1920, 30, 17.5
 FI = "/usr/share/fonts/opentype/inter/"
 def F(n, s): return ImageFont.truetype(FI + n, s)
 RED = (230, 25, 35); WHITE = (255, 255, 255)
@@ -18,7 +18,7 @@ GYMS = [(880,476),(876,539),(910,550),(749,556),(889,638),(919,636),(717,704),(7
 GYMS = [(x, y + OY) for x, y in GYMS]
 
 # Kamera-Keyframes: (Zeit, Mitte x, Mitte y in Welt-Koordinaten, Zoom)
-KF = [(0.0, 880, 560+OY, 3.0), (3.2, 895, 610+OY, 3.0), (6.0, 728, 690+OY, 2.8), (8.6, 540, 960, 1.0), (DUR, 540, 960, 1.0)]
+KF = [(0.0, 810, 615+OY, 2.7), (6.0, 810, 615+OY, 3.1), (8.6, 540, 960, 1.0), (DUR, 540, 960, 1.0)]
 def ease(t): return t*t*(3-2*t)
 def cam(t):
     for (t0,x0,y0,s0),(t1,x1,y1,s1) in zip(KF, KF[1:]):
@@ -58,6 +58,18 @@ col(560, "CARDIO", ["Laufband", "Fahrradergometer", "Boxsack", "Laufen", "Schwim
 d.text((W/2, 1130), "Laufen, Schwimmen, Rad & Kajak", font=F("Inter-Bold.otf", 44), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
 d.text((W/2, 1190), "auch draußen in Leonida", font=F("Inter-Bold.otf", 44), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
 
+# Körper-Tafel (Bild vom Nutzer: normal / Muskeln / viel Fett)
+body = Image.new("RGBA", (W, H), (10, 10, 14, 255)); d = ImageDraw.Draw(body)
+box(d, 150, "TRAINING VERÄNDERT", 74, WHITE, RED)
+box(d, 290, "JASON & LUCIA", 74, WHITE)
+bi = Image.open(f"{REPO}/assets/fotos_nutzer/koerper_jason_lucia.jpg").convert("RGB")
+bi = bi.resize((1040, int(bi.height * 1040 / bi.width)), Image.LANCZOS); body.paste(bi, (20, 460))
+ly = 460 + bi.height + 30
+for k, (lab, c) in enumerate([("NORMAL", WHITE), ("MUSKELN", RED), ("VIEL ESSEN", (255, 200, 60))]):
+    d.text((20 + 1040*(k+0.5)/3, ly), lab, font=F("Inter-Black.otf", 52), fill=c, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
+d.text((W/2, H-60), "Fan content · not affiliated with Rockstar Games", font=F("Inter-Regular.otf", 26), fill=(255,255,255,170), anchor="mm")
+logo2 = logo.copy(); body.alpha_composite(logo2, (W-logo2.width-36, H-logo2.height-110))
+
 def fade(img, a):
     if a >= 1: return img
     r = img.copy(); r.putalpha(r.getchannel("A").point(lambda v: int(v*a))); return r
@@ -76,9 +88,10 @@ for i in range(N):
         r = (9 + 13 * p) * max(s, 1.2)
         d.ellipse((sx-r, sy-r, sx+r, sy+r), outline=RED + (int(255*(1-p)),), width=max(3, int(2.2*s)))
     if t < 3.4: fr.alpha_composite(fade(hook, min(1, (3.4 - t) / 0.3)))
-    if 8.6 < t < 12.0: fr.alpha_composite(fade(train, min(1, (t - 8.6) / 0.3, (12.0 - t) / 0.3)))
-    if t > 11.8: fr.alpha_composite(fade(end, min(1, (t - 11.8) / 0.4)))
     fr.alpha_composite(wm)
+    if 8.6 < t < 11.9: fr.alpha_composite(fade(body, min(1, (t - 8.6) / 0.3, (11.9 - t) / 0.3)))
+    if 11.6 < t < 15.0: fr.alpha_composite(fade(train, min(1, (t - 11.6) / 0.3, (15.0 - t) / 0.3)))
+    if t > 14.8: fr.alpha_composite(fade(end, min(1, (t - 14.8) / 0.4)))
     fr.convert("RGB").save(f"{TMP}/{i:04d}.jpg", quality=92)
 
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{TMP}/%04d.jpg",
