@@ -123,3 +123,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 29.11. (Mittag) – Nutzer hat "Ja" gesagt zu: Grassrivers, Fitness-Guide, Leonida Keys
 - Veröffentlichen schlug fehl: Tageslimit (3/Tag) am 29.11. erreicht. Am 30.11. sind schon Lucia, DreQuan, Real Dimez dran.
 - Veröffentlichung am 01.12. ab 09:05 MEZ (nach Mitternacht Pacific): Fitness-Guide (999cca38…, f0c1a15f), Leonida Keys (560653e3…, a9499147), Grassrivers (e7dc91c8…, b0281cf9)
+
+# 29.11. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Region Port Gellhorn (queue/36-region-portgellhorn) – "Port Gellhorn in GTA 6 💸 Halt deinen Geldbeutel fest! (Region 4/6) #shorts" | dd910825-bff0-46ee-bbe6-cb4974c6563d | 2988b8d6 | 19.12. 13:15 MEZ |
