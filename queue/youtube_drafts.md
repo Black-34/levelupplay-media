@@ -128,3 +128,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Region Port Gellhorn (queue/36-region-portgellhorn) – "Port Gellhorn in GTA 6 💸 Halt deinen Geldbeutel fest! (Region 4/6) #shorts" | dd910825-bff0-46ee-bbe6-cb4974c6563d | 2988b8d6 | 19.12. 13:15 MEZ |
+
+# 29.11. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Region Ambrosia (queue/37-region-ambrosia) – "Ambrosia in GTA 6 🏍️ Hier regieren die Biker! (Region 5/6) #shorts" | 0b7aa787-7937-4dfa-956a-03654bff11d0 | 086f1680 | 20.12. 13:15 MEZ |
