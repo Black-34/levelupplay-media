@@ -108,3 +108,9 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fitness-Guide (queue/34a-guide-fitness) – "GTA 6: Alle 9 Fitnessstudios auf einer Karte 💪 #shorts" | 999cca38-8943-473c-87c9-f2194827738c | f0c1a15f | 30.11. 13:15 MEZ |
+
+# 29.11. – veröffentlicht (Freigabe vom 28.11.)
+- Region Vice City: https://www.youtube.com/watch?v=3bknD5EUfUo (öffentlich ab 16.12. 13:15 MEZ)
+- Figur Raul: https://www.youtube.com/watch?v=HBEdgN9Iw3Y (öffentlich ab 10.12. 13:15 MEZ)
+- Figur Jason: https://www.youtube.com/watch?v=U64unt7ra2w (öffentlich ab 11.12. 13:15 MEZ)
+- Offen für 30.11.: Lucia, DreQuan, Real Dimez
