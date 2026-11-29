@@ -1,0 +1,129 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.6,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "5 GTA 6 FACTS",
+     96,
+     "w"
+    ],
+    [
+     "#1 Lucia: first female",
+     60,
+     "b"
+    ],
+    [
+     "lead in GTA history",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.2,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "y": 1200,
+   "lines": [
+    [
+     "#2 INSTANT SWITCH",
+     88,
+     "w"
+    ],
+    [
+     "same car = no loading",
+     56,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7.2,
+   "img": "assets/fotos_nutzer/stadt_nacht_sturm.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "y": 1200,
+   "lines": [
+    [
+     "#3 HURRICANES",
+     96,
+     "w"
+    ],
+    [
+     "& rainbows \u2013 new weather",
+     56,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 7.2,
+   "end": 9.6,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.55,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "y": 1200,
+   "lines": [
+    [
+     "#4 FRIDGE SYSTEM",
+     88,
+     "w"
+    ],
+    [
+     "cut: too realistic!",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 9.6,
+   "end": 12.0,
+   "img": "assets/fotos_nutzer/koerper_jason_lucia.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "y": 170,
+   "lines": [
+    [
+     "#5 YOUR BODY",
+     96,
+     "w"
+    ],
+    [
+     "changes with food & gym",
+     56,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 9.6,
+  "question": "Which fact surprised you?",
+  "y": 430
+ }
+}

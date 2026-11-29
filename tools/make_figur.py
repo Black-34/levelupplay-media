@@ -38,9 +38,10 @@ for n in range(N):
         y+=sz+44
     if t>=endc["start"]:
         a=ease((t-endc["start"]-0.3)/0.3)
-        d.rounded_rectangle((80,1180,W-80,1420),30,fill=(0,0,0,int(200*a)),outline=COL["v"]+(int(255*a),),width=5)
-        d.text((W/2,1230),endc["question"],font=BLK(58),fill=(255,255,255,int(255*a)),anchor="ma")
-        d.text((W/2,1330),"@levelupplay2026 on YouTube, TikTok & Instagram",font=BOLD(32),fill=COL["b"]+(int(255*a),),anchor="ma")
+        ey=endc.get("y",1180)
+        d.rounded_rectangle((80,ey,W-80,ey+240),30,fill=(0,0,0,int(200*a)),outline=COL["v"]+(int(255*a),),width=5)
+        d.text((W/2,ey+50),endc["question"],font=BLK(58),fill=(255,255,255,int(255*a)),anchor="ma")
+        d.text((W/2,ey+150),"@levelupplay2026 on YouTube, TikTok & Instagram",font=BOLD(32),fill=COL["b"]+(int(255*a),),anchor="ma")
     d.text((W/2,H-60),"Fan content · not affiliated with Rockstar Games",font=REG(28),fill=(255,255,255,170),anchor="mm")
     im.paste(WM,(W-60-110,H-60-150-120),WM)
     im.save(f"{fr}/{n:04d}.jpg",quality=88)
