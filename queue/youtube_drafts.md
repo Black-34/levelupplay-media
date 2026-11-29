@@ -119,3 +119,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Region Grassrivers (queue/35-region-grassrivers) – "Grassrivers in GTA 6 🐊 Schlimmer als Alligatoren? (Region 3/6) #shorts" | e7dc91c8-6a17-4aa7-a23d-6785b4fb2038 | b0281cf9 | 18.12. 13:15 MEZ |
+
+# 29.11. (Mittag) – Nutzer hat "Ja" gesagt zu: Grassrivers, Fitness-Guide, Leonida Keys
+- Veröffentlichen schlug fehl: Tageslimit (3/Tag) am 29.11. erreicht. Am 30.11. sind schon Lucia, DreQuan, Real Dimez dran.
+- Veröffentlichung am 01.12. ab 09:05 MEZ (nach Mitternacht Pacific): Fitness-Guide (999cca38…, f0c1a15f), Leonida Keys (560653e3…, a9499147), Grassrivers (e7dc91c8…, b0281cf9)
