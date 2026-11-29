@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"{REPO}/queue/42-guide-fitness"
 TMP = OUT + "/_frames"; os.makedirs(TMP, exist_ok=True)
-W, H, FPS, DUR = 1080, 1920, 30, 11.5
+W, H, FPS, DUR = 1080, 1920, 30, 14.5
 FI = "/usr/share/fonts/opentype/inter/"
 def F(n, s): return ImageFont.truetype(FI + n, s)
 RED = (230, 25, 35); WHITE = (255, 255, 255)
@@ -44,6 +44,20 @@ wm = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(wm)
 logo = Image.open(f"{REPO}/assets/brand/watermark.png").convert("RGBA"); logo.thumbnail((170, 170)); wm.alpha_composite(logo, (W-logo.width-36, 1420))
 d.text((W/2, H-60), "Fan content · not affiliated with Rockstar Games", font=F("Inter-Regular.otf", 26), fill=(255,255,255,170), anchor="mm")
 
+# Trainings-Tafel (Liste vom Nutzer)
+train = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(train)
+d.rectangle((0, 0, W, H), fill=(0, 0, 0, 215))
+box(d, 150, "WAS KANNST DU TRAINIEREN?", 56, WHITE, RED)
+def col(x, title, items, y=330):
+    d.rounded_rectangle((x, y, x+470, y+110+len(items)*82), 28, fill=(15,15,20,255), outline=RED, width=5)
+    d.text((x+235, y+28), title, font=F("Inter-Black.otf", 60), fill=RED, anchor="ma")
+    for k, it in enumerate(items):
+        d.text((x+40, y+125+k*82), it, font=F("Inter-Bold.otf", 46), fill=WHITE)
+col(50, "KRAFT", ["Krafttraining", "Klimmzüge", "Bankdrücken", "Kreuzheben", "Kniebeugen", "Kettlebell-Swings"])
+col(560, "CARDIO", ["Laufband", "Fahrradergometer", "Boxsack", "Laufen", "Schwimmen", "Radfahren", "Kajakfahren"])
+d.text((W/2, 1130), "Laufen, Schwimmen, Rad & Kajak", font=F("Inter-Bold.otf", 44), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
+d.text((W/2, 1190), "auch draußen in Leonida", font=F("Inter-Bold.otf", 44), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
+
 def fade(img, a):
     if a >= 1: return img
     r = img.copy(); r.putalpha(r.getchannel("A").point(lambda v: int(v*a))); return r
@@ -62,7 +76,8 @@ for i in range(N):
         r = (9 + 13 * p) * max(s, 1.2)
         d.ellipse((sx-r, sy-r, sx+r, sy+r), outline=RED + (int(255*(1-p)),), width=max(3, int(2.2*s)))
     if t < 3.4: fr.alpha_composite(fade(hook, min(1, (3.4 - t) / 0.3)))
-    if t > 8.4: fr.alpha_composite(fade(end, min(1, (t - 8.4) / 0.4)))
+    if 8.6 < t < 12.0: fr.alpha_composite(fade(train, min(1, (t - 8.6) / 0.3, (12.0 - t) / 0.3)))
+    if t > 11.8: fr.alpha_composite(fade(end, min(1, (t - 11.8) / 0.4)))
     fr.alpha_composite(wm)
     fr.convert("RGB").save(f"{TMP}/{i:04d}.jpg", quality=92)
 
