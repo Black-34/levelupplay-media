@@ -103,3 +103,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Region Leonida Keys (queue/34-region-keys) – "Leonida Keys in GTA 6 🏝️ Paradies oder Versteck? (Region 2/6) #shorts" | 560653e3-0040-4001-ab5f-caaaec472170 | a9499147 | 17.12. 13:15 MEZ |
+
+# 29.11. – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fitness-Guide (queue/34a-guide-fitness) – "GTA 6: Alle 9 Fitnessstudios auf einer Karte 💪 #shorts" | 999cca38-8943-473c-87c9-f2194827738c | f0c1a15f | 30.11. 13:15 MEZ |
