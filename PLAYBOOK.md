@@ -94,6 +94,7 @@ Bei YouTube die Links mit https:// schreiben (dort klickbar). Im Reel-Abspann/le
 - Länge 7-12 s, Ende geht nahtlos in den Anfang über (Loop).
 - Radio-Reels: ersten Song + Szene sofort zeigen, keinen Vorspann.
 - Jede Woche testen: 2 Hook-Varianten desselben Clips (eine als Trial Reel).
+- Figuren zuerst (ab 29.11., mit Nutzer abgestimmt): Gibt es ein starkes Bild mit Figuren (Gesichter, Vorher/Nachher, Action), kommt es in Sekunde 0, Karte/Grafik/Liste erst danach. Text nur unter oder über dem Bild, nie aufs Gesicht. Beispiel: queue/34a-guide-fitness. Gilt nur, wenn das Bild zum Thema passt – kein Köder ohne Bezug.
 
 ## Sprachen (ab 22.11., Wunsch des Nutzers)
 - Text IM Video/Bild: Englisch (versteht das größte Publikum), kurz.
