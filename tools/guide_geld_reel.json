@@ -1,0 +1,7 @@
+{"scenes":[
+ {"start":0,"end":2.4,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.12],"y":1250,"lines":[["$205,000",120,"w"],["IN 5 MINUTES?",80,"b"]]},
+ {"start":2.4,"end":4.8,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.1,1.0],"y":1250,"lines":[["CHAPTER 2",60,"g"],["STEAL CARS",100,"w"],["no tracker = sell to Moses",50,"g"]]},
+ {"start":4.8,"end":7.2,"img":"assets/rockstar/shots/gta6_05_desktop.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1250,"lines":[["CHAPTER 3",60,"g"],["JEWELERS",104,"b"],["about $10k-25k",56,"g"]]},
+ {"start":7.2,"end":9.6,"img":"assets/rockstar/shots/gta6_20_desktop.jpg","focus":0.5,"zoom":[1.1,1.0],"y":1250,"lines":[["SUPERCARS",104,"w"],["on request: $30k+",60,"b"]]},
+ {"start":9.6,"end":12.0,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.06],"y":150,"lines":[["CHAPTER 4",60,"g"],["BANK VAULTS",100,"b"],["up to ~$205,000",56,"g"]]}
+],"end_card":{"start":9.6,"question":"Which chapter are you in?"}}
