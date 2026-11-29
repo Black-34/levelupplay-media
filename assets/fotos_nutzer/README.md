@@ -15,3 +15,4 @@
 | stadt_nacht_sturm.webp | Stadt bei Nacht im Sturm | |
 | ambrosia.webp | Ambrosia (Visit-Leonida-Bild) | Regionen-Serie |
 Karte Bigfoot: assets/maps/bigfoot_location.webp
+Karte Leonida komplett (vom Nutzer, 29.11.): assets/maps/leonida_karte_nutzer.jpg – Countys, Orte, Symbole in Vice City/Vice Beach
