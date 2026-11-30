@@ -133,3 +133,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Region Ambrosia (queue/37-region-ambrosia) – "Ambrosia in GTA 6 🏍️ Hier regieren die Biker! (Region 5/6) #shorts" | 0b7aa787-7937-4dfa-956a-03654bff11d0 | 086f1680 | 20.12. 13:15 MEZ |
+
+# 30.11. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Umfrage Figuren (queue/38-umfrage-figuren) – "Wer ist dein GTA 6 Liebling? 🔥 Nur einer gewinnt! #shorts" | 228f6a1e-77a8-4284-b2e7-36cc53740be8 | d71f46a4 | 21.12. 13:15 MEZ |
