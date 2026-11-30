@@ -139,3 +139,6 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Umfrage Figuren (queue/38-umfrage-figuren) – "Wer ist dein GTA 6 Liebling? 🔥 Nur einer gewinnt! #shorts" | 228f6a1e-77a8-4284-b2e7-36cc53740be8 | d71f46a4 | 21.12. 13:15 MEZ |
 - Figur Real Dimez: YouTube https://www.youtube.com/watch?v=L7oV7rVdYrI (Freigabe 28.11., hochgeladen 30.11. wegen Tageslimit; öffentlich ab 15.12. 13:15 MEZ)
+- Figur Lucia: YouTube https://www.youtube.com/watch?v=RjI2wdBXEZI (Freigabe 28.11., hochgeladen 30.11.; öffentlich ab 12.12. 13:15 MEZ)
+- Figur DreQuan: YouTube https://www.youtube.com/watch?v=sw8JfRSJ2go (Freigabe 28.11., hochgeladen 30.11.; öffentlich ab 13.12. 13:15 MEZ)
+- Tageslimit 30.11. damit erreicht (3/3).
