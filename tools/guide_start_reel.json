@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "DO THIS FIRST",
+     96,
+     "w"
+    ],
+    [
+     "in GTA 6",
+     72,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.45,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 HIDE YOUR CASH",
+     80,
+     "w"
+    ],
+    [
+     "under Jason's floorboards",
+     54,
+     "b"
+    ],
+    [
+     "safe if you die or get busted",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 GET A SUPPRESSOR",
+     76,
+     "w"
+    ],
+    [
+     "Ammu-Nation, Key Lento",
+     54,
+     "b"
+    ],
+    [
+     "cheap from the start",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 FINISH THE KEYS",
+     80,
+     "w"
+    ],
+    [
+     "fishing, diving, side jobs",
+     52,
+     "b"
+    ],
+    [
+     "later it's a 10 min drive",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 BUY A GARAGE",
+     84,
+     "w"
+    ],
+    [
+     "after you leave Key Lento",
+     52,
+     "b"
+    ],
+    [
+     "free car storage",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "#5 DON'T GRIND CASH",
+     76,
+     "w"
+    ],
+    [
+     "early money won't last",
+     52,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which tip did you need?",
+  "y": 430
+ }
+}

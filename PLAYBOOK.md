@@ -66,7 +66,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [ ] Die schnellsten Autos (Top 10)
 - [ ] In welchen Autos kann man Sachen lagern (Kofferraum, Ersatz-Outfit, Waffen)
 - [ ] Outfit-Tipps (Tarnung, Heat senken, beste Looks)
-- [ ] Erste 10 Dinge, die du tun solltest
+- [x] Erste Dinge, die du tun solltest (queue/47, 5 Tipps)
 - [ ] Geheime Geld-Verstecke (nur belegte, ohne Story-Spoiler)
 - [ ] Beste Waffen und wo man sie bekommt
 - [ ] Fehler, die Anfänger machen
