@@ -138,3 +138,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Umfrage Figuren (queue/38-umfrage-figuren) – "Wer ist dein GTA 6 Liebling? 🔥 Nur einer gewinnt! #shorts" | 228f6a1e-77a8-4284-b2e7-36cc53740be8 | d71f46a4 | 21.12. 13:15 MEZ |
+- Figur Real Dimez: YouTube https://www.youtube.com/watch?v=L7oV7rVdYrI (Freigabe 28.11., hochgeladen 30.11. wegen Tageslimit; öffentlich ab 15.12. 13:15 MEZ)
