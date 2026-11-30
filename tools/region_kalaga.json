@@ -1,0 +1,123 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "img": "assets/regions/kalaga_map_north.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "lines": [
+    [
+     "GTA 6's",
+     70,
+     "w"
+    ],
+    [
+     "WILDEST REGION?",
+     96,
+     "b"
+    ]
+   ],
+   "y": 150
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "img": "assets/regions/kalaga_map_full.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "lines": [
+    [
+     "REGION 6/6",
+     60,
+     "g"
+    ],
+    [
+     "MOUNT KALAGA",
+     104,
+     "w"
+    ]
+   ],
+   "y": 150
+  },
+  {
+   "start": 4.8,
+   "end": 7.2,
+   "img": "assets/regions/kalaga_map_north.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "lines": [
+    [
+     "HUNTING \u00b7 FISHING",
+     76,
+     "w"
+    ],
+    [
+     "OFFROAD TRAILS",
+     88,
+     "b"
+    ]
+   ],
+   "y": 150
+  },
+  {
+   "start": 7.2,
+   "end": 9.6,
+   "img": "assets/regions/kalaga_map_north.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "lines": [
+    [
+     "pumas, deer & foxes",
+     56,
+     "g"
+    ],
+    [
+     "REAL WILDERNESS",
+     88,
+     "b"
+    ]
+   ],
+   "y": 150
+  },
+  {
+   "start": 9.6,
+   "end": 12.0,
+   "img": "assets/regions/kalaga_map_full.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "lines": [
+    [
+     "hillbilly mystics &",
+     56,
+     "g"
+    ],
+    [
+     "PARANOID RADICALS",
+     80,
+     "v"
+    ]
+   ],
+   "y": 150
+  }
+ ],
+ "end_card": {
+  "start": 9.6,
+  "question": "Hunting or offroad racing?"
+ }
+}
