@@ -147,3 +147,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Umfrage Radio (queue/39-umfrage-radio) – "Bester GTA 6 Radiosender? 📻 Stimm jetzt ab! #shorts" | ac354996-f27a-4fb6-b36a-26cbcb83eb85 | 0fb0eb6c | 22.12. 13:15 MEZ |
+
+# 30.11. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fakten Teil 1 (queue/42-fakten-01) – "5 GTA 6 Fakten, die kaum jemand kennt 🤯 Nummer 4 ist verrückt! #shorts" | 4b1658fb-6950-4ec7-b92d-9d85d38b5968 | a9145520 | 23.12. 13:15 MEZ |
