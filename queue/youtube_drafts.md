@@ -152,3 +152,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fakten Teil 1 (queue/42-fakten-01) – "5 GTA 6 Fakten, die kaum jemand kennt 🤯 Nummer 4 ist verrückt! #shorts" | 4b1658fb-6950-4ec7-b92d-9d85d38b5968 | a9145520 | 23.12. 13:15 MEZ |
+
+# 30.11. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fakten Teil 2 (queue/43-fakten-02) – "5 GTA 6 Fakten, die kaum jemand kennt – Teil 2 🤯 #shorts" | 4992e1b5-7987-4d10-8827-47cb06a1dd66 | 615f6013 | 24.12. 13:15 MEZ |
