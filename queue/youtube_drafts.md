@@ -142,3 +142,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - Figur Lucia: YouTube https://www.youtube.com/watch?v=RjI2wdBXEZI (Freigabe 28.11., hochgeladen 30.11.; öffentlich ab 12.12. 13:15 MEZ)
 - Figur DreQuan: YouTube https://www.youtube.com/watch?v=sw8JfRSJ2go (Freigabe 28.11., hochgeladen 30.11.; öffentlich ab 13.12. 13:15 MEZ)
 - Tageslimit 30.11. damit erreicht (3/3).
+
+# 30.11. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Umfrage Radio (queue/39-umfrage-radio) – "Bester GTA 6 Radiosender? 📻 Stimm jetzt ab! #shorts" | ac354996-f27a-4fb6-b36a-26cbcb83eb85 | 0fb0eb6c | 22.12. 13:15 MEZ |
