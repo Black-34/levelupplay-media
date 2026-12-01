@@ -162,3 +162,9 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Geld Reel (queue/44-guide-geld-reel) – "GTA 6: So wirst du schnell reich 💰 205.000 $ Banktresor! #shorts" | d7daad31-57b6-46ad-a37a-364dc52fc197 | 78734102 | 25.12. 13:15 MEZ |
+
+# 01.12. – veröffentlicht (Freigabe vom 29.11.)
+- Fitness-Guide: https://www.youtube.com/watch?v=I1AAvpSLuZY (alter Termin 30.11. war vorbei → neu 01.12. 13:15 MEZ)
+- Region Leonida Keys: https://www.youtube.com/watch?v=eHqysgtSN7M (ohne gespeicherten Termin → sofort)
+- Region Grassrivers: https://www.youtube.com/watch?v=zcR3uP3liVQ (ohne gespeicherten Termin → sofort)
+- Tageslimit 01.12. damit erreicht (3/3).
