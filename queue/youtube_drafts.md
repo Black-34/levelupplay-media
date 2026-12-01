@@ -178,3 +178,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Region Mount Kalaga (queue/46-region-kalaga) – "Mount Kalaga in GTA 6: Die wildeste Region? 🏔️ Jagen, Angeln, Offroad #shorts" | 3f05a7f9-7678-4cb9-8a88-b1b6040b9ae0 | 83cf26dc | 27.12. 13:15 MEZ |
+
+# 01.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Start Reel (queue/47-guide-start-reel) – "Neu in GTA 6? Mach DAS zuerst 👇 5 Tipps für den Start #shorts" | f83f32e0-5064-4ea0-8c0f-742e1d27b18d | f951fd8c | 28.12. 13:15 MEZ |
