@@ -63,13 +63,13 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [ ] Wo kann man was ausrauben – Karte mit Überfall-Orten (eigene Karte zeichnen, keine Rockstar-Karte kopieren)
 - [ ] Wo kauft man Masken / Kleidung für Überfälle
 - [x] Alle Fitnessstudios auf der Karte (queue/34a, Karte vom Nutzer)
-- [ ] Die schnellsten Autos (Top 10)
+- [x] Die schnellsten Autos (queue/51, Top 5 nach Speed-Wert)
 - [x] In welchen Autos kann man Sachen lagern (queue/49 Kofferraum, queue/50 Loadout)
 - [ ] Outfit-Tipps (Tarnung, Heat senken, beste Looks)
 - [x] Erste Dinge, die du tun solltest (queue/47, 5 Tipps)
 - [ ] Geheime Geld-Verstecke (nur belegte, ohne Story-Spoiler)
 - [ ] Beste Waffen und wo man sie bekommt
-- [ ] Fehler, die Anfänger machen
+- [x] Fehler, die Anfänger machen (queue/52)
 - [x] Angeln: Grundlagen (queue/07a) und Köder je Fisch (queue/07b) – Recherche in assets/research_angeln.md
 - [ ] Angeln weiter (Idee vom Nutzer): Reels je Gewässer/Region mit eigener Karte ("Diese 5 Fische fängst du am Steg"), Cal-Aufgabe Parrotfish > 2 lbs, Candy-Cane-Köder finden, Angel-Trophäen; YouTube-Video "Alle 35 Fische" sobald eigenes PS5-Gameplay (assets/gameplay/) da ist
 Keine Story-Spoiler (Ende, Wendungen, wer stirbt).

@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "FASTEST CAR IN GTA 6?",
+     84,
+     "w"
+    ],
+    [
+     "Top 5 by speed stat",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#5 THRAX",
+     88,
+     "w"
+    ],
+    [
+     "Speed 8.7",
+     56,
+     "b"
+    ],
+    [
+     "trailer, Boone Speedway",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 HONEYCOMB EMERUS",
+     72,
+     "w"
+    ],
+    [
+     "Speed 8.9",
+     56,
+     "b"
+    ],
+    [
+     "Dolos Car Rental, Crosstown",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_19_Brian_Heder_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 BLACK WIDOW EMERUS",
+     68,
+     "w"
+    ],
+    [
+     "Speed 8.9",
+     56,
+     "b"
+    ],
+    [
+     "container, Port Vice City",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 SEASPRAY EMERUS",
+     74,
+     "w"
+    ],
+    [
+     "Speed 8.9",
+     56,
+     "b"
+    ],
+    [
+     "garage in Capri",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 NODE'S THRAX",
+     80,
+     "w"
+    ],
+    [
+     "Speed 9.2 - the king",
+     56,
+     "b"
+    ],
+    [
+     "mansion, Starfish Island",
+     48,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one do you drive?",
+  "y": 430
+ }
+}
