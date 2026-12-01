@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "NO MORE ARSENAL",
+     84,
+     "w"
+    ],
+    [
+     "GTA 6 loadout rules",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "2 PISTOLS + 2 RIFLES",
+     72,
+     "w"
+    ],
+    [
+     "+ 1 melee + explosives",
+     52,
+     "b"
+    ],
+    [
+     "that's your max",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "NO SLOT UPGRADES",
+     80,
+     "w"
+    ],
+    [
+     "you can't add more",
+     52,
+     "b"
+    ],
+    [
+     "weapon slots",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "COLOR CODES",
+     84,
+     "w"
+    ],
+    [
+     "blue = owned \u00b7 gold = unique",
+     50,
+     "b"
+    ],
+    [
+     "white = stolen",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "STOLEN GUNS STAY",
+     80,
+     "w"
+    ],
+    [
+     "only in the trunk",
+     52,
+     "b"
+    ],
+    [
+     "you put them in",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "RIFLE ON YOUR BACK",
+     76,
+     "w"
+    ],
+    [
+     "scares civilians",
+     52,
+     "b"
+    ],
+    [
+     "stow it before crowds",
+     52,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Pistol or rifle main?",
+  "y": 430
+ }
+}

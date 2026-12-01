@@ -64,7 +64,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [ ] Wo kauft man Masken / Kleidung für Überfälle
 - [x] Alle Fitnessstudios auf der Karte (queue/34a, Karte vom Nutzer)
 - [ ] Die schnellsten Autos (Top 10)
-- [ ] In welchen Autos kann man Sachen lagern (Kofferraum, Ersatz-Outfit, Waffen)
+- [x] In welchen Autos kann man Sachen lagern (queue/49 Kofferraum, queue/50 Loadout)
 - [ ] Outfit-Tipps (Tarnung, Heat senken, beste Looks)
 - [x] Erste Dinge, die du tun solltest (queue/47, 5 Tipps)
 - [ ] Geheime Geld-Verstecke (nur belegte, ohne Story-Spoiler)

@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "YOUR TRUNK IS OP",
+     84,
+     "w"
+    ],
+    [
+     "5 tricks most miss",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 MOBILE ARMORY",
+     80,
+     "w"
+    ],
+    [
+     "swap weapons at the",
+     52,
+     "b"
+    ],
+    [
+     "personal car trunk",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 STASH 5 OUTFITS",
+     76,
+     "w"
+    ],
+    [
+     "stored in your trunk",
+     52,
+     "b"
+    ],
+    [
+     "change on the go",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 LOSE THE COPS",
+     80,
+     "w"
+    ],
+    [
+     "full outfit swap clears",
+     52,
+     "b"
+    ],
+    [
+     "your clothing description",
+     50,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 STOLEN CAR?",
+     84,
+     "w"
+    ],
+    [
+     "transport only",
+     52,
+     "b"
+    ],
+    [
+     "busted = items gone",
+     52,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "#5 AMMO PACKS",
+     84,
+     "w"
+    ],
+    [
+     "bought packs go",
+     52,
+     "b"
+    ],
+    [
+     "straight to your trunk",
+     52,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Did you know #3?",
+  "y": 430
+ }
+}
