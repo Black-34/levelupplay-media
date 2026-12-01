@@ -173,3 +173,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Angeln Reel (queue/45-guide-angeln-reel) – "35 Fische in GTA 6 🎣 So startest du mit dem Angeln #shorts" | f7a0217a-3b86-41ff-845e-d35f3b588646 | 8be340e1 | 26.12. 13:15 MEZ |
+
+# 01.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Region Mount Kalaga (queue/46-region-kalaga) – "Mount Kalaga in GTA 6: Die wildeste Region? 🏔️ Jagen, Angeln, Offroad #shorts" | 3f05a7f9-7678-4cb9-8a88-b1b6040b9ae0 | 83cf26dc | 27.12. 13:15 MEZ |
