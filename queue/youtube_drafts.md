@@ -157,3 +157,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fakten Teil 2 (queue/43-fakten-02) – "5 GTA 6 Fakten, die kaum jemand kennt – Teil 2 🤯 #shorts" | 4992e1b5-7987-4d10-8827-47cb06a1dd66 | 615f6013 | 24.12. 13:15 MEZ |
+
+# 01.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Geld Reel (queue/44-guide-geld-reel) – "GTA 6: So wirst du schnell reich 💰 205.000 $ Banktresor! #shorts" | d7daad31-57b6-46ad-a37a-364dc52fc197 | 78734102 | 25.12. 13:15 MEZ |
