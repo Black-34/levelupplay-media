@@ -168,3 +168,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - Region Leonida Keys: https://www.youtube.com/watch?v=eHqysgtSN7M (ohne gespeicherten Termin → sofort)
 - Region Grassrivers: https://www.youtube.com/watch?v=zcR3uP3liVQ (ohne gespeicherten Termin → sofort)
 - Tageslimit 01.12. damit erreicht (3/3).
+
+# 01.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Angeln Reel (queue/45-guide-angeln-reel) – "35 Fische in GTA 6 🎣 So startest du mit dem Angeln #shorts" | f7a0217a-3b86-41ff-845e-d35f3b588646 | 8be340e1 | 26.12. 13:15 MEZ |
