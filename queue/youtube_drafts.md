@@ -183,3 +183,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Start Reel (queue/47-guide-start-reel) – "Neu in GTA 6? Mach DAS zuerst 👇 5 Tipps für den Start #shorts" | f83f32e0-5064-4ea0-8c0f-742e1d27b18d | f951fd8c | 28.12. 13:15 MEZ |
+
+# 02.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fakten Teil 3 (queue/48-fakten-03) – "5 versteckte GTA 6 Mechaniken, die fast jeder übersieht 🤯 Teil 3 #shorts" | dfbdc97c-dee7-45ce-b7df-73fec295c079 | 6abbd8f2 | 29.12. 13:15 MEZ |
