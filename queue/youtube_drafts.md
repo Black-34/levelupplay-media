@@ -193,3 +193,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Kofferraum (queue/49-guide-kofferraum-reel) – "Dein Kofferraum ist OP 🚗 5 GTA 6 Tricks, die fast jeder übersieht #shorts" | 7b2f8f5c-fc6c-4757-b809-9731b4178f8d | 8477e9a8 | 30.12. 13:15 MEZ |
+
+# 02.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Loadout (queue/50-guide-loadout-reel) – "Kein endloses Waffenrad mehr 🔫 Die Loadout-Regeln in GTA 6 #shorts" | 3917c868-dcb3-45c7-89ed-2ab43c30653a | 3b24e65f | 31.12. 13:15 MEZ |
