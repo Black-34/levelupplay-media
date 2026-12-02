@@ -188,3 +188,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fakten Teil 3 (queue/48-fakten-03) – "5 versteckte GTA 6 Mechaniken, die fast jeder übersieht 🤯 Teil 3 #shorts" | dfbdc97c-dee7-45ce-b7df-73fec295c079 | 6abbd8f2 | 29.12. 13:15 MEZ |
+
+# 02.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Kofferraum (queue/49-guide-kofferraum-reel) – "Dein Kofferraum ist OP 🚗 5 GTA 6 Tricks, die fast jeder übersieht #shorts" | 7b2f8f5c-fc6c-4757-b809-9731b4178f8d | 8477e9a8 | 30.12. 13:15 MEZ |
