@@ -198,3 +198,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Loadout (queue/50-guide-loadout-reel) – "Kein endloses Waffenrad mehr 🔫 Die Loadout-Regeln in GTA 6 #shorts" | 3917c868-dcb3-45c7-89ed-2ab43c30653a | 3b24e65f | 31.12. 13:15 MEZ |
+
+# 02.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Autos (queue/51-guide-autos-reel) – "Das schnellste Auto in GTA 6? 🏎️ Top 5 nach Speed-Wert + Fundorte #shorts" | 8647266f-0f6a-4ffe-86c1-e55c394c1048 | 99e9f47c | 01.01. 13:15 MEZ |
