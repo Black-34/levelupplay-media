@@ -1,0 +1,144 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "FREE LEGENDARY GUNS",
+     80,
+     "w"
+    ],
+    [
+     "4 spots in GTA 6",
+     64,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "COCKROACH XTREME 556",
+     72,
+     "w"
+    ],
+    [
+     "assault rifle",
+     52,
+     "b"
+    ],
+    [
+     "garage behind toilet paper",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CHROMIUM W-10",
+     80,
+     "w"
+    ],
+    [
+     "chrome micro SMG",
+     52,
+     "b"
+    ],
+    [
+     "La Perle Trap House",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_15_DreQuan_Priest_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "STONER K17 MCD",
+     80,
+     "w"
+    ],
+    [
+     "pistol",
+     52,
+     "b"
+    ],
+    [
+     "motel room 115, Ambrosia",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "KINGFISHERS LAIRD 350",
+     70,
+     "w"
+    ],
+    [
+     "sniper rifle",
+     52,
+     "b"
+    ],
+    [
+     "Manatee Motel, Gullet Marsh",
+     42,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 8.8,
+  "question": "Which one do you have?",
+  "y": 200
+ }
+}

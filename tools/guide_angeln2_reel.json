@@ -1,0 +1,157 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/fotos_nutzer/angeln_boot.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "5 FISH WITH CHEAP BAIT",
+     76,
+     "w"
+    ],
+    [
+     "small saltwater bait",
+     56,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/fotos_nutzer/angeln_boot.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "SPANISH MACKEREL",
+     80,
+     "w"
+    ],
+    [
+     "Jason's dock",
+     52,
+     "b"
+    ],
+    [
+     "Key Lento",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/fotos_nutzer/unterwasser_schildkroete.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "STOPLIGHT PARROTFISH",
+     72,
+     "w"
+    ],
+    [
+     "SE Shoeless Keys",
+     52,
+     "b"
+    ],
+    [
+     "Cal wants one over 2 lbs",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/fotos_nutzer/hafen_stelzenhaeuser.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "YELLOWTAIL SNAPPER",
+     76,
+     "w"
+    ],
+    [
+     "Mile Zero to Abismo Key",
+     50,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/fotos_nutzer/unterwasser_schildkroete.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "BLUESTRIPED GRUNT",
+     76,
+     "w"
+    ],
+    [
+     "Abismo Key",
+     52,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/fotos_nutzer/angeln_boot.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "LITTLEHEAD PORGY",
+     80,
+     "w"
+    ],
+    [
+     "south of Crude Islands",
+     50,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which fish is missing in your log?",
+  "y": 200
+ }
+}

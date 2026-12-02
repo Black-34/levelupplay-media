@@ -65,10 +65,10 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Alle Fitnessstudios auf der Karte (queue/34a, Karte vom Nutzer)
 - [x] Die schnellsten Autos (queue/51, Top 5 nach Speed-Wert)
 - [x] In welchen Autos kann man Sachen lagern (queue/49 Kofferraum, queue/50 Loadout)
-- [ ] Outfit-Tipps (Tarnung, Heat senken, beste Looks)
+- [x] Outfit-Tipps: Heat senken (queue/54); beste Looks noch offen
 - [x] Erste Dinge, die du tun solltest (queue/47, 5 Tipps)
 - [ ] Geheime Geld-Verstecke (nur belegte, ohne Story-Spoiler)
-- [ ] Beste Waffen und wo man sie bekommt
+- [x] Beste Waffen und wo man sie bekommt (queue/53, 4 legendäre)
 - [x] Fehler, die Anfänger machen (queue/52)
 - [x] Angeln: Grundlagen (queue/07a) und Köder je Fisch (queue/07b) – Recherche in assets/research_angeln.md
 - [ ] Angeln weiter (Idee vom Nutzer): Reels je Gewässer/Region mit eigener Karte ("Diese 5 Fische fängst du am Steg"), Cal-Aufgabe Parrotfish > 2 lbs, Candy-Cane-Köder finden, Angel-Trophäen; YouTube-Video "Alle 35 Fische" sobald eigenes PS5-Gameplay (assets/gameplay/) da ist

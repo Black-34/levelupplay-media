@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "COPS STILL KNOW YOU?",
+     76,
+     "w"
+    ],
+    [
+     "clear every Heat icon",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "APPEARANCE",
+     84,
+     "w"
+    ],
+    [
+     "mask, hat, glasses",
+     52,
+     "b"
+    ],
+    [
+     "or a new haircut",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "OUTFIT",
+     84,
+     "w"
+    ],
+    [
+     "spare outfit from trunk",
+     52,
+     "b"
+    ],
+    [
+     "or buy & wear new",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "VEHICLE",
+     84,
+     "w"
+    ],
+    [
+     "swap the car",
+     52,
+     "b"
+    ],
+    [
+     "or Pay 'n' Spray",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "VISIBLE WEAPON",
+     84,
+     "w"
+    ],
+    [
+     "long gun in the trunk",
+     52,
+     "b"
+    ],
+    [
+     "or Ammu-Nation locker",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "PRO TIP: MASK FIRST",
+     76,
+     "w"
+    ],
+    [
+     "before a planned crime",
+     52,
+     "b"
+    ],
+    [
+     "no appearance Heat",
+     48,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which Heat icon gets you?",
+  "y": 200
+ }
+}

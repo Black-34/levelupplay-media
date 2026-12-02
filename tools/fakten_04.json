@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "5 DETAILS NOBODY NOTICED",
+     70,
+     "w"
+    ],
+    [
+     "GTA 6 part 4",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/fotos_nutzer/unterwasser_schildkroete.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 JET SKI DOG",
+     84,
+     "w"
+    ],
+    [
+     "stranded at sea? wait",
+     52,
+     "b"
+    ],
+    [
+     "he takes you to Dog Island",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/fotos_nutzer/angeln_boot.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 BOATS SINK",
+     84,
+     "w"
+    ],
+    [
+     "shoot holes in the floor",
+     52,
+     "b"
+    ],
+    [
+     "water floods in",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 PUSH STUCK CARS",
+     76,
+     "w"
+    ],
+    [
+     "stand at front or back",
+     52,
+     "b"
+    ],
+    [
+     "costs stamina",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 SMART BLINKERS",
+     80,
+     "w"
+    ],
+    [
+     "turn signal switches off",
+     50,
+     "b"
+    ],
+    [
+     "after the turn",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_13_Boobie_Ike_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#5 MOTION BLUR OFF",
+     76,
+     "w"
+    ],
+    [
+     "set the slider to zero",
+     52,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one was new?",
+  "y": 430
+ }
+}
