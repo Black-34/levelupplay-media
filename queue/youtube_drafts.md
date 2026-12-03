@@ -223,3 +223,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Heat (queue/54-guide-heat-reel) – "Cops erkennen dich in GTA 6? So wirst du jedes Heat-Symbol los 🚨 #shorts" | 9e6d71c2-c71e-4b48-93ca-90c283cc7866 | 6c4917a1 | 10.12. 13:15 MEZ |
+
+# 03.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Angeln 2 (queue/55-guide-angeln2-reel) – "5 Fische in GTA 6 mit dem billigsten Köder 🎣 Angeln Teil 2 #shorts" | 6e880ef3-250a-402c-9439-f9bdcc6ae35b | 8946a2c3 | 11.12. 13:15 MEZ |
