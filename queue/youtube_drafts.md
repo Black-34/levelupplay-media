@@ -203,3 +203,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Autos (queue/51-guide-autos-reel) – "Das schnellste Auto in GTA 6? 🏎️ Top 5 nach Speed-Wert + Fundorte #shorts" | 8647266f-0f6a-4ffe-86c1-e55c394c1048 | 99e9f47c | 01.01. 13:15 MEZ |
+
+# 03.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Fehler (queue/52-guide-fehler-reel) – "5 Fehler, die fast jeder in GTA 6 macht 😬 Nummer 2 kostet dich alles #shorts" | 17c6496d-f8ed-4e24-bd2c-a692ee3ae64f | 769d74bb | 02.01. 13:15 MEZ |
