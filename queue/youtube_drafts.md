@@ -208,3 +208,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Fehler (queue/52-guide-fehler-reel) – "5 Fehler, die fast jeder in GTA 6 macht 😬 Nummer 2 kostet dich alles #shorts" | 17c6496d-f8ed-4e24-bd2c-a692ee3ae64f | 769d74bb | 02.01. 13:15 MEZ |
+
+# 03.12. – Nutzer hat "Ja" gesagt (alle offenen Entwürfe). Tageslimit 3/Tag
+- Veröffentlicht 03.12.: Figur Mandy https://www.youtube.com/watch?v=_D_Xoz4mOeM · Radio 16 Gloriana https://www.youtube.com/watch?v=LMFs0DwsyfU · Radio 17 Leonida Jazz https://www.youtube.com/watch?v=fPqN8JUNCvY
+- Freigegeben, noch zu veröffentlichen (je 3 pro Tag ab 09:05 MEZ, in dieser Reihenfolge): Vice City FM, VCRR, Kaleidoscope | Cal, Boobie, Port Gellhorn | Ambrosia, Umfrage Figuren, Umfrage Radio | Fakten 1, Fakten 2, Guide Geld | Guide Angeln, Mount Kalaga, Guide Start | Fakten 3, Kofferraum, Loadout | Autos, Fehler
+- Hinweis: Entwürfe mit Termin in der Vergangenheit vorher per draft_update auf einen Termin in der Zukunft setzen (oder ohne Termin → sofort).
