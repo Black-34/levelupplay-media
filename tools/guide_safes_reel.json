@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "FREE CASH",
+     100,
+     "w"
+    ],
+    [
+     "2 GTA 6 safe codes",
+     58,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "44017",
+     120,
+     "w"
+    ],
+    [
+     "trailer at Cottonmouth Lake",
+     52,
+     "b"
+    ],
+    [
+     "safe under the microwave",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CASH + CARD",
+     84,
+     "w"
+    ],
+    [
+     "Los Santos Pounders card",
+     52,
+     "b"
+    ],
+    [
+     "digits are on the wall photos",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "789987",
+     120,
+     "w"
+    ],
+    [
+     "Black Eagle warehouse door",
+     52,
+     "b"
+    ],
+    [
+     "Balsero, next to the gun store",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "031462",
+     120,
+     "w"
+    ],
+    [
+     "office safe: Kalinga .50",
+     52,
+     "b"
+    ],
+    [
+     "keep the first zero!",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "SAVE THIS",
+     100,
+     "w"
+    ],
+    [
+     "codes never change",
+     52,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which safe do you open first?",
+  "y": 1180
+ }
+}

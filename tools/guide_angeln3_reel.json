@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "$56 BAIT",
+     100,
+     "w"
+    ],
+    [
+     "catches 6 more GTA 6 fish",
+     56,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "MEDIUM SALTWATER",
+     72,
+     "w"
+    ],
+    [
+     "Chuck's Tackle & Shot",
+     54,
+     "b"
+    ],
+    [
+     "Key Lento \u00b7 $56",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "GROUPER x2",
+     84,
+     "w"
+    ],
+    [
+     "Black & Tiger Grouper",
+     54,
+     "b"
+    ],
+    [
+     "+ Northern Red Snapper",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "SNOOK \u00b7 LIONFISH",
+     72,
+     "w"
+    ],
+    [
+     "+ Spotted Moray Eel",
+     54,
+     "b"
+    ],
+    [
+     "all on the $56 lure",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "CAL'S 2ND RECORD",
+     76,
+     "w"
+    ],
+    [
+     "Spadefish over 6 lbs",
+     54,
+     "b"
+    ],
+    [
+     "Leonida Straits",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "$125 LURE?",
+     90,
+     "w"
+    ],
+    [
+     "locked until Chapter 3",
+     52,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which fish is still missing?",
+  "y": 1180
+ }
+}

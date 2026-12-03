@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "STRONGER FOREVER",
+     88,
+     "w"
+    ],
+    [
+     "secret GTA 6 quests",
+     58,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "UFO AT 2 AM",
+     96,
+     "w"
+    ],
+    [
+     "US-183 east of Port Gellhorn",
+     48,
+     "b"
+    ],
+    [
+     "health + stamina + focus",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CIRCLES OF HELL",
+     80,
+     "w"
+    ],
+    [
+     "red garage, N Port Gellhorn",
+     48,
+     "b"
+    ],
+    [
+     "midnight - 4 AM \u00b7 max health",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#NOFLUSHERS",
+     90,
+     "w"
+    ],
+    [
+     "scan the restroom poster",
+     52,
+     "b"
+    ],
+    [
+     "Corsair Key \u00b7 max stamina",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "IGUANA HUNT",
+     90,
+     "w"
+    ],
+    [
+     "woods east of Port Gellhorn",
+     50,
+     "b"
+    ],
+    [
+     "win the $250 bet \u00b7 max focus",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "GYM STATS DROP",
+     84,
+     "w"
+    ],
+    [
+     "these boosts never do",
+     52,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one did you find?",
+  "y": 1180
+ }
+}

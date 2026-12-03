@@ -67,11 +67,11 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] In welchen Autos kann man Sachen lagern (queue/49 Kofferraum, queue/50 Loadout)
 - [x] Outfit-Tipps: Heat senken (queue/54); beste Looks noch offen
 - [x] Erste Dinge, die du tun solltest (queue/47, 5 Tipps)
-- [ ] Geheime Geld-Verstecke (nur belegte, ohne Story-Spoiler)
+- [x] Geheime Geld-Verstecke: Tresor-Codes (queue/62); weitere Codes + Stat-Boosts (queue/63) – mehr möglich
 - [x] Beste Waffen und wo man sie bekommt (queue/53, 4 legendäre)
 - [x] Fehler, die Anfänger machen (queue/52)
 - [x] Angeln: Grundlagen (queue/07a) und Köder je Fisch (queue/07b) – Recherche in assets/research_angeln.md
-- [ ] Angeln weiter (Idee vom Nutzer): Reels je Gewässer/Region mit eigener Karte ("Diese 5 Fische fängst du am Steg"), Cal-Aufgabe Parrotfish > 2 lbs, Candy-Cane-Köder finden, Angel-Trophäen; YouTube-Video "Alle 35 Fische" sobald eigenes PS5-Gameplay (assets/gameplay/) da ist
+- [ ] Angeln weiter (Teil 3 mittlere Köder = queue/61; Teil 4 Süßwasser offen) (Idee vom Nutzer): Reels je Gewässer/Region mit eigener Karte ("Diese 5 Fische fängst du am Steg"), Cal-Aufgabe Parrotfish > 2 lbs, Candy-Cane-Köder finden, Angel-Trophäen; YouTube-Video "Alle 35 Fische" sobald eigenes PS5-Gameplay (assets/gameplay/) da ist
 Keine Story-Spoiler (Ende, Wendungen, wer stirbt).
 
 ## Marke
