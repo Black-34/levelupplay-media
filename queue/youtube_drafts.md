@@ -213,3 +213,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - Veröffentlicht 03.12.: Figur Mandy https://www.youtube.com/watch?v=_D_Xoz4mOeM · Radio 16 Gloriana https://www.youtube.com/watch?v=LMFs0DwsyfU · Radio 17 Leonida Jazz https://www.youtube.com/watch?v=fPqN8JUNCvY
 - Freigegeben, noch zu veröffentlichen (je 3 pro Tag ab 09:05 MEZ, in dieser Reihenfolge): Vice City FM, VCRR, Kaleidoscope | Cal, Boobie, Port Gellhorn | Ambrosia, Umfrage Figuren, Umfrage Radio | Fakten 1, Fakten 2, Guide Geld | Guide Angeln, Mount Kalaga, Guide Start | Fakten 3, Kofferraum, Loadout | Autos, Fehler
 - Hinweis: Entwürfe mit Termin in der Vergangenheit vorher per draft_update auf einen Termin in der Zukunft setzen (oder ohne Termin → sofort).
+
+# 03.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Waffen (queue/53-guide-waffen-reel) – "4 legendäre Waffen gratis in GTA 6 🔫 Nr. 1 liegt hinter Klopapier #shorts" | e61b57c3-9aae-4e45-a8d0-1b9ffb1d0c55 | 1690b32a | 03.01. 13:15 MEZ |
