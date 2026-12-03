@@ -218,3 +218,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Waffen (queue/53-guide-waffen-reel) – "4 legendäre Waffen gratis in GTA 6 🔫 Nr. 1 liegt hinter Klopapier #shorts" | e61b57c3-9aae-4e45-a8d0-1b9ffb1d0c55 | 1690b32a | 03.01. 13:15 MEZ |
+
+# 03.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Heat (queue/54-guide-heat-reel) – "Cops erkennen dich in GTA 6? So wirst du jedes Heat-Symbol los 🚨 #shorts" | 9e6d71c2-c71e-4b48-93ca-90c283cc7866 | 6c4917a1 | 10.12. 13:15 MEZ |
