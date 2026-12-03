@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "NEED A MASK?",
+     90,
+     "w"
+    ],
+    [
+     "GTA 6 \u00b7 get one early",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 KEY LENTO",
+     84,
+     "w"
+    ],
+    [
+     "Chuck's Tackle & Shot",
+     54,
+     "b"
+    ],
+    [
+     "Neck Gaiter \u00b7 $35",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 BANDANAS",
+     84,
+     "w"
+    ],
+    [
+     "Phil's Ammu-Nation",
+     54,
+     "b"
+    ],
+    [
+     "Iron & Oak \u00b7 Suburban",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 SKI MASK",
+     84,
+     "w"
+    ],
+    [
+     "Stock 305 \u00b7 Stockyard",
+     54,
+     "b"
+    ],
+    [
+     "Ultimate Edition only",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 PUT IT ON",
+     84,
+     "w"
+    ],
+    [
+     "L1 / LB \u2192 Items",
+     54,
+     "b"
+    ],
+    [
+     "Masks slot",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "MASK UP FIRST",
+     80,
+     "w"
+    ],
+    [
+     "no face = no heat",
+     52,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Gaiter or ski mask?",
+  "y": 1180
+ }
+}

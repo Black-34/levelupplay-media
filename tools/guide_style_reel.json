@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "TOMMY'S SHIRT",
+     90,
+     "w"
+    ],
+    [
+     "is hidden in GTA 6",
+     60,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 VICE CITY EASTER EGG",
+     64,
+     "w"
+    ],
+    [
+     "start: radio tower",
+     52,
+     "b"
+    ],
+    [
+     "in Key Lento",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 COWBOY HAT $35",
+     76,
+     "w"
+    ],
+    [
+     "yard sale, Port Gellhorn",
+     50,
+     "b"
+    ],
+    [
+     "from chapter 2",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_19_Brian_Heder_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 LEATHER JACKET",
+     76,
+     "w"
+    ],
+    [
+     "Dr. Froogal thrift store",
+     50,
+     "b"
+    ],
+    [
+     "Vice-Dale County",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 NO HELMETS",
+     80,
+     "w"
+    ],
+    [
+     "no store sells them",
+     52,
+     "b"
+    ],
+    [
+     "use Auto Equip Helmet",
+     48,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "HAIRCUTS $34-$66",
+     76,
+     "w"
+    ],
+    [
+     "barber opens in chapter 1",
+     50,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "What's your go-to look?",
+  "y": 1180
+ }
+}

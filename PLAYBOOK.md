@@ -61,7 +61,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Polizei loswerden (queue/07)  - [x] Schnell Geld je Kapitel (queue/08)
 - [x] Bigfoot-Fundort mit eigener Karte (queue/13)
 - [ ] Wo kann man was ausrauben – Karte mit Überfall-Orten (eigene Karte zeichnen, keine Rockstar-Karte kopieren)
-- [ ] Wo kauft man Masken / Kleidung für Überfälle
+- [x] Wo kauft man Masken / Kleidung für Überfälle (queue/57 Masken, queue/58 Style)
 - [x] Alle Fitnessstudios auf der Karte (queue/34a, Karte vom Nutzer)
 - [x] Die schnellsten Autos (queue/51, Top 5 nach Speed-Wert)
 - [x] In welchen Autos kann man Sachen lagern (queue/49 Kofferraum, queue/50 Loadout)
