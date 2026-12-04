@@ -240,3 +240,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Masken (queue/57-guide-masken-reel) – "Wo gibt's Masken in GTA 6? 🎭 Die erste schon in Kapitel 1 #shorts" | 41d6644b-d313-48c3-8a65-ec693e79d7e9 | 32f30a6d | 13.12. 13:15 MEZ |
+
+# 04.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Style (queue/58-guide-style-reel) – "Tommy Vercettis Hemd ist in GTA 6 versteckt 🌺 + 4 Style-Fakten #shorts" | b0c97a22-6b86-4f61-bf7e-d8dc6e4cbae6 | 0c6a919f | 14.12. 13:15 MEZ |
