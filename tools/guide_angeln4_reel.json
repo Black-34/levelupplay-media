@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "FREE BAIT FISH",
+     92,
+     "w"
+    ],
+    [
+     "5 freshwater fish \u00b7 part 4",
+     54,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "BLUEGILL",
+     100,
+     "w"
+    ],
+    [
+     "Nehrling River",
+     54,
+     "b"
+    ],
+    [
+     "+ Lake Chubsucker: Lake Tallaloko",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "LARGEMOUTH BASS",
+     76,
+     "w"
+    ],
+    [
+     "Gullet Marsh",
+     54,
+     "b"
+    ],
+    [
+     "small freshwater lure",
+     46,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "PICKEREL + SUNFISH",
+     70,
+     "w"
+    ],
+    [
+     "Redfin: SW Buckskin Swamp",
+     48,
+     "b"
+    ],
+    [
+     "Redbreast: north Emerald River",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "$45 LURE",
+     100,
+     "w"
+    ],
+    [
+     "Catfish \u00b7 Gar \u00b7 American Eel",
+     48,
+     "b"
+    ],
+    [
+     "Chuck's Tackle & Shot",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "CANDY CANE LURE?",
+     76,
+     "w"
+    ],
+    [
+     "Candy Fish \u00b7 Lake Leonida",
+     50,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which fish is next?",
+  "y": 1180
+ }
+}

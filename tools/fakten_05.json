@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "5 OLD GTA SECRETS",
+     80,
+     "w"
+    ],
+    [
+     "hidden in GTA 6 \u00b7 part 5",
+     54,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#1 MICHAEL'S BOAT",
+     76,
+     "w"
+    ],
+    [
+     "in Jason's front yard",
+     52,
+     "b"
+    ],
+    [
+     "GPS still shows Los Santos",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#2 WIND CHIMES",
+     84,
+     "w"
+    ],
+    [
+     "Phone > Settings > Ringtones",
+     48,
+     "b"
+    ],
+    [
+     "Michael's GTA 5 ringtone",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#3 LIBERTY CITY",
+     80,
+     "w"
+    ],
+    [
+     "memoir by Jason's back door",
+     48,
+     "b"
+    ],
+    [
+     "grab it in Chapter 1",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "#4 REAL EASTER EGGS",
+     70,
+     "w"
+    ],
+    [
+     "top of Vice-Dale radio tower",
+     48,
+     "b"
+    ],
+    [
+     "throw one down...",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "#5 PINK METEORITE",
+     76,
+     "w"
+    ],
+    [
+     "crater on Mount Kalaga",
+     50,
+     "b"
+    ],
+    [
+     "glows at night",
+     44,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one did you find?",
+  "y": 1180
+ }
+}
