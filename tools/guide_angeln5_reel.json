@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.8,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "THE RAREST FISH",
+     80,
+     "w"
+    ],
+    [
+     "needs a secret lure \u00b7 part 5",
+     52,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CANDY CANE LURE",
+     76,
+     "w"
+    ],
+    [
+     "garage SW of Ambrosia",
+     50,
+     "b"
+    ],
+    [
+     "on the table next to the car",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CANDY FISH",
+     84,
+     "w"
+    ],
+    [
+     "cast it in Lake Leonida",
+     50,
+     "b"
+    ],
+    [
+     "only this lure works",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "CAL'S CHALLENGE",
+     76,
+     "w"
+    ],
+    [
+     "Parrotfish over 2 lbs",
+     50,
+     "b"
+    ],
+    [
+     "Gambit Bay \u00b7 W of Key Lento",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/fotos_nutzer/angeln_boot.webp",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "TROPHY UNLOCKED",
+     76,
+     "w"
+    ],
+    [
+     "\"Baited My Tackle\"",
+     50,
+     "b"
+    ],
+    [
+     "catch & release \u00b7 Focus boost",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "ALL 35 FISH",
+     84,
+     "w"
+    ],
+    [
+     "= 100% completion",
+     50,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Got the Candy Fish yet?",
+  "y": 1180
+ }
+}

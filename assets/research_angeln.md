@@ -15,3 +15,4 @@ Groß Salz: Atlantic Tarpon (Port Gellhorn NW), Atlantic Thread Herring (NO Vice
 Klein Süß: Bluegill (Nehrling River), Lake Chubsucker (Lake Tallaloko), Largemouth Bass (Gullet Marsh), Redfin Pickerel (Buckskin Swamp SW), Redbreast Sunfish (Emerald River N)
 Mittel Süß: American Eel (Cottonmouth Lake), Channel Catfish (Buckskin Swamp), Leonida Gar (Grassrivers), Salt Fish (Lake Leonida)
 Candy Cane: Candy Fish (Lake Leonida). Black Drum (Okchiloha Bay): Köder unbestätigt
+- Candy-Cane-Köder (04.12. geprüft): Garage SW von Ambrosia ("Anti Sugar Residence"), Tisch neben dem Auto – GameRant, ScreenRant, u7buy

@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "5 MOVIE SECRETS",
+     80,
+     "w"
+    ],
+    [
+     "hidden in GTA 6 \u00b7 part 6",
+     54,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "PAUL WALKER'S CAR",
+     72,
+     "w"
+    ],
+    [
+     "green Eclipse tribute",
+     50,
+     "b"
+    ],
+    [
+     "villa garage \u00b7 Vespucci Island",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "DEXTER'S BUILDING",
+     72,
+     "w"
+    ],
+    [
+     "Washington Island, Vice City",
+     48,
+     "b"
+    ],
+    [
+     "kill kit in a roof toolbox",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "ARTHUR MORGAN'S HAT",
+     66,
+     "w"
+    ],
+    [
+     "Red Dead 2 cowboy hat",
+     50,
+     "b"
+    ],
+    [
+     "yard sale \u00b7 south Port Gellhorn",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "GIANT ENEMY CRAB",
+     72,
+     "w"
+    ],
+    [
+     "research station, Gullet Marsh",
+     46,
+     "b"
+    ],
+    [
+     "restore power, read the journal",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "SAN ANDREAS HOUSE",
+     72,
+     "w"
+    ],
+    [
+     "Belville \u00b7 break into the garage",
+     46,
+     "b"
+    ],
+    [
+     "teased since 2021",
+     44,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one did you find?",
+  "y": 1180
+ }
+}
