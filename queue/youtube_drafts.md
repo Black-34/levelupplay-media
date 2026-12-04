@@ -235,3 +235,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Fakten 4 (queue/56-fakten-04) – "5 GTA 6 Details, die fast niemand bemerkt hat 🤯 Nr. 1: Hund auf dem Jetski #shorts" | ab1306d9-e05f-42a6-be97-497aab46b400 | 679d07b5 | 12.12. 13:15 MEZ |
 - Veröffentlicht 04.12. (Freigabe 03.12.): Radio 18 Vice City FM https://www.youtube.com/watch?v=2TToJMqNKy8 · Radio 19 VCRR https://www.youtube.com/watch?v=g_V4F9TfZxI · Radio 20 Kaleidoscope https://www.youtube.com/watch?v=KZSXYkh9Igo
 - Als Nächstes (05.12.): Cal, Boobie, Port Gellhorn. Entwürfe ab 53 sind nach dem Ja entstanden und brauchen ein neues Ja.
+
+# 04.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Masken (queue/57-guide-masken-reel) – "Wo gibt's Masken in GTA 6? 🎭 Die erste schon in Kapitel 1 #shorts" | 41d6644b-d313-48c3-8a65-ec693e79d7e9 | 32f30a6d | 13.12. 13:15 MEZ |
