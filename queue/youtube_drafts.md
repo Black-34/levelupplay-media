@@ -267,3 +267,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Tresor-Codes (queue/62-guide-safes-reel) – "2 Tresor-Codes in GTA 6, die sich NIE ändern 💰 Kalinga .50 gratis #shorts" | 5eb96359-ac56-41a1-b010-fa258dc68673 | 71105ee1 | 18.12. 13:15 MEZ |
+
+# 05.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Stat-Boosts (queue/63-guide-stats-reel) – "4 geheime Quests, die dich in GTA 6 FÜR IMMER stärker machen 🛸 #shorts" | e24a1134-c6b9-4df1-95f4-33eeee8e0c7a | 1cadd935 | 19.12. 13:15 MEZ |
