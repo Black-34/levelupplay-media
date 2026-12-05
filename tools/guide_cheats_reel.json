@@ -1,0 +1,8 @@
+{"scenes":[
+{"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1250,"lines":[["CHEATS ARE BACK",80,"w"],["4 GTA 6 codes · part 1",54,"b"]]},
+{"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_18_Brian_Heder_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1120,"lines":[["HOW TO ENTER",72,"w"],["D-pad ↑ = phone",50,"b"],["hold L1 + press R1 · then code",42,"g"],["works after the main story",42,"g"]]},
+{"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_16_Real_Dimez_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["$250,000",80,"w"],["↑ → ↓ ← ↑ ← ↓ →",58,"b"],["instant cash",44,"g"]]},
+{"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_19_Brian_Heder_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["INFINITE AMMO",72,"w"],["↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓",54,"b"],["unlock: 25 silver range medals",42,"g"]]},
+{"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["BODY ARMOR",72,"w"],["↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓",54,"b"],["unlock: 100 workouts",44,"g"]]},
+{"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_15_DreQuan_Priest_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["ATTACK FORCE",72,"w"],["↓ ↑ ← ← → ↓ ↓ ↑ ↓",54,"b"],["hits launch your targets",44,"g"]]}
+],"end_card":{"start":11.0,"question":"Which cheat do you need?","y":1180}}
