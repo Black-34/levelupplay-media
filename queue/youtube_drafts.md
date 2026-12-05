@@ -257,3 +257,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Guide Juwelier (queue/60-guide-juwelier-reel) – "205.000 $ aus EINEM Tresor in GTA 6 💰 Die 5 besten Raub-Ziele #shorts" | e149f5b9-3074-4818-a23f-c492f0337bd4 | c20296a4 | 16.12. 13:15 MEZ |
 - Veröffentlicht 05.12. (Freigabe 03.12.): Figur Cal https://www.youtube.com/watch?v=CJjbpfFAlT0 · Figur Boobie https://www.youtube.com/watch?v=TXoJ-7b00Hk · Region Port Gellhorn https://www.youtube.com/watch?v=E2e81Pkc4nQ
 - Als Nächstes (06.12.): Ambrosia, Umfrage Figuren, Umfrage Radio.
+
+# 05.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Angeln 3 (queue/61-guide-angeln3-reel) – "Mit diesem 56$-Köder fängst du 6 Fische in GTA 6 🎣 Angeln Teil 3 #shorts" | ceb654cc-f1e3-41d9-97f8-6f1253eb1dce | 7884e625 | 17.12. 13:15 MEZ |
