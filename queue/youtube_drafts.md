@@ -262,3 +262,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Angeln 3 (queue/61-guide-angeln3-reel) – "Mit diesem 56$-Köder fängst du 6 Fische in GTA 6 🎣 Angeln Teil 3 #shorts" | ceb654cc-f1e3-41d9-97f8-6f1253eb1dce | 7884e625 | 17.12. 13:15 MEZ |
+
+# 05.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Tresor-Codes (queue/62-guide-safes-reel) – "2 Tresor-Codes in GTA 6, die sich NIE ändern 💰 Kalinga .50 gratis #shorts" | 5eb96359-ac56-41a1-b010-fa258dc68673 | 71105ee1 | 18.12. 13:15 MEZ |
