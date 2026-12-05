@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "INSTANT CHAOS",
+     90,
+     "w"
+    ],
+    [
+     "GTA 6 cheats · part 3",
+     54,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "RAISE WANTED LEVEL",
+     68,
+     "w"
+    ],
+    [
+     "← ↓ → ↓ ↑ → ↑",
+     58,
+     "b"
+    ],
+    [
+     "cops on you instantly",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "RAISE HEAT",
+     72,
+     "w"
+    ],
+    [
+     "← ↓ → ↓ ↑ ↓ ↑",
+     58,
+     "b"
+    ],
+    [
+     "watch arrow 6 – it differs!",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "VEHICLE FORCE",
+     72,
+     "w"
+    ],
+    [
+     "↓ ↑ ← ← → ↓ ← ↑ ↓",
+     54,
+     "b"
+    ],
+    [
+     "unlock: 25 enemies hit by car",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CYCLE WEATHER",
+     72,
+     "w"
+    ],
+    [
+     "↓ → ↑ ↓ → ↑ →",
+     58,
+     "b"
+    ],
+    [
+     "change the sky in seconds",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "SAVE FIRST!",
+     96,
+     "w"
+    ],
+    [
+     "cheats block saving & trophies",
+     46,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which cheat do you try first?",
+  "y": 1180
+ }
+}
