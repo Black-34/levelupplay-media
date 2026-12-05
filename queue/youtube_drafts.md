@@ -250,3 +250,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Raub (queue/59-guide-raub-reel) – "Raub NIE einen Waffenladen in GTA 6 🔫 Diese Läden lohnen sich #shorts" | 2ec36e41-5458-4e1c-a51c-0238b74da79a | 319c3d58 | 15.12. 13:15 MEZ |
+
+# 05.12. (Vormittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Juwelier (queue/60-guide-juwelier-reel) – "205.000 $ aus EINEM Tresor in GTA 6 💰 Die 5 besten Raub-Ziele #shorts" | e149f5b9-3074-4818-a23f-c492f0337bd4 | c20296a4 | 16.12. 13:15 MEZ |
