@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "GTA 6 IS JUDGING YOU",
+     72,
+     "w"
+    ],
+    [
+     "your Criminal Profile",
+     54,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "PROFESSIONAL",
+     84,
+     "w"
+    ],
+    [
+     "stealth & non-lethal",
+     52,
+     "b"
+    ],
+    [
+     "best rank \u00b7 yellow icon",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "HARDENED \u2192 VIOLENT",
+     70,
+     "w"
+    ],
+    [
+     "kill more = rank drops",
+     50,
+     "b"
+    ],
+    [
+     "Jason & Lucia: separate!",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "PSYCHO",
+     96,
+     "w"
+    ],
+    [
+     "no surrender to cops",
+     52,
+     "b"
+    ],
+    [
+     "cops shoot on sight",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "IRREDEEMABLE",
+     84,
+     "w"
+    ],
+    [
+     "NO way back",
+     58,
+     "b"
+    ],
+    [
+     "stay Psycho too long = locked",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "CHECK IT NOW",
+     90,
+     "w"
+    ],
+    [
+     "map \u2192 L1/LB \u2192 Jason & Lucia",
+     44,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "What's YOUR profile?",
+  "y": 1180
+ }
+}

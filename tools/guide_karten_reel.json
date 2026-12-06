@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "$1,000 PER CARD?!",
+     86,
+     "w"
+    ],
+    [
+     "GTA 6 collectible cards",
+     50,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "480 CARDS",
+     84,
+     "w"
+    ],
+    [
+     "in 18 sets across Leonida",
+     48,
+     "b"
+    ],
+    [
+     "look in garages & toolboxes",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "SELL AT PAWN SHOPS",
+     66,
+     "w"
+    ],
+    [
+     "$20 to over $1,000",
+     56,
+     "b"
+    ],
+    [
+     "sold cards still count!",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "YELLOW WALL BOXES",
+     66,
+     "w"
+    ],
+    [
+     "= random free cards",
+     54,
+     "b"
+    ],
+    [
+     "colour variants count extra",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "EASY TROPHY",
+     80,
+     "w"
+    ],
+    [
+     "3 sets: start with",
+     50,
+     "b"
+    ],
+    [
+     "Backyard Wrestling (12)",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "DON'T WAIT!",
+     96,
+     "w"
+    ],
+    [
+     "2 cards can be missed",
+     50,
+     "b"
+    ],
+    [
+     "after Chapter 2",
+     50,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which set do you collect?",
+  "y": 1180
+ }
+}
