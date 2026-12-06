@@ -277,5 +277,9 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Angeln 4 (queue/64-guide-angeln4-reel) – "5 Süßwasser-Fische mit dem GRATIS-Köder in GTA 6 🎣 Angeln Teil 4 #shorts" | 86c45e13-e5e9-4f71-8d78-a45e83873a32 | ee68a985 | 20.12. 13:15 MEZ |
+# 06.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fakten 5 Easter Eggs (queue/65-fakten-05) – "5 Geheimnisse aus alten GTAs, versteckt in GTA 6 🤯 Easter Eggs Teil 5 #shorts" | 2741799d-ac00-49d9-ac94-280985ea414b | d25160d6 | 21.12. 13:15 MEZ |
 - Veröffentlicht 06.12. (Freigabe 03.12.): Region Ambrosia https://www.youtube.com/watch?v=-M7vxKwKtcs · Umfrage Figuren https://www.youtube.com/watch?v=Rz9Jy1Vrq5I · Umfrage Radio https://www.youtube.com/watch?v=rmRiBn5mqP8
 - Als Nächstes (07.12.): Fakten 1, Fakten 2, Guide Geld.
