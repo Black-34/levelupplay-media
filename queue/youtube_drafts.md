@@ -283,3 +283,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Fakten 5 Easter Eggs (queue/65-fakten-05) – "5 Geheimnisse aus alten GTAs, versteckt in GTA 6 🤯 Easter Eggs Teil 5 #shorts" | 2741799d-ac00-49d9-ac94-280985ea414b | d25160d6 | 21.12. 13:15 MEZ |
 - Veröffentlicht 06.12. (Freigabe 03.12.): Region Ambrosia https://www.youtube.com/watch?v=-M7vxKwKtcs · Umfrage Figuren https://www.youtube.com/watch?v=Rz9Jy1Vrq5I · Umfrage Radio https://www.youtube.com/watch?v=rmRiBn5mqP8
 - Als Nächstes (07.12.): Fakten 1, Fakten 2, Guide Geld.
+# 06.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Angeln 5 (queue/66-guide-angeln5-reel) – "Der GEHEIME Köder für den seltensten Fisch in GTA 6 🍬🎣 Angeln Teil 5 #shorts" | 09a44aef-a047-4db9-b869-810bcf10daf8 | daf7df73 | 22.12. 13:15 MEZ |
