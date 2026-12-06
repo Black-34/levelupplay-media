@@ -272,3 +272,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Stat-Boosts (queue/63-guide-stats-reel) – "4 geheime Quests, die dich in GTA 6 FÜR IMMER stärker machen 🛸 #shorts" | e24a1134-c6b9-4df1-95f4-33eeee8e0c7a | 1cadd935 | 19.12. 13:15 MEZ |
+
+# 06.12. (Vormittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Angeln 4 (queue/64-guide-angeln4-reel) – "5 Süßwasser-Fische mit dem GRATIS-Köder in GTA 6 🎣 Angeln Teil 4 #shorts" | 86c45e13-e5e9-4f71-8d78-a45e83873a32 | ee68a985 | 20.12. 13:15 MEZ |
