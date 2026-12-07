@@ -306,3 +306,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Cheats 3 Chaos (queue/70-guide-cheats3-reel) – "GTA 6 Chaos-Cheats 🔥 Fahndung & Wetter per Code – Cheats Teil 3 #shorts" | db8216da-edf2-4d7d-b532-45b55b9a6d06 | 71799674 | 26.12. 13:15 MEZ |
+# 07.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Sammelkarten (queue/71-guide-karten-reel) – "Bis zu 1.000 $ für EINE Karte?! 🃏 GTA 6 Sammelkarten Guide #shorts" | 52826136-f212-4ca4-b993-827bef24121c | d3dda2f3 | 27.12. 13:15 MEZ |
