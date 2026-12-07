@@ -298,3 +298,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - 07.12.: Fakten 1, Fakten 2, Guide Geld (Freigabe 03.12.) NICHT veröffentlicht – laut Auftrag nur mit Ja in derselben Sitzung; wartet auf erneutes Ja.
 - Veröffentlicht 07.12. (Freigabe 03.12.): Fakten Teil 1 https://www.youtube.com/watch?v=y-_b38cVzYU · Fakten Teil 2 https://www.youtube.com/watch?v=_JID3-ZfuB8 · Guide Geld https://www.youtube.com/watch?v=Uityks_0xks
 - Als Nächstes (08.12.): Guide Angeln, Mount Kalaga, Guide Start.
+# 07.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Cheats 2 Fahrzeuge (queue/69-guide-cheats2-reel) – "GTA 6 Fahrzeug-Cheats 🚜 3 Codes, die schon funktionieren – Cheats Teil 2 #shorts" | 07a18e1e-45ad-4f6d-b2ea-1599bcef39c6 | 5a29689b | 25.12. 13:15 MEZ |
