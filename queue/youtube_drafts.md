@@ -302,3 +302,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Cheats 2 Fahrzeuge (queue/69-guide-cheats2-reel) – "GTA 6 Fahrzeug-Cheats 🚜 3 Codes, die schon funktionieren – Cheats Teil 2 #shorts" | 07a18e1e-45ad-4f6d-b2ea-1599bcef39c6 | 5a29689b | 25.12. 13:15 MEZ |
+# 07.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Cheats 3 Chaos (queue/70-guide-cheats3-reel) – "GTA 6 Chaos-Cheats 🔥 Fahndung & Wetter per Code – Cheats Teil 3 #shorts" | db8216da-edf2-4d7d-b532-45b55b9a6d06 | 71799674 | 26.12. 13:15 MEZ |
