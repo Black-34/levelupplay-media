@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "CHANGE THESE NOW",
+     80,
+     "w"
+    ],
+    [
+     "5 GTA 6 settings",
+     54,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "MOTION BLUR: 0",
+     80,
+     "w"
+    ],
+    [
+     "Display → Visual Effects",
+     48,
+     "b"
+    ],
+    [
+     "no more smearing",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "CAMERA SHAKE: OFF",
+     72,
+     "w"
+    ],
+    [
+     "Camera Bob 3–5",
+     48,
+     "b"
+    ],
+    [
+     "default is 10",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "AIM SENS: 5–6",
+     80,
+     "w"
+    ],
+    [
+     "keep Look at 7",
+     48,
+     "b"
+    ],
+    [
+     "Aim Assist 4",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_13_Boobie_Ike_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "FISHING: HOLD",
+     80,
+     "w"
+    ],
+    [
+     "Accessibility menu",
+     48,
+     "b"
+    ],
+    [
+     "no more stick circles",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_16_Real_Dimez_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "MINIMAP: ALWAYS",
+     76,
+     "w"
+    ],
+    [
+     "metric units · 24h clock",
+     48,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one was new?",
+  "y": 1180
+ }
+}

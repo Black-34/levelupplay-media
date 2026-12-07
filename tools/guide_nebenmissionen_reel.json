@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "5 SECRET MISSIONS",
+     76,
+     "w"
+    ],
+    [
+     "most players skip in GTA 6",
+     50,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "SKUNK APE",
+     88,
+     "w"
+    ],
+    [
+     "flyer: Rusty Anchor",
+     48,
+     "b"
+    ],
+    [
+     "hunt Leonida's Bigfoot",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "STRAWBERRY FARM",
+     74,
+     "w"
+    ],
+    [
+     "Ch. 2 · motel noticeboard",
+     48,
+     "b"
+    ],
+    [
+     "it gets weird...",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "MISSING TOURISTS",
+     74,
+     "w"
+    ],
+    [
+     "poster at the motel",
+     48,
+     "b"
+    ],
+    [
+     "Port Gellhorn mystery",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "AUDA CITY",
+     88,
+     "w"
+    ],
+    [
+     "Ch. 3 · crypto stunt show",
+     48,
+     "b"
+    ],
+    [
+     "near Vice Beach",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "UFO AT NIGHT",
+     80,
+     "w"
+    ],
+    [
+     "abandoned car near motel",
+     48,
+     "b"
+    ],
+    [
+     "→ permanent upgrades",
+     44,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which one first?",
+  "y": 1180
+ }
+}
