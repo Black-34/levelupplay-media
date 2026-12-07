@@ -291,3 +291,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fakten 6 Film-Geheimnisse (queue/67-fakten-06) – "Paul Walkers Auto in GTA 6?! 🎬 5 Film-Geheimnisse – Easter Eggs Teil 6 #shorts" | 72ddad6f-716b-4a7d-8bdf-f38d7d95d072 | 6607db8a | 23.12. 13:15 MEZ |
+# 07.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Cheats 1 (queue/68-guide-cheats-reel) – "GTA 6 Cheats sind ZURÜCK 🎮 4 Codes, die wirklich funktionieren – Teil 1 #shorts" | 052a49fe-98cd-436b-82d2-a364ad2e7de3 | 4a9e760a | 24.12. 13:15 MEZ |
+- 07.12.: Fakten 1, Fakten 2, Guide Geld (Freigabe 03.12.) NICHT veröffentlicht – laut Auftrag nur mit Ja in derselben Sitzung; wartet auf erneutes Ja.
