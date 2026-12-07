@@ -1,0 +1,167 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "6 STARS = NO ESCAPE",
+     80,
+     "w"
+    ],
+    [
+     "what every star level means",
+     46,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "1–2 STARS",
+     80,
+     "w"
+    ],
+    [
+     "roadblocks & ramming cars",
+     48,
+     "b"
+    ],
+    [
+     "1 star is easy to avoid",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "3 STARS",
+     80,
+     "w"
+    ],
+    [
+     "helis, boats & search dogs",
+     48,
+     "b"
+    ],
+    [
+     "hide under bridges",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "4–5 STARS",
+     80,
+     "w"
+    ],
+    [
+     "spike strips, then SWAT",
+     48,
+     "b"
+    ],
+    [
+     "big bank vault = 4 stars",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "HOLLOW = ALMOST CLEAR",
+     68,
+     "w"
+    ],
+    [
+     "red = they lost you, still searching",
+     40,
+     "b"
+    ],
+    [
+     "white = active chase",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "6 STARS?",
+     96,
+     "w"
+    ],
+    [
+     "chase never stops – run!",
+     46,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "How many stars was your record?",
+  "y": 1180
+ }
+}
