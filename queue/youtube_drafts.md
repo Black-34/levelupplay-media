@@ -324,3 +324,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Film-Easter-Eggs 2 (queue/74-fakten-07) – "Silent Hill & Pennywise in GTA 6?! 🎈 4 versteckte Film-Easter-Eggs #shorts" | 9eb1b95b-a8ad-4880-bfd2-903444df1d46 | 72d0d516 | 30.12. 13:15 MEZ |
+# 08.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Spuk-Orte (queue/75-guide-spuk-reel) – "Geh hier in GTA 6 NICHT nachts hin 👻 3 Spuk-Orte, die kaum einer kennt #shorts" | 24fefc72-e476-468f-8a61-3f3a39b37503 | 869fd585 | 31.12. 13:15 MEZ |
