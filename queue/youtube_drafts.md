@@ -310,3 +310,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Sammelkarten (queue/71-guide-karten-reel) – "Bis zu 1.000 $ für EINE Karte?! 🃏 GTA 6 Sammelkarten Guide #shorts" | 52826136-f212-4ca4-b993-827bef24121c | d3dda2f3 | 27.12. 13:15 MEZ |
+# 08.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Frühe Autos (queue/72-guide-fruehautos-reel) – "Das Fast & Furious Auto fast gratis?! 🏎️ 5 frühe Autos in GTA 6 #shorts" | 3ca78392-96dd-4ec9-b791-b7e98fda5dbe | 41f56df4 | 28.12. 13:15 MEZ |
