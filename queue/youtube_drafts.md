@@ -320,3 +320,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Criminal Profile (queue/73-guide-profil-reel) – "GTA 6 bewertet heimlich deine Verbrechen 😳 Criminal Profile erklärt #shorts" | b4238aaf-df9c-49d9-a17a-dc4b7411d8bd | 655114df | 29.12. 13:15 MEZ |
+# 08.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Film-Easter-Eggs 2 (queue/74-fakten-07) – "Silent Hill & Pennywise in GTA 6?! 🎈 4 versteckte Film-Easter-Eggs #shorts" | 9eb1b95b-a8ad-4880-bfd2-903444df1d46 | 72d0d516 | 30.12. 13:15 MEZ |
