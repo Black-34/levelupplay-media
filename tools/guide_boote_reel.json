@@ -1,0 +1,172 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.35,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "YOU CAN'T BUY BOATS",
+     62,
+     "w"
+    ],
+    [
+     "so here's how to get one",
+     46,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "1. JASON'S BOAT",
+     76,
+     "w"
+    ],
+    [
+     "free \u2013 dock behind his house",
+     42,
+     "b"
+    ],
+    [
+     "Key Lento",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "2. JET SKIS",
+     84,
+     "w"
+    ],
+    [
+     "pull a rider off one",
+     44,
+     "b"
+    ],
+    [
+     "all over the Keys",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_01_desktop.jpg",
+   "focus": 0.6,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "3. YACHTS",
+     84,
+     "w"
+    ],
+    [
+     "Leaf Links country club",
+     44,
+     "b"
+    ],
+    [
+     "need a KEY CLONER",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_19_Brian_Heder_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "WATCH THE FUEL",
+     72,
+     "w"
+    ],
+    [
+     "boats burn gas",
+     44,
+     "b"
+    ],
+    [
+     "no boat pump found yet",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.6,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "BOAT BROKEN?",
+     76,
+     "w"
+    ],
+    [
+     "leave Jason's boat \u2013",
+     46,
+     "b"
+    ],
+    [
+     "it respawns at his dock",
+     42,
+     "g"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Boat or supercar?",
+  "y": 1180
+ }
+}
