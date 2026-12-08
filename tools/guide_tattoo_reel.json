@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1250,"lines":[["11 TATTOO SHOPS",72,"w"],["most players miss them",46,"b"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["1. HYPER INK",80,"w"],["Little Cuba · illustrative",44,"b"],["Lucia's priciest: $13,990",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_16_Real_Dimez_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["2. BLACK SPOT",80,"w"],["Ocean Beach",46,"b"],["geometric & blackwork",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["3. INKED MERMAID",70,"w"],["Key Lento",46,"b"],["the shop in the Keys",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_13_Boobie_Ike_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["4. ELECTRIC FANG",70,"w"],["Stockyard",46,"b"],["Ultimate Edition only",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["7 MORE SHOPS",76,"w"],["Downtown, Hamlet, Ambrosia,",42,"b"],["Port Gellhorn & more",42,"g"]]}
+],"end_card":{"start":11.0,"question":"Tattoos: yes or no?","y":1180}}
