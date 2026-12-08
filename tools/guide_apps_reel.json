@@ -1,0 +1,162 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "YOUR PHONE IS A CHEAT",
+     66,
+     "w"
+    ],
+    [
+     "5 apps you need in GTA 6",
+     46,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "WAiNK",
+     86,
+     "w"
+    ],
+    [
+     "scan any car before you steal",
+     42,
+     "b"
+    ],
+    [
+     "hold UP, then hold R1 / RB",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "BuckMe",
+     86,
+     "w"
+    ],
+    [
+     "your bank – keep cash safe",
+     44,
+     "b"
+    ],
+    [
+     "not in your pocket!",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_05_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "RydeMe",
+     86,
+     "w"
+    ],
+    [
+     "cross the map fast",
+     46,
+     "b"
+    ],
+    [
+     "skip the trip for $100",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "SCOOTER BROS",
+     80,
+     "w"
+    ],
+    [
+     "they bring your car to you",
+     44,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "NO INTERNET!",
+     86,
+     "w"
+    ],
+    [
+     "no web browser in GTA 6",
+     44,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which app do you use most?",
+  "y": 1180
+ }
+}

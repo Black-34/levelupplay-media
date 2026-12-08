@@ -1,0 +1,162 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1250,
+   "lines": [
+    [
+     "YOU CAN'T BUY A HOUSE",
+     68,
+     "w"
+    ],
+    [
+     "in GTA 6 – here's why",
+     46,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "0 HOMES FOR SALE",
+     76,
+     "w"
+    ],
+    [
+     "safehouses come with the story",
+     42,
+     "b"
+    ],
+    [
+     "Jason & Lucia are on the run",
+     40,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "img": "assets/rockstar/shots/gta6_09_desktop.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "BUY GARAGES",
+     80,
+     "w"
+    ],
+    [
+     "Vice City Real Estate app",
+     46,
+     "b"
+    ],
+    [
+     "8 garages you can buy",
+     44,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "img": "assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "SAFEHOUSE = BASE",
+     76,
+     "w"
+    ],
+    [
+     "save, change clothes, rest",
+     44,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 11.0,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 1180,
+   "lines": [
+    [
+     "KEEP YOUR CAR",
+     80,
+     "w"
+    ],
+    [
+     "register it at Pay 'n' Spray",
+     44,
+     "b"
+    ],
+    [
+     "then park it in your garage",
+     42,
+     "g"
+    ]
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.2,
+   "img": "assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "y": 150,
+   "lines": [
+    [
+     "ALL GARAGES?",
+     86,
+     "w"
+    ],
+    [
+     "= 'Little Boxes' trophy",
+     46,
+     "b"
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "start": 11.0,
+  "question": "Which garage do you want first?",
+  "y": 1180
+ }
+}

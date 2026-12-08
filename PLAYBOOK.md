@@ -71,6 +71,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Beste Waffen und wo man sie bekommt (queue/53, 4 legendäre)
 - [x] Cheats Teil 1 (queue/68), Teil 2 Fahrzeug-Cheats (queue/69), Teil 3 Chaos-Cheats (queue/70); weitere Codes, sobald Quellen sie bestätigen
 - [x] Fehler, die Anfänger machen (queue/52)
+- [x] Häuser/Garagen (queue/79), Handy-Apps (queue/80), Autos klauen (queue/81)
 - [x] Sammelkarten (queue/71), 5 frühe Autos (queue/72), Criminal Profile (queue/73), Film-Easter-Eggs 2 (queue/74), Spuk-Orte (queue/75), Nebenmissionen (queue/76), Einstellungen (queue/77), Fahndungssterne 1-6 (queue/78)
 - [x] Angeln: Grundlagen (queue/07a) und Köder je Fisch (queue/07b) – Recherche in assets/research_angeln.md
 - [ ] Angeln weiter (Teil 3 mittlere Köder = queue/61; Teil 4 Süßwasser = queue/64; Teil 5 Candy-Cane-Köder + Cal-Aufgabe = queue/66) (Idee vom Nutzer): Reels je Gewässer/Region mit eigener Karte ("Diese 5 Fische fängst du am Steg"), Cal-Aufgabe Parrotfish > 2 lbs, Candy-Cane-Köder finden, Angel-Trophäen; YouTube-Video "Alle 35 Fische" sobald eigenes PS5-Gameplay (assets/gameplay/) da ist
