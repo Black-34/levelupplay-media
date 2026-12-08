@@ -316,3 +316,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Guide Frühe Autos (queue/72-guide-fruehautos-reel) – "Das Fast & Furious Auto fast gratis?! 🏎️ 5 frühe Autos in GTA 6 #shorts" | 3ca78392-96dd-4ec9-b791-b7e98fda5dbe | 41f56df4 | 28.12. 13:15 MEZ |
 - Veröffentlicht 08.12. (Freigabe 03.12.): Guide Angeln https://www.youtube.com/watch?v=MXLqy1-T_74 · Region Mount Kalaga https://www.youtube.com/watch?v=P0DjRL2VC5A · Guide Start https://www.youtube.com/watch?v=eefDQQoOrGA
 - Als Nächstes (09.12.): Fakten 3, Kofferraum, Loadout; danach (10.12.) Autos, Fehler.
+# 08.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Criminal Profile (queue/73-guide-profil-reel) – "GTA 6 bewertet heimlich deine Verbrechen 😳 Criminal Profile erklärt #shorts" | b4238aaf-df9c-49d9-a17a-dc4b7411d8bd | 655114df | 29.12. 13:15 MEZ |
