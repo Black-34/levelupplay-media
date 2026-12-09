@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["IS GTA+ WORTH IT?",66,"w"],["what it does in GTA 6",46,"b"],["$7.99 a month (US)",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["FREE ELEGY",80,"w"],["'90 Venturas BLVD widebody",44,"b"],["+ Crosstown garage (Ch. 3)",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_16_Real_Dimez_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["+10% CAR SALES",74,"w"],["on owned vehicles",44,"b"],["turn on GTA+ Boosts",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["-10% IN SHOPS",76,"w"],["guns, clothes, tattoos, mods",42,"b"],["at select stores",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_19_Brian_Heder_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["FREE RIDES",80,"w"],["scooters, bikes & metro",44,"b"],["RydeMe premium",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["CANCEL = ?",80,"w"],["car & garage stay yours",44,"b"],["discounts stop",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Would you pay for GTA+?","y":1180}}

@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["IS IT WORTH $20 MORE?",62,"w"],["GTA 6 Ultimate Edition",46,"b"],["$99.99 vs $79.99",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["5 EXTRA SHOPS",78,"w"],["Rideout Customs, Stock 305",44,"b"],["One-Eyed Willie's & more",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["50+ TATTOOS",80,"w"],["Electric Fang by FAILE",44,"b"],["only in Ultimate",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["'95 CHEETAH",80,"w"],["+ Paradise Garage",44,"b"],["+ Dominator Buggy",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["2 REVOLVERS",80,"w"],["from the Vercetti Estate",44,"b"],["+ engraved pistols",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["STORY MODE ONLY",72,"w"],["all extras are for story mode",42,"b"],["Standard or Ultimate?",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Standard or Ultimate?","y":1180}}
