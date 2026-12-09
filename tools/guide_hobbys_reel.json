@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1250,"lines":[["NOT JUST CRIME",76,"w"],["6 things to do in Leonida",46,"b"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["1. 40 RACES",80,"w"],["blue race icons on the map",42,"b"],["win 20 for a trophy",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["2. POOL",84,"w"],["8-ball vs bar regulars",44,"b"],["7 opponents to beat",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["3. MINI GOLF",76,"w"],["King Gator & more",44,"b"],["3 courses",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["4. 100 HOOPS",76,"w"],["basketball all over the map",42,"b"],["score once at each",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_09_desktop.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["5. DRONE RACES",72,"w"],["6. HUNTING",72,"w"],["Top Fun · Bret's Target Decks",40,"b"]]}
+],"end_card":{"start":11.0,"question":"Which one first?","y":1180}}
