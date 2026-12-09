@@ -342,3 +342,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Fahndungssterne (queue/78-guide-sterne-reel) – "Bei 6 Sternen gibt's KEIN Entkommen 🚨 Alle GTA 6 Fahndungsstufen erklärt #shorts" | 4b368923-9f0d-496f-869c-d335972037f7 | 9f03c449 | 03.01. 13:15 MEZ |
+# 09.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Haus/Garagen (queue/79-guide-haus-reel) – "In GTA 6 kannst du KEIN Haus kaufen 😳 Das kannst du stattdessen besitzen #shorts" | 728188cf-c3ab-4ccd-ad96-d12690913f20 | 4558ea90 | 04.01. 13:15 MEZ |
