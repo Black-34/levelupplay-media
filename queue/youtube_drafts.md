@@ -328,3 +328,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Spuk-Orte (queue/75-guide-spuk-reel) – "Geh hier in GTA 6 NICHT nachts hin 👻 3 Spuk-Orte, die kaum einer kennt #shorts" | 24fefc72-e476-468f-8a61-3f3a39b37503 | 869fd585 | 31.12. 13:15 MEZ |
+# 09.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Nebenmissionen (queue/76-guide-nebenmissionen-reel) – "5 geheime GTA 6 Nebenmissionen, die fast jeder überspringt 👀 #shorts" | 4795a8dc-6f27-40b5-94dc-9e6f3fe75c09 | 87803167 | 01.01. 13:15 MEZ |
