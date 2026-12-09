@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["START THIS ON DAY 1",70,"w"],["5 platinum tips for GTA 6",46,"b"],["0 missable trophies",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["1. SCAN CARS",80,"w"],["WAiNK app: hold Up + R1",44,"b"],["200 of 277 needed",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["2. STUDY ANIMALS",72,"w"],["lock on L2, study with R1",44,"b"],["100 of 255 needed",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_13_Boobie_Ike_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["3. CARD SETS",80,"w"],["finish 3 full sets",44,"b"],["start: Wrestling & Dancers",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["4. MEDITATE TWICE",72,"w"],["as Jason AND Lucia",44,"b"],["each spot counts +2",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["5. NO STRESS",80,"w"],["free roam after the story",44,"b"],["0 online trophies",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Going for platinum?","y":1180}}
