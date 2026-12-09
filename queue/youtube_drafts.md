@@ -338,3 +338,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Einstellungen (queue/77-guide-settings-reel) – "Ändere DIESE 5 GTA 6 Einstellungen sofort ⚙️ Nr. 1 macht das Bild schärfer #shorts" | 84107326-18af-4ca7-b4c3-550c40bfb397 | 8ea96b20 | 02.01. 13:15 MEZ |
+# 09.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Fahndungssterne (queue/78-guide-sterne-reel) – "Bei 6 Sternen gibt's KEIN Entkommen 🚨 Alle GTA 6 Fahndungsstufen erklärt #shorts" | 4b368923-9f0d-496f-869c-d335972037f7 | 9f03c449 | 03.01. 13:15 MEZ |
