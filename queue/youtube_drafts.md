@@ -332,3 +332,5 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Nebenmissionen (queue/76-guide-nebenmissionen-reel) – "5 geheime GTA 6 Nebenmissionen, die fast jeder überspringt 👀 #shorts" | 4795a8dc-6f27-40b5-94dc-9e6f3fe75c09 | 87803167 | 01.01. 13:15 MEZ |
+- Veröffentlicht 09.12. (Freigabe 03.12.): Fakten Teil 3 https://www.youtube.com/watch?v=DTzXxsRNyYw · Guide Kofferraum https://www.youtube.com/watch?v=Qu-4rA82Roo · Guide Loadout https://www.youtube.com/watch?v=unQEjOirROQ
+- Als Letztes (10.12.): Guide Autos, Guide Fehler.
