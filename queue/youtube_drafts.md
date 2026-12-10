@@ -360,3 +360,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Boote (queue/82-guide-boote-reel) – "Boote kann man in GTA 6 NICHT kaufen 🚤 So bekommst du trotzdem eins #shorts" | 08f278b8-fbf9-48c5-a475-8a9bd75b42da | 7f264579 | 07.01. 13:15 MEZ |
+# 10.12. (Nacht) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Tattoo-Studios (queue/83-guide-tattoo-reel) – "GTA 6 hat 11 Tattoo-Studios 🖋️ Diese 4 musst du kennen #shorts" | 06623a5b-056b-467b-8652-202af65ad82e | 70f97780 | 08.01. 13:15 MEZ |
