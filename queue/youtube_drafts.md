@@ -346,3 +346,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Haus/Garagen (queue/79-guide-haus-reel) – "In GTA 6 kannst du KEIN Haus kaufen 😳 Das kannst du stattdessen besitzen #shorts" | 728188cf-c3ab-4ccd-ad96-d12690913f20 | 4558ea90 | 04.01. 13:15 MEZ |
+# 10.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Handy-Apps (queue/80-guide-apps-reel) – "Dein GTA 6 Handy ist fast ein Cheat 📱 Diese 5 Apps musst du kennen #shorts" | 31b4900a-92cf-4b05-9214-19e73b20573e | 44afb517 | 05.01. 13:15 MEZ |
