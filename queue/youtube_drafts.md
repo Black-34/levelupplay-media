@@ -352,3 +352,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Guide Handy-Apps (queue/80-guide-apps-reel) – "Dein GTA 6 Handy ist fast ein Cheat 📱 Diese 5 Apps musst du kennen #shorts" | 31b4900a-92cf-4b05-9214-19e73b20573e | 44afb517 | 05.01. 13:15 MEZ |
 - Veröffentlicht 10.12. (Freigabe 03.12.): Guide Autos https://www.youtube.com/watch?v=jKttaI7iR2g · Guide Fehler https://www.youtube.com/watch?v=R-BR5llaIgA
 - Damit sind alle Entwürfe aus dem Ja vom 03.12. draußen. Entwürfe ab Ordner 53 brauchen ein neues Ja.
+# 10.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Autos klauen (queue/81-guide-klauen-reel) – "So klaust du Autos in GTA 6 wie ein Profi 🚗 Ohne dass die Cops es merken #shorts" | 735b3109-8892-4def-bcaa-db75a6883575 | 8293cad6 | 06.01. 13:15 MEZ |
