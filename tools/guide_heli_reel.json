@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["FREE HELICOPTER",70,"w"],["in Chapter 1 – no stars",46,"b"],["GTA 6 aircraft guide",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["MAVERICK",80,"w"],["Southwind docks, Goose Key",44,"b"],["gate east of Sherwin Boatworks",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["SEAPLANE TOO",76,"w"],["Mammoth Dodo near the same docks",40,"b"],["take off from water",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["LOOK FOR THE H",74,"w"],["rooftop helipads on the map",44,"b"],["elevator up to the roof",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["BUZZARD = RISK",74,"w"],["Mile Zero Air Station",44,"b"],["military base – wanted level",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["WATCH THE FUEL",74,"w"],["aircraft can run dry",44,"b"],["plan your landing",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Heli or plane?","y":1180}}

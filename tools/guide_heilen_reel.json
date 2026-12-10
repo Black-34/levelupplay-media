@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["STOP WAITING",76,"w"],["health only refills partly",46,"b"],["GTA 6 healing guide",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["ZOMBIX",84,"w"],["main healing item",46,"b"],["keep some in your loadout",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_13_Boobie_Ike_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["CHECK THE HEART",72,"w"],["pink = heals to full",46,"b"],["orange = extra health",44,"v"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["SLEEP IT OFF",78,"w"],["safehouse bed = full health",44,"b"],["+ Focus & stamina",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_15_DreQuan_Priest_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["DON'T SPAM PILLS",70,"w"],["tolerance makes them weaker",44,"b"],["use cover instead",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["PUT ON ARMOR",76,"w"],["hold L1/LB, then R1/RB",44,"b"],["select armor, press X/A",40,"g"]]}
+],"end_card":{"start":11.0,"question":"How do you heal?","y":1180}}
