@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["61 ANIMALS",80,"w"],["you can hunt in Leonida",46,"b"],["GTA 6 hunting guide",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_12_Cal_Hampton_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["USE FOCUS",80,"w"],["tracks turn into a trail",46,"b"],["white = far, yellow = close",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["STUDY FIRST",80,"w"],["binoculars or scope",46,"b"],["shows best weapon + value",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["RIGHT GUN",80,"w"],["big: Shrewsbury SM-69",46,"b"],["small: Wortham W-22",44,"v"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["MOUNT KALAGA",76,"w"],["deer, boar & turkeys",46,"b"],["swamps: gators & crocs",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["SELL TO BRET",76,"w"],["clean kill = more money",46,"b"],["bring a car for carcasses",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Best animal to hunt?","y":1180}}

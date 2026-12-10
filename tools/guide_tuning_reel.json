@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_16_Real_Dimez_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["14 MOD SHOPS",80,"w"],["but only 1 is right for your car",42,"b"],["GTA 6 tuning guide",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["FIND THE SPECIALIST",64,"w"],["blue wrench on the map",46,"b"],["full catalog: rims, bodykits",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["TUNER & LOWRIDER",66,"w"],["Vice Auto Customs",46,"b"],["Lowballers Customs",44,"v"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_13_Boobie_Ike_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["MUSCLE & LUXURY",66,"w"],["Capri Classic",46,"b"],["Euroform Automotive",44,"v"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_18_Brian_Heder_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["HOT RODS & OFF-ROAD",62,"w"],["Stockyard Speedshop",46,"b"],["Wasteland Off-Road",44,"v"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["STOLEN CAR?",76,"w"],["Pay 'n' Spray first",46,"b"],["mod shops can't register it",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Which car do you tune?","y":1180}}
