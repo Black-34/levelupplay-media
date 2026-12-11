@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["DON'T LOSE HOURS",70,"w"],["how to save in GTA 6",46,"b"],["most players miss this",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["PAUSE > GAME",80,"w"],["> Save Game",46,"b"],["works in free roam",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_18_Brian_Heder_03.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["ONLY 15 SLOTS",78,"w"],["+ 1 autosave",46,"b"],["autosave overwrites itself",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_16_Real_Dimez_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["GREYED OUT?",80,"w"],["no saving during missions",46,"b"],["finish it, then save",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_15_DreQuan_Priest_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["USED CHEATS?",80,"w"],["saving can be blocked",46,"b"],["restart the game to fix",40,"v"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["SAVE BEFORE",80,"w"],["big missions & choices",46,"b"],["rotate your slots",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Ever lost your progress?","y":1180}}
