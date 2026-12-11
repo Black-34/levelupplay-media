@@ -72,7 +72,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Cheats Teil 1 (queue/68), Teil 2 Fahrzeug-Cheats (queue/69), Teil 3 Chaos-Cheats (queue/70); weitere Codes, sobald Quellen sie bestätigen
 - [x] Fehler, die Anfänger machen (queue/52)
 - [x] Jagd (queue/90), Tuning-Shops (queue/91)
-- [x] Friseure & Salons (queue/93)
+- [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
 - [x] Häuser/Garagen (queue/79), Handy-Apps (queue/80), Autos klauen (queue/81), Boote & Jetskis (queue/82), Tattoo-Studios (queue/83), Freizeit-Aktivitäten (queue/84)
 - [x] Sammelkarten (queue/71), 5 frühe Autos (queue/72), Criminal Profile (queue/73), Film-Easter-Eggs 2 (queue/74), Spuk-Orte (queue/75), Nebenmissionen (queue/76), Einstellungen (queue/77), Fahndungssterne 1-6 (queue/78)
