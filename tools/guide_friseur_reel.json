@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["18 HAIR SALONS",74,"w"],["barbers & beauty salons",46,"b"],["GTA 6 glow-up guide",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["START HERE",80,"w"],["Barnacle Beauties",46,"b"],["Key Lento",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["NAILS + MAKEUP",74,"w"],["Gabriel Wexler · Oomph!",44,"b"],["Hair By Clair, Capri",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_15_DreQuan_Priest_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["BARBER + BAR",78,"w"],["Clip & Fade, Stockyard",46,"b"],["fresh fade guaranteed",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["46 HAIRSTYLES",76,"w"],["Sara's Unisex Salon, Hamlet",44,"b"],["Ultimate Edition only",40,"v"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_11_Cal_Hampton_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["$15 - $215",80,"w"],["price per look",46,"b"],["16 beards to try",40,"g"]]}
+],"end_card":{"start":11.0,"question":"Which look are you going for?","y":1180}}
