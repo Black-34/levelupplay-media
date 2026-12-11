@@ -364,3 +364,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Tattoo-Studios (queue/83-guide-tattoo-reel) – "GTA 6 hat 11 Tattoo-Studios 🖋️ Diese 4 musst du kennen #shorts" | 06623a5b-056b-467b-8652-202af65ad82e | 70f97780 | 08.01. 13:15 MEZ |
+# 11.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Freizeit-Aktivitäten (queue/84-guide-hobbys-reel) – "GTA 6 ist nicht nur Verbrechen 😎 6 Freizeit-Aktivitäten, die kaum einer kennt #shorts" | ad3d8ecd-6fb6-4852-bf0c-e5e3b14a9cff | 76cdeff7 | 09.01. 13:15 MEZ |
