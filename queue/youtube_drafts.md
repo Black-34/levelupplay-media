@@ -372,3 +372,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Platin-Tipps (queue/85-guide-trophaeen-reel) – "GTA 6 Platin: Fang DAMIT am ersten Tag an 🏆 5 Tipps, keine Trophäe verpassbar #shorts" | e729731d-bf5f-43b0-afa5-005d6ea59bff | a05c7182 | 10.01. 13:15 MEZ |
+# 11.12. (Nachmittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Ultimate Edition (queue/86-guide-ultimate-reel) – "Lohnt sich die GTA 6 Ultimate Edition? 🤔 Das steckt für 20 $ mehr drin #shorts" | e0a78dda-3c66-49cd-b0d4-45a4f6a76078 | 1beeb41e | 11.01. 13:15 MEZ |
