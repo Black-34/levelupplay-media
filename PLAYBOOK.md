@@ -65,7 +65,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Alle Fitnessstudios auf der Karte (queue/34a, Karte vom Nutzer)
 - [x] Die schnellsten Autos (queue/51, Top 5 nach Speed-Wert)
 - [x] In welchen Autos kann man Sachen lagern (queue/49 Kofferraum, queue/50 Loadout)
-- [x] Outfit-Tipps: Heat senken (queue/54); beste Looks noch offen
+- [x] Outfit-Tipps: Heat senken (queue/54); Kleidungsläden & Looks (queue/92)
 - [x] Erste Dinge, die du tun solltest (queue/47, 5 Tipps)
 - [x] Geheime Geld-Verstecke: Tresor-Codes (queue/62); weitere Codes + Stat-Boosts (queue/63) – mehr möglich
 - [x] Beste Waffen und wo man sie bekommt (queue/53, 4 legendäre)

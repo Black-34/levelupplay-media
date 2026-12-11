@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_07_Lucia_Caminos_05.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["67 CLOTHING STORES",72,"w"],["+ 17 shoe stores",46,"b"],["GTA 6 style guide",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["5 CATEGORIES",76,"w"],["Casual 17 · Sport 11 · Formal 10",42,"b"],["Souvenir 24 · Thrift 5",42,"v"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_15_DreQuan_Priest_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["SPORTSWEAR",76,"w"],["Eris mega store, Downtown",46,"b"],["2 floors of sneakers",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_17_Raul_Bautista_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["SUITS",80,"w"],["Ferruccio Tucci",46,"b"],["Ocean Beach & more",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_14_Boobie_Ike_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["THRIFT FINDS",74,"w"],["Dr Froogal, Stockyard",46,"b"],["vintage & biker jackets",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["STOCK 305",80,"w"],["Ultimate Edition only",46,"b"],["also in Stockyard",40,"g"]]}
+],"end_card":{"start":11.0,"question":"What's your go-to outfit?","y":1180}}
