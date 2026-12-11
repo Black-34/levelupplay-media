@@ -376,3 +376,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Ultimate Edition (queue/86-guide-ultimate-reel) – "Lohnt sich die GTA 6 Ultimate Edition? 🤔 Das steckt für 20 $ mehr drin #shorts" | e0a78dda-3c66-49cd-b0d4-45a4f6a76078 | 1beeb41e | 11.01. 13:15 MEZ |
+# 11.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide GTA+ (queue/87-guide-gtaplus-reel) – "Lohnt sich GTA+ in GTA 6? 🤔 Das bekommst du für 7,99 $ im Monat #shorts" | 54be278e-3d37-4a20-a188-3b730e2765ba | f9694b70 | 12.01. 13:15 MEZ |
