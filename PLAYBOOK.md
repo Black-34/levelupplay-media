@@ -20,13 +20,15 @@ Reichweite aufbauen mit GTA 6 (später weitere Spiele), dann eigene Spiele bewer
 ## Wachstumsplan (ab 21.11.2026)
 Ziel: in 30 Tagen die ersten 1.000 Follower auf Instagram, dann Reichweite auf YouTube Shorts aufbauen.
 
-### Tagesplan Instagram (4 Durchläufe: 10:47, 14:47, 18:47, 21:47)
-- 10:47 Reel aus einer Serie (Radio, Figuren, Regionen)
-- 14:47 Reel (Karussells pausiert bis 300 Follower – Auswertung 22.11.: Karussells erreichten nur 2-3 Konten). Fertige Karussell-Ordner überspringen, bis die Grenze erreicht ist.
-- 18:47 Reel mit dem stärksten Thema des Tages (bester Hook)
-- 21:47 Reel als Trial Reel (create_video_post mit trial_params graduation_strategy SS_PERFORMANCE): erreicht nur Nicht-Follower. Stand 25.11.: Instagram lehnt ab ("zu wenige Follower") → dann sofort als normalen Reel posten
-Wenn die Warteschlange nur Reels hat, ist das in Ordnung; Karussells bei Nachschub mit einplanen.
+### Kurswechsel 12.12. (Nutzer: "kein Follower-Wachstum, immer dasselbe")
+Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Skip 55-75 %. Nur 4 Ausreißer >1.000: eigener Gameplay-Clip Hupe/Polizist (1.128, Skip 27 %, Ø 11,4 s), Fitnessstudios-Karte mit Figur vorn (1.166), Bigfoot-Fundort mit Karte (1.161, 19 Saves), Region Grassrivers (1.072). Die Tipp-Listen-Reels (Guide 72-97) liegen alle bei ~90-130 → Format eingestellt.
+- Keine neuen Tipp-Listen-Reels (Figurenbild + 6 Textzeilen) mehr produzieren. Vorhandene Ordner 90-97 nur noch als Lückenfüller.
+- Vorrang: 1) eigene Gameplay-Clips des Nutzers (bester Wert), 2) "geheimer Ort / wo finde ich X" mit Karte + Figur vorn (Bigfoot/Fitness-Muster), 3) Regionen-Reels.
+- Fremde YouTube-/TikTok-Videos werden NICHT verwendet, auch nicht ohne Stimme (Urheberrecht des Aufnehmenden, Content-ID/Duplikat-Erkennung drückt Reichweite oder sperrt Konto).
 
+### Tagesplan Instagram (ab 12.12.: 2 Posts statt 4)
+- 10:47 und 18:47: je ein Reel nach obiger Rangfolge.
+- 14:47 und 21:47: nichts posten – nur Kommentare beantworten und Nachschub im neuen Format bauen.
 ### Jeder Durchlauf zusätzlich
 - Keine automatische Story (siehe Abschnitt Stories).
 - Auf alle echten Kommentare antworten, möglichst mit Gegenfrage (bringt mehr Kommentare).
