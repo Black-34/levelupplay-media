@@ -380,3 +380,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide GTA+ (queue/87-guide-gtaplus-reel) – "Lohnt sich GTA+ in GTA 6? 🤔 Das bekommst du für 7,99 $ im Monat #shorts" | 54be278e-3d37-4a20-a188-3b730e2765ba | f9694b70 | 12.01. 13:15 MEZ |
+# 12.12. (Morgen) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Helikopter (queue/88-guide-heli-reel) – "Gratis Helikopter in GTA 6 schon in Kapitel 1 🚁 Ohne Fahndung! #shorts" | 5870643a-97dd-4a70-a128-2ca85f163467 | 89fc6bf4 | 13.01. 13:15 MEZ |
