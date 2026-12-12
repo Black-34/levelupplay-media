@@ -1,0 +1,101 @@
+# Reel "2 geheime Radiosender" – Figur vorn (Lucia), dann Leonida-Karte des Nutzers mit Zoom auf Vice City
+# Quellen: Red Bull (redbull.com/us-en/gta-6-easter-eggs), ConquestCapped (conquestcapped.com/guides/gta-6/easter-eggs/)
+import subprocess, os, math, sys
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = sys.argv[1] if len(sys.argv) > 1 else f"{REPO}/queue/98-ort-geheimradio-reel"
+os.makedirs(OUT, exist_ok=True)
+TMP = OUT + "/_frames"; os.makedirs(TMP, exist_ok=True)
+W, H, FPS, DUR = 1080, 1920, 30, 14.0
+FI = "/usr/share/fonts/opentype/inter/"
+def F(n, s): return ImageFont.truetype(FI + n, s)
+BLUE = (58, 160, 255); VIOLET = (155, 92, 255); WHITE = (255, 255, 255); RED = (230, 25, 35)
+
+m = Image.open(f"{REPO}/assets/maps/leonida_karte_nutzer.jpg").convert("RGB")
+OY = (H - m.height) // 2
+world = m.resize((int(m.width * H / m.height), H)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(30))
+d = ImageDraw.Draw(world, "RGBA"); d.rectangle((0, 0, W, H), fill=(0, 0, 0, 110))
+world.paste(m, (0, OY))
+VC = (700, 625 + OY)          # Vice City auf der Nutzer-Karte
+
+KF = [(0.0, 540, 960, 1.0), (3.0, 540, 960, 1.0), (5.0, VC[0], VC[1], 2.6), (DUR, VC[0], VC[1], 2.8)]
+def ease(t): return t*t*(3-2*t)
+def cam(t):
+    for (t0,x0,y0,s0),(t1,x1,y1,s1) in zip(KF, KF[1:]):
+        if t0 <= t <= t1:
+            k = ease((t - t0) / (t1 - t0))
+            return x0+(x1-x0)*k, y0+(y1-y0)*k, math.exp(math.log(s0)+(math.log(s1)-math.log(s0))*k)
+    return KF[-1][1:]
+
+def box(d, y, t, sz, col, outline=None, font="Inter-Black.otf"):
+    f = F(font, sz); tw = d.textlength(t, font=f)
+    d.rounded_rectangle((W/2-tw/2-28, y-14, W/2+tw/2+28, y+sz+22), 22, fill=(0,0,0,215), outline=outline, width=6)
+    d.text((W/2, y), t, font=f, fill=col, anchor="ma", stroke_width=3, stroke_fill=(0,0,0))
+
+def card(num, title, lines, accent):
+    im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
+    y0 = 1120; h = 150 + len(lines) * 66
+    d.rounded_rectangle((50, y0, W-50, y0+h), 30, fill=(8, 8, 14, 235), outline=accent, width=6)
+    d.text((90, y0+28), num, font=F("Inter-Black.otf", 64), fill=accent)
+    d.text((90 + d.textlength(num, font=F("Inter-Black.otf", 64)) + 24, y0+28), title, font=F("Inter-Black.otf", 64), fill=WHITE)
+    for k, ln in enumerate(lines):
+        d.text((90, y0+130+k*66), ln, font=F("Inter-Bold.otf", 44), fill=WHITE)
+    return im
+
+top = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(top)
+box(d, 130, "SECRET RADIO · VICE CITY", 60, WHITE, BLUE)
+c1 = card("#1", "THE VAULT", ["House & Techno", "Nightclub in Downtown Vice City", "Scan the red gas-mask poster", "with the WAiNK app (R1 / RB)"], BLUE)
+c2 = card("#2", "SNIPER OF LA PERLE", ["Scan 4 flyers in La Perle:", "Drip Drops · Twa Ponya Tattoo", "Aunt Zola's Soul Food", "Jack of Hearts studio (Ch. 3)"], VIOLET)
+end = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(end)
+box(d, 300, "SAVE THIS FOR LATER!", 76, WHITE, RED)
+box(d, 1300, "Which station do you play?", 60, WHITE)
+d.text((W/2, 1450), "@levelupplay2026 auf YouTube, TikTok & Instagram", font=F("Inter-Bold.otf", 34), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
+wm = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(wm)
+logo = Image.open(f"{REPO}/assets/brand/watermark.png").convert("RGBA"); logo.thumbnail((170, 170)); wm.alpha_composite(logo, (W-logo.width-36, 1680))
+d.text((W/2, H-60), "Fan content · not affiliated with Rockstar Games", font=F("Inter-Regular.otf", 26), fill=(255,255,255,170), anchor="mm")
+
+# Einstieg: Lucia (Figur vorn), Text nur darunter
+fi = Image.open(f"{REPO}/assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg").convert("RGB").crop((200, 0, 2360, 2160))
+FS, FY = 1080, 120
+intro = Image.new("RGBA", (W, H), (8, 8, 12, 255)); d = ImageDraw.Draw(intro)
+box(d, 1290, "2 SECRET RADIO STATIONS", 70, WHITE, BLUE)
+box(d, 1430, "not on your radio wheel", 54, WHITE, None, "Inter-Bold.otf")
+d.text((W/2, H-60), "Fan content · not affiliated with Rockstar Games", font=F("Inter-Regular.otf", 26), fill=(255,255,255,170), anchor="mm")
+intro.alpha_composite(logo, (W-logo.width-36, 1680))
+def intro_at(t):
+    z = 1.0 + 0.08 * min(t / 3.3, 1)
+    cw = fi.width / z; x0 = (fi.width - cw) * 0.3; y0 = (fi.height - cw) * 0.3
+    fr = intro.copy(); fr.paste(fi.resize((FS, FS), Image.BICUBIC, box=(x0, y0, x0+cw, y0+cw)), (0, FY)); return fr
+
+def fade(img, a):
+    if a >= 1: return img
+    r = img.copy(); r.putalpha(r.getchannel("A").point(lambda v: int(v*a))); return r
+
+N = int(DUR * FPS)
+for i in range(N):
+    t = i / FPS
+    cx, cy, s = cam(t)
+    cw, ch = W / s, H / s
+    x0, y0 = min(max(cx - cw/2, 0), W - cw), min(max(cy - ch/2, 0), H - ch)
+    fr = world.resize((W, H), Image.BICUBIC, box=(x0, y0, x0+cw, y0+ch)).convert("RGBA")
+    d = ImageDraw.Draw(fr)
+    p = (t * 1.2) % 1.0
+    sx, sy = (VC[0] - x0) * s, (VC[1] - y0) * s
+    for k, col in enumerate((BLUE, VIOLET)):
+        q = (p + k * 0.5) % 1.0; r = (40 + 70 * q) * s
+        d.ellipse((sx-r, sy-r, sx+r, sy+r), outline=col + (int(255*(1-q)),), width=max(4, int(2.5*s)))
+    fr.alpha_composite(wm)
+    if 3.0 < t < 11.4: fr.alpha_composite(fade(top, min(1, (t - 3.0) / 0.3, (11.4 - t) / 0.3)))
+    if 5.0 < t < 8.2: fr.alpha_composite(fade(c1, min(1, (t - 5.0) / 0.3, (8.2 - t) / 0.3)))
+    if 8.2 < t < 11.4: fr.alpha_composite(fade(c2, min(1, (t - 8.2) / 0.3, (11.4 - t) / 0.3)))
+    if t < 3.3: fr.alpha_composite(fade(intro_at(t), min(1, (3.3 - t) / 0.3)))
+    if t > 11.3: fr.alpha_composite(fade(end, min(1, (t - 11.3) / 0.4)))
+    fr.convert("RGB").save(f"{TMP}/{i:04d}.jpg", quality=92)
+
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{TMP}/%04d.jpg",
+                "-i", f"{REPO}/audio/levelup_vicecity_synthwave.mp3", "-t", str(DUR),
+                "-af", f"afade=t=in:d=0.3,afade=t=out:st={DUR-1.2}:d=1.2", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                "-profile:v", "high", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+                f"{OUT}/video.mp4"], check=True)
+subprocess.run(["rm", "-rf", TMP])
+print("ok", OUT)

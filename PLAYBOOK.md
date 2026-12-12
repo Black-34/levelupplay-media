@@ -75,6 +75,8 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Fehler, die Anfänger machen (queue/52)
 - [x] Jagd (queue/90), Tuning-Shops (queue/91)
 - [x] Abschlepphof/Impound (queue/97)
+- [x] Geheime Radiosender The Vault + Sniper of La Perle (queue/98, neues Format Figur + Karte, tools/make_secret_radio.py)
+- [ ] Weitere "geheimer Ort"-Ideen (belegt bei Red Bull/ConquestCapped): Funkturm-Osterei (South Vice-Dale), Vice-City-Portal/Tommy-Outfit (Key Lento → Turtle Head), Jetski-Hund, Dexter-Wohnung, Belville-Haus aus San Andreas
 - [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94), Speichern (queue/95), Jason/Lucia wechseln (queue/96)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
 - [x] Häuser/Garagen (queue/79), Handy-Apps (queue/80), Autos klauen (queue/81), Boote & Jetskis (queue/82), Tattoo-Studios (queue/83), Freizeit-Aktivitäten (queue/84)
