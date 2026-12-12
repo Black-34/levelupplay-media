@@ -384,3 +384,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Helikopter (queue/88-guide-heli-reel) – "Gratis Helikopter in GTA 6 schon in Kapitel 1 🚁 Ohne Fahndung! #shorts" | 5870643a-97dd-4a70-a128-2ca85f163467 | 89fc6bf4 | 13.01. 13:15 MEZ |
+# 12.12. (Mittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Heilen (queue/89-guide-heilen-reel) – "So heilst du dich in GTA 6 richtig ❤️ 5 Tipps, die kaum einer kennt #shorts" | b9253b3c-7162-40c1-8583-c0eefffd5108 | b96abad0 | 14.01. 13:15 MEZ |
