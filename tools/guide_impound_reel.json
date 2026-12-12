@@ -1,0 +1,8 @@
+{"scenes":[
+ {"start":0.0,"end":2.2,"img":"assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["CAR GONE?",84,"w"],["it's at the police impound",46,"b"],["get it back - 2 ways",40,"g"]]},
+ {"start":2.2,"end":4.4,"img":"assets/rockstar/shots/gta6_05_desktop.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["WHY IT HAPPENS",74,"w"],["car left in a police search area",42,"b"],["or arrested while driving",40,"g"]]},
+ {"start":4.4,"end":6.6,"img":"assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["WAY 1: STEAL IT",72,"w"],["drive into the lot, take it back",42,"b"],["free - but cops will chase you",40,"g"]]},
+ {"start":6.6,"end":8.8,"img":"assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["SNEAK IN",80,"w"],["Port Gellhorn lot has openings",42,"b"],["plan your escape route first",40,"g"]]},
+ {"start":8.8,"end":11.0,"img":"assets/rockstar/shots/gta6_10_Lucia_Caminos_04.jpg","focus":0.5,"zoom":[1.0,1.1],"y":1180,"lines":[["WAY 2: SCOOTER BROS",62,"w"],["phone app, unlocks in Chapter 2",42,"b"],["fee grows with distance",40,"g"]]},
+ {"start":11.0,"end":13.2,"img":"assets/rockstar/shots/gta6_03_Jason_Duval_02.jpg","focus":0.5,"zoom":[1.0,1.1],"y":150,"lines":[["GO PREMIUM",80,"w"],["use leftover daily credits",46,"b"],["instead of paying cash",40,"v"]]}
+],"end_card":{"start":11.0,"question":"Steal it back or pay?","y":1180}}
