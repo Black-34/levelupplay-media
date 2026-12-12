@@ -392,3 +392,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Jagd (queue/90-guide-jagd-reel) – "61 Tiere jagen in GTA 6 🦌 So machst du damit richtig Geld #shorts" | 0e923e49-e06f-4c05-a8aa-ad86665a764d | cb17f869 | 15.01. 13:15 MEZ |
+# 13.12. (Nacht) – über Windsor direkt hochgeladen und geplant (Nutzer hat Ja zur Spiele-Werbung gegeben)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Global Fighters Blaze (queue/91z-spiel-gf-blaze) – "Blaze in London 🔥 Global Fighters Elemental #shorts" | YouTube-Video Y4n5zr9_InM (Windsor, kein vidIQ-Entwurf) | – | 13.12. 12:15 (UTC+3), automatisch öffentlich |
