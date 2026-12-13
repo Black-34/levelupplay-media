@@ -396,3 +396,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Global Fighters Blaze (queue/91z-spiel-gf-blaze) – "Blaze in London 🔥 Global Fighters Elemental #shorts" | YouTube-Video Y4n5zr9_InM (Windsor, kein vidIQ-Entwurf) | – | 13.12. 12:15 (UTC+3), automatisch öffentlich |
+# 13.12. (Vormittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Geheime Radiosender (queue/98-ort-geheimradio-reel) – "2 geheime Radiosender in GTA 6 📻🤫 Nicht im Radio-Rad! #shorts" | 56135310-4a8a-4f1d-8ab5-55498173f95f | 9060266b | 16.01. 13:15 MEZ |
