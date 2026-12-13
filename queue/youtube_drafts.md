@@ -400,3 +400,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geheime Radiosender (queue/98-ort-geheimradio-reel) – "2 geheime Radiosender in GTA 6 📻🤫 Nicht im Radio-Rad! #shorts" | 56135310-4a8a-4f1d-8ab5-55498173f95f | 9060266b | 16.01. 13:15 MEZ |
+# 13.12. (Abend) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Vice-City-Portal (queue/99-ort-vicecity-portal-reel) – "Tommy Vercettis Hemd in GTA 6 🌴 Das geheime Vice-City-Portal #shorts" | 1d2e16ca-76c3-4c1e-9482-ec7726121a6e | 49200e9f | 17.01. 13:15 MEZ |
