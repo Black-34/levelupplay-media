@@ -420,3 +420,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 14.12. (Abend) – Nutzer: "Ja immer" → veröffentlicht
 - Frost (87ab6eb1…) veröffentlicht, Lumi Türkei (24a0cdf1…) veröffentlicht, Geheimradio (56135310…) veröffentlicht – je zur geplanten Zeit.
 - Vice-City-Portal (1d2e16ca…, rev 49200e9f) und Geisterschiff (d3f67825…, rev c72ea4cd): vidIQ-Tageslimit (3) erreicht → werden nach Reset 15.12. 08:00 UTC veröffentlicht.
+# 14.12. (21:47) – Spiele-Werbung, Entwurf wartet auf Ja (vidIQ-Tageslimit heute erreicht)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Global Fighters Gale (queue/95z-spiel-gf-gale) – "Gale in der Türkei 🔥 Global Fighters Elemental #shorts" | 385e881e-56b6-43d2-92b7-506a35bf23e9 | 7eb94f8e | 15.12. 18:30 MEZ |
