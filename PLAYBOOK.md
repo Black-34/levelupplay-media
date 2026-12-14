@@ -32,7 +32,7 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 ### Spiele-Werbung (ab 14.12., Nutzer: "Fang direkt mit allem an")
 - Eigene Spiele "Global Fighters Elemental" (queue/*z-spiel-gf-*) und "Lumi Fly" (queue/*z-spiel-lf-*) haben jetzt Vorrang beim Posten.
 - Instagram: 14:47 und 21:47 je ein Spiele-Reel (abwechselnd GF/LF, älteste zuerst); 10:47 und 18:47 weiter GTA nach Rangfolge, fehlt passender GTA-Reel → Spiele-Reel.
-- YouTube: pro Tag 1 Spiele-Short direkt über Windsor (connector youtube, account 111535, upload_video, public, category 20, made_for_kids false) – Windsor-Gratisplan erlaubt nur 1 Upload/Tag. Weitere als vidIQ-Entwurf (Ja nötig).
+- YouTube: pro Tag 1 Spiele-Short direkt über Windsor (connector youtube, account 111535, upload_video, public, category 20, made_for_kids false) – Windsor-Gratisplan erlaubt nur 1 Upload/Tag. Weitere über vidIQ: Nutzer hat am 14.12. dauerhaft Ja gesagt ("Ja immer") → Entwürfe direkt veröffentlichen (max. 3/Tag, Reset Mitternacht Pacific).
 - Wenn die Spiele-Reels aufgebraucht sind: neue aus den Spiel-Assets bauen (andere Helden/Accessoires, Highscore-Challenges).
 
 ### Jeder Durchlauf zusätzlich

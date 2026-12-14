@@ -417,3 +417,6 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Lumi Fly Türkei (queue/94z-spiel-lf-02-tuerkei-band) – "Lumi in der Türkei mit Stirnband 🐦 Lumi Fly #shorts" | 24a0cdf1-eb0f-4d7b-b030-9efb57a7dfce | 2adc8182 | 15.12. 18:30 MEZ |
+# 14.12. (Abend) – Nutzer: "Ja immer" → veröffentlicht
+- Frost (87ab6eb1…) veröffentlicht, Lumi Türkei (24a0cdf1…) veröffentlicht, Geheimradio (56135310…) veröffentlicht – je zur geplanten Zeit.
+- Vice-City-Portal (1d2e16ca…, rev 49200e9f) und Geisterschiff (d3f67825…, rev c72ea4cd): vidIQ-Tageslimit (3) erreicht → werden nach Reset 15.12. 08:00 UTC veröffentlicht.
