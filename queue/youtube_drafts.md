@@ -404,3 +404,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Vice-City-Portal (queue/99-ort-vicecity-portal-reel) – "Tommy Vercettis Hemd in GTA 6 🌴 Das geheime Vice-City-Portal #shorts" | 1d2e16ca-76c3-4c1e-9482-ec7726121a6e | 49200e9f | 17.01. 13:15 MEZ |
+# 14.12. (Vormittag) – Entwurf, wartet auf Ja des Nutzers
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Geisterschiff (queue/99-ort-geisterschiff-reel) – "Das Geisterschiff in GTA 6 👻🚢 So bekommst du das Cursed Knife #shorts" | d3f67825-b013-400e-9bda-8ff38f57dfaa | c72ea4cd | 18.01. 13:15 MEZ |
