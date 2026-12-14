@@ -413,3 +413,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Lumi Fly Frankreich (queue/92z-spiel-lf-01-frankreich-bandage) – "Lumi in Frankreich mit Pflaster 🐦 Lumi Fly #shorts" | YouTube-Video waupeU3ZOkM (Windsor, öffentlich) | – | 14.12. sofort |
 | Global Fighters Frost (queue/93z-spiel-gf-frost) – "Frost in Japan ❄️ Global Fighters Elemental #shorts" | 87ab6eb1-4562-449b-902f-b9fd500fa3d1 | 06a9cd1a | 14.12. 18:30 MEZ – wartet auf Ja (Windsor-Tageslimit 1 Upload erreicht) |
+# 14.12. (Abend) – Spiele-Werbung, Entwurf wartet auf Ja
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Lumi Fly Türkei (queue/94z-spiel-lf-02-tuerkei-band) – "Lumi in der Türkei mit Stirnband 🐦 Lumi Fly #shorts" | 24a0cdf1-eb0f-4d7b-b030-9efb57a7dfce | 2adc8182 | 15.12. 18:30 MEZ |
