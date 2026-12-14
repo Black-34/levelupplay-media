@@ -408,3 +408,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geisterschiff (queue/99-ort-geisterschiff-reel) – "Das Geisterschiff in GTA 6 👻🚢 So bekommst du das Cursed Knife #shorts" | d3f67825-b013-400e-9bda-8ff38f57dfaa | c72ea4cd | 18.01. 13:15 MEZ |
+# 14.12. (Mittag) – Spiele-Werbung
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Lumi Fly Frankreich (queue/92z-spiel-lf-01-frankreich-bandage) – "Lumi in Frankreich mit Pflaster 🐦 Lumi Fly #shorts" | YouTube-Video waupeU3ZOkM (Windsor, öffentlich) | – | 14.12. sofort |
+| Global Fighters Frost (queue/93z-spiel-gf-frost) – "Frost in Japan ❄️ Global Fighters Elemental #shorts" | 87ab6eb1-4562-449b-902f-b9fd500fa3d1 | 06a9cd1a | 14.12. 18:30 MEZ – wartet auf Ja (Windsor-Tageslimit 1 Upload erreicht) |

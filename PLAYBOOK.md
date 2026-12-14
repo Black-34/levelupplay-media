@@ -29,6 +29,12 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 ### Tagesplan Instagram (ab 12.12.: 2 Posts statt 4)
 - 10:47 und 18:47: je ein Reel nach obiger Rangfolge.
 - 14:47 und 21:47: nichts posten – nur Kommentare beantworten und Nachschub im neuen Format bauen.
+### Spiele-Werbung (ab 14.12., Nutzer: "Fang direkt mit allem an")
+- Eigene Spiele "Global Fighters Elemental" (queue/*z-spiel-gf-*) und "Lumi Fly" (queue/*z-spiel-lf-*) haben jetzt Vorrang beim Posten.
+- Instagram: 14:47 und 21:47 je ein Spiele-Reel (abwechselnd GF/LF, älteste zuerst); 10:47 und 18:47 weiter GTA nach Rangfolge, fehlt passender GTA-Reel → Spiele-Reel.
+- YouTube: pro Tag 1 Spiele-Short direkt über Windsor (connector youtube, account 111535, upload_video, public, category 20, made_for_kids false) – Windsor-Gratisplan erlaubt nur 1 Upload/Tag. Weitere als vidIQ-Entwurf (Ja nötig).
+- Wenn die Spiele-Reels aufgebraucht sind: neue aus den Spiel-Assets bauen (andere Helden/Accessoires, Highscore-Challenges).
+
 ### Jeder Durchlauf zusätzlich
 - Keine automatische Story (siehe Abschnitt Stories).
 - Auf alle echten Kommentare antworten, möglichst mit Gegenfrage (bringt mehr Kommentare).
