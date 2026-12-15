@@ -444,3 +444,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 15.12. 08:15 UTC – Status Ja vom 14.12.
 - Frost (87ab6eb1…), Lumi Türkei (24a0cdf1… → YouTube 91cdp9ipFAc), Geheimradio (56135310… → YouTube ZPSHvNCXXvs) sind hochgeladen.
 - Vice-City-Portal (1d2e16ca…, rev 49200e9f) und Geisterschiff (d3f67825…, rev c72ea4cd): Limit am 15.12. schon durch Gale/Granatwerfer/Hirsch verbraucht → neuer Versuch 16.12. 08:20 UTC (Erinnerung eingerichtet).
+# 15.12. 21:50 – Entwurf, wartet auf Ja
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GF Timber (queue/97z-spiel-gf-timber) – "Timber in den USA 🔥 Global Fighters Elemental #shorts" | 3227d6f0-13d2-4978-833e-439214ee1528 | aaa61e1d | 17.12. 14:15 MEZ (16.12. Limit schon belegt) |
