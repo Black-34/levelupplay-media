@@ -436,3 +436,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Lumi Fly Deutschland (queue/96z-spiel-lf-03-deutschland-lady) – "Lumi in Deutschland mit Lady-Look 🐦 Lumi Fly #shorts" | YouTube-Video S0UWvI2FjCk (Windsor, privat → öffentlich) | – | 15.12. 15:15 MEZ |
+# 15.12. 08:05 UTC – nach Limit-Reset veröffentlicht (Ja des Nutzers "Ok")
+- Gale (385e881e…) → YouTube mTlCGUGkKkw, öffentlich ab 15.12. 18:30 MEZ
+- Granatwerfer (8b9a604c…) → YouTube TPNM9ecATgQ, öffentlich ab 16.12. 13:15 MEZ
+- Hirsch (2148cc01…) → YouTube s-zJVD2LMTU, öffentlich ab 16.12. 18:15 MEZ
+- Abschleppseil (a57319b5…, rev 42c6eced) folgt nach Reset 16.12. 08:05 UTC (Erinnerung eingerichtet).
