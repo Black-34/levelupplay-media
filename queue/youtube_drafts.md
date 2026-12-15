@@ -432,3 +432,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Abschleppseil (queue/03-clip-abschleppseil) – "When someone annoys you in GTA 6… tow rope revenge 🤣 #shorts" | a57319b5-81a9-4f13-a054-574603b23bb5 | 42c6eced | 17.12. 13:15 MEZ |
 # 15.12. – Nutzer hat mit "Ok" zugestimmt (Gale, Granatwerfer, Hirsch, Abschleppseil)
 - Das vidIQ-Tageslimit war erreicht. Gale, Granatwerfer und Hirsch werden nach dem Reset am 15.12. um 08:05 UTC veröffentlicht, das Abschleppseil nach dem Reset am 16.12. um 08:05 UTC (Erinnerungen an diese Sitzung sind eingerichtet).
+# 15.12. (früh) – Nutzer: "mach auch weiter mit den Videos von globalfighter und lumifly"
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Lumi Fly Deutschland (queue/96z-spiel-lf-03-deutschland-lady) – "Lumi in Deutschland mit Lady-Look 🐦 Lumi Fly #shorts" | YouTube-Video S0UWvI2FjCk (Windsor, privat → öffentlich) | – | 15.12. 15:15 MEZ |
