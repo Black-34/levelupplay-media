@@ -26,6 +26,9 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Vorrang: 1) eigene Gameplay-Clips des Nutzers (bester Wert), 2) "geheimer Ort / wo finde ich X" mit Karte + Figur vorn (Bigfoot/Fitness-Muster), 3) Regionen-Reels.
 - Fremde YouTube-/TikTok-Videos werden NICHT verwendet, auch nicht ohne Stimme (Urheberrecht des Aufnehmenden, Content-ID/Duplikat-Erkennung drückt Reichweite oder sperrt Konto).
 
+### Eigene Clips (15.12.)
+- Neue Gameplay-Clips des Nutzers liegen als queue/0N-clip-* (sortieren vorn) und gehen in den GTA-Slots 10:47/18:47 vor allem anderen raus. Werkzeug: tools/make_user_clips2.py (beliebige Auflösung).
+
 ### Tagesplan Instagram (ab 12.12.: 2 Posts statt 4)
 - 10:47 und 18:47: je ein Reel nach obiger Rangfolge.
 - 14:47 und 21:47: nichts posten – nur Kommentare beantworten und Nachschub im neuen Format bauen.
