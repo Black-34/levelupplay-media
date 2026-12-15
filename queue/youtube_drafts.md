@@ -441,3 +441,6 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - Granatwerfer (8b9a604c…) → YouTube TPNM9ecATgQ, öffentlich ab 16.12. 13:15 MEZ
 - Hirsch (2148cc01…) → YouTube s-zJVD2LMTU, öffentlich ab 16.12. 18:15 MEZ
 - Abschleppseil (a57319b5…, rev 42c6eced) folgt nach Reset 16.12. 08:05 UTC (Erinnerung eingerichtet).
+# 15.12. 08:15 UTC – Status Ja vom 14.12.
+- Frost (87ab6eb1…), Lumi Türkei (24a0cdf1… → YouTube 91cdp9ipFAc), Geheimradio (56135310… → YouTube ZPSHvNCXXvs) sind hochgeladen.
+- Vice-City-Portal (1d2e16ca…, rev 49200e9f) und Geisterschiff (d3f67825…, rev c72ea4cd): Limit am 15.12. schon durch Gale/Granatwerfer/Hirsch verbraucht → neuer Versuch 16.12. 08:20 UTC (Erinnerung eingerichtet).
