@@ -452,3 +452,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - 16.12. 08:05 UTC: Abschleppseil (a57319b5…) → YouTube e9AOSUiRNrs, öffentlich ab 17.12. 13:15 MEZ
 # 16.12. 08:21 UTC – Portal + Geisterschiff veröffentlicht (Ja vom 14.12.)
 - Vice-City-Portal (1d2e16ca…) und Geisterschiff (d3f67825…) an YouTube übergeben, öffentlich zur geplanten Zeit (17.01. bzw. 18.01. 13:15 MEZ). Damit sind 2 der 3 Uploads am 16.12. verbraucht, 1 bleibt fürs Abschleppseil.
+
+# 16.12. 14:50 – über Windsor direkt hochgeladen
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Lumi Fly Italien (queue/98z-spiel-lf-04-italien-shades) – "Lumi in Italien mit Sonnenbrille 🐦 Lumi Fly #shorts" | YouTube-Video -HTI2GxPJXs (Windsor, öffentlich) | – | 16.12. sofort |
