@@ -464,3 +464,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GF Volt (queue/99z-spiel-gf-volt) – "Volt in Deutschland 🔥 Global Fighters Elemental #shorts" | 57088ec4-f4ed-4d30-9cff-3f251feadaa7 | f00d6005 | 17.12. 17:15 MEZ (Play-Store-Banner-Video, Store-Link in Beschreibung) |
+- 16.12.: Nutzer hat mit "Ja" zugestimmt. vidIQ-Limit (3/Tag) für heute aufgebraucht → Volt wird am 17.12. um 08:15 UTC nach dem Reset veröffentlicht (Erinnerung trig_019V9be6geMjC5PsF5D6PEie).
