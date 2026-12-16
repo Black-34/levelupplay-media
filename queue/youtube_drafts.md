@@ -449,3 +449,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | GF Timber (queue/97z-spiel-gf-timber) – "Timber in den USA 🔥 Global Fighters Elemental #shorts" | 3227d6f0-13d2-4978-833e-439214ee1528 | aaa61e1d | 17.12. 14:15 MEZ (16.12. Limit schon belegt) |
 - 15.12. 21:55: Nutzer hat mit "Ja" zugestimmt. Limit für heute erreicht, 16.12. schon durch Portal/Geisterschiff/Abschleppseil belegt → Timber wird nach dem Reset am 17.12. um 08:10 UTC veröffentlicht (Erinnerung eingerichtet).
+- 16.12. 08:05 UTC: Abschleppseil (a57319b5…) → YouTube e9AOSUiRNrs, öffentlich ab 17.12. 13:15 MEZ
