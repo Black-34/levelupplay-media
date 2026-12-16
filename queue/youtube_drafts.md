@@ -459,3 +459,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Lumi Fly Italien (queue/98z-spiel-lf-04-italien-shades) – "Lumi in Italien mit Sonnenbrille 🐦 Lumi Fly #shorts" | YouTube-Video -HTI2GxPJXs (Windsor, öffentlich) | – | 16.12. sofort |
 # 16.12. ~16:15 – Play-Store-Link (Nutzer-Wunsch)
 - Beschreibungen ergänzt (direkter Google-Play-Link oben): Y4n5zr9_InM, waupeU3ZOkM, 91cdp9ipFAc, S0UWvI2FjCk, mTlCGUGkKkw, -HTI2GxPJXs. Offen: Frost (Video-ID unbekannt), Timber-Entwurf 3227d6f0 (vor dem Veröffentlichen Beschreibung mit vidiq_social_post_draft_update ergänzen).
+
+# 16.12. 18:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GF Volt (queue/99z-spiel-gf-volt) – "Volt in Deutschland 🔥 Global Fighters Elemental #shorts" | 57088ec4-f4ed-4d30-9cff-3f251feadaa7 | f00d6005 | 17.12. 17:15 MEZ (Play-Store-Banner-Video, Store-Link in Beschreibung) |
