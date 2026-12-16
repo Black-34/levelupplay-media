@@ -39,6 +39,14 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - 15.12. Nutzer: "mach auch weiter mit den Videos von globalfighter und lumifly" → Spiele-Reels weiter täglich posten (Instagram 2×, YouTube 1× über Windsor).
 - Wenn die Spiele-Reels aufgebraucht sind: neue aus den Spiel-Assets bauen (andere Helden/Accessoires, Highscore-Challenges).
 
+### Play-Store-Verlinkung (ab 16.12., Nutzer: "ohne direkten Link macht es keinen Sinn")
+- Store-Seiten (Entwickler Blackhome): Lumi Fly https://play.google.com/store/apps/details?id=com.lumifly.game · Global Fighters Elemental https://play.google.com/store/apps/details?id=com.globalfighters.elemental
+- Instagram erlaubt KEINE klickbaren Links im Reel oder in der Caption, YouTube keine klickbaren Links in Shorts-Beschreibungen. Klickbar nur: Instagram-Bio-Links, Story-Link-Sticker (nur in der App), YouTube-Kanal-Links.
+- Jedes Spiele-Reel bekommt unten ein Banner: App-Symbol + offizielles "Get it on Google Play"-Badge + "LINK IN BIO" (gelb). Gebaut mit vidiq_compose (Overlays mit den Play-CDN-URLs, ca. 5 Credits). GF-Banner y=0.755, LF-Banner y=0.765 (Box 0.92×0.095, Icon 0.13 breit, Badge 0.40 breit).
+- Fertige Banner-Videos stehen in meta.json unter "playstore_video_url". **Beim Posten (Instagram und YouTube) diese URL statt der Raw-GitHub-URL verwenden.** Fehlt sie, Banner-Video zuerst bauen.
+- Caption von Spiele-Reels beginnt mit "👉 Gratis-Download: Link in Bio!" und nennt die Store-URL ausgeschrieben; YouTube-Beschreibung enthält den direkten Store-Link (https://...).
+- Nach dem Posten eines Spiele-Reels einen eigenen Kommentar mit "📲 Link in Bio → Google Play" setzen (create_comment).
+
 ### Jeder Durchlauf zusätzlich
 - Keine automatische Story (siehe Abschnitt Stories).
 - Auf alle echten Kommentare antworten, möglichst mit Gegenfrage (bringt mehr Kommentare).
