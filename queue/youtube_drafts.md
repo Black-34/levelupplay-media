@@ -482,3 +482,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF England (queue/99zc-spiel-lf-06-england-patch) – "Lumi in England mit Piratenklappe 🐦 Lumi Fly #shorts" | 5e87f873-f2a3-4a9e-a988-261ede52ff0b | 19e52a6e | 18.12. 09:30 MEZ (nach Limit-Reset; Banner-Video mit Musik) |
+
+# 17.12. 18:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GF Shade (queue/99zd-spiel-gf-shade) – "Shade in Italien 🔥 Global Fighters Elemental #shorts" | 0368c82b-65ef-4896-8076-efbac2d0ba68 | b3cb5806 | 18.12. 12:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
