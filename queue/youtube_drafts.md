@@ -487,3 +487,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GF Shade (queue/99zd-spiel-gf-shade) – "Shade in Italien 🔥 Global Fighters Elemental #shorts" | 0368c82b-65ef-4896-8076-efbac2d0ba68 | b3cb5806 | 18.12. 12:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 17.12. 21:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF Japan (queue/99ze-spiel-lf-07-japan-monocle) – "Lumi in Japan mit Monokel 🐦 Lumi Fly #shorts" | e2c209be-7061-4fbd-b9f6-f60511a4e5ff | 49ed21c7 | 18.12. 15:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
