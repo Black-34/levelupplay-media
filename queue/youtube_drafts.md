@@ -470,3 +470,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF Ägypten (queue/99za-spiel-lf-05-aegypten-mask) – "Lumi in Ägypten mit Maske 🐦 Lumi Fly #shorts" | 2f5d05c9-16ed-4e0f-ab57-feaba5c432aa | eae5fffc | 17.12. 20:15 MEZ (Play-Store-Banner-Video, Store-Link in Beschreibung; 3. Upload am 17.12. nach Timber + Volt) |
+
+# 17.12. 10:47 – direkt über Windsor
+| Teil | Video | – | veröffentlicht |
+|---|---|---|---|
+| GF Boulder (queue/99zb-spiel-gf-boulder) – "Boulder in Frankreich 🔥 Global Fighters Elemental #shorts" | YouTube-Video lpbwMRjjVZs (Windsor, öffentlich, Store-Link in Beschreibung) | – | 17.12. sofort (nach Limit-Reset 08:00 UTC) |
