@@ -92,3 +92,14 @@ if "hirsch" in sys.argv:
           (label("h_s3", "Take a SNAPMATIC\nfor Bret & send it", YEL), 9.0, 12.0),
           (endcard("h_end", "Did you know this?"), 12.0, T)]
     print(render(src, segs, ov, f"{OUT}/hirsch.mp4"))
+if "mist" in sys.argv:
+    src = f"{UP}/a51d0529-162080.mp4"
+    segs = [(50.0, 54.5, 300), (75.0, 81.5, 300), (87.5, 91.5, 300), (97.0, 101.0, 300)]
+    T = 19.0
+    ov = [(hook("m_hook", "SPECIAL DELIVERY", "FOR THE BOSS", ORA), 0, 2.6), (png("m_wm", wm_fn(880)), 0, T),
+          (label("m_s1", "Side mission:\nMANURE SPREADER", YEL), 2.6, 4.5),
+          (label("m_s2", "Front door too!", (255,255,255)), 4.5, 8.0),
+          (label("m_s3", "“Knock knock...\nspecial delivery!”", YEL), 8.0, 11.0),
+          (label("m_s4", "SHE'S HOME!", RED, 80), 11.0, 15.0),
+          (endcard("m_end", "Would you do this?"), 15.0, T)]
+    print(render(src, segs, ov, f"{OUT}/mist.mp4"))

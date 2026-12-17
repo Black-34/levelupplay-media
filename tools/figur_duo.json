@@ -1,0 +1,138 @@
+{
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "img": "assets/rockstar/shots/gta6_06_desktop.jpg",
+   "focus": 0.3,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "lines": [
+    [
+     "THE COUPLE",
+     96,
+     "w"
+    ],
+    [
+     "OF GTA 6",
+     100,
+     "b"
+    ]
+   ],
+   "y": 1350
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "img": "assets/rockstar/shots/gta6_02_Jason_Duval_01.jpg",
+   "focus": 0.72,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "lines": [
+    [
+     "JASON DUVAL",
+     100,
+     "w"
+    ],
+    [
+     "grew up around",
+     56,
+     "g"
+    ],
+    [
+     "CON ARTISTS",
+     88,
+     "b"
+    ]
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7.2,
+   "img": "assets/rockstar/shots/gta6_08_Lucia_Caminos_02.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "lines": [
+    [
+     "LUCIA CAMINOS",
+     96,
+     "w"
+    ],
+    [
+     "jailed for defending",
+     56,
+     "g"
+    ],
+    [
+     "HER FAMILY",
+     88,
+     "v"
+    ]
+   ],
+   "y": 1250
+  },
+  {
+   "start": 7.2,
+   "end": 9.6,
+   "img": "assets/rockstar/shots/gta6_04_Jason_Duval_06.jpg",
+   "focus": 0.5,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "lines": [
+    [
+     "ONE EASY SCORE",
+     80,
+     "w"
+    ],
+    [
+     "GOES WRONG",
+     96,
+     "b"
+    ]
+   ],
+   "y": 1300
+  },
+  {
+   "start": 9.6,
+   "end": 12.0,
+   "img": "assets/rockstar/shots/gta6_20_desktop.jpg",
+   "focus": 0.3,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "lines": [
+    [
+     "TEAM JASON",
+     80,
+     "b"
+    ],
+    [
+     "or",
+     56,
+     "g"
+    ],
+    [
+     "TEAM LUCIA?",
+     80,
+     "v"
+    ]
+   ],
+   "y": 930
+  }
+ ],
+ "end_card": {
+  "start": 9.6,
+  "question": "Comment your team!",
+  "y": 1330
+ }
+}

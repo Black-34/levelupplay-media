@@ -50,6 +50,8 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Nach dem Posten eines Spiele-Reels einen eigenen Kommentar mit "📲 Link in Bio → Google Play" setzen (create_comment).
 
 ### Jeder Durchlauf zusätzlich
+- Ordner mit einer Datei HOLD nicht posten (Nutzer will vorher sehen); erst nach seinem Ja HOLD löschen.
+- Nutzer-Uploads mit Sex-/Nacktszenen (z. B. Duschszene Jason/Lucia) nicht posten: verstößt gegen Instagram-/YouTube-Regeln und ist Rockstar-Zwischensequenz.
 - Keine automatische Story (siehe Abschnitt Stories).
 - Auf alle echten Kommentare antworten, möglichst mit Gegenfrage (bringt mehr Kommentare).
 
