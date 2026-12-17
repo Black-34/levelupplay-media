@@ -477,3 +477,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | GF Boulder (queue/99zb-spiel-gf-boulder) – "Boulder in Frankreich 🔥 Global Fighters Elemental #shorts" | YouTube-Video lpbwMRjjVZs (Windsor, öffentlich, Store-Link in Beschreibung) | – | 17.12. sofort (nach Limit-Reset 08:00 UTC) |
 - 17.12. 08:12 UTC: Timber (3227d6f0…) → YouTube 1V7j-pBUHtk, öffentlich ab 17.12. 14:15 MEZ
 - 17.12. 08:16 UTC: Volt (57088ec4…) → YouTube pwOmEKOaK38, öffentlich ab 17.12. 17:15 MEZ. vidIQ-Limit 17.12.: noch 1 Upload frei.
+
+# 17.12. 14:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF England (queue/99zc-spiel-lf-06-england-patch) – "Lumi in England mit Piratenklappe 🐦 Lumi Fly #shorts" | 5e87f873-f2a3-4a9e-a988-261ede52ff0b | 19e52a6e | 18.12. 09:30 MEZ (nach Limit-Reset; Banner-Video mit Musik) |
