@@ -507,3 +507,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GF Iris (queue/99zh-spiel-gf-iris) – "Iris in Brasilien 🔥 Global Fighters Elemental #shorts" | 62e40cd9-82e7-4621-80d9-8eec28699468 | e8cd651d | 19.12. 15:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 18.12. 21:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF USA (queue/99zi-spiel-lf-09-usa-robo) – "Lumi in den USA mit Robo-Brille 🐦 Lumi Fly #shorts" | b7886faf-0bce-4bce-9241-b811105eee3a | 5e3e94c4 | 19.12. 18:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
