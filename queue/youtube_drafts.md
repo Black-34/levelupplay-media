@@ -497,3 +497,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GF Rook (queue/99zf-spiel-gf-rook) – "Rook in Mexiko 🔥 Global Fighters Elemental #shorts" | 0f3c8d78-a5b3-4e5d-ac66-07a782b59fb3 | bcaf3841 | 19.12. 09:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 18.12. 14:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF Indien (queue/99zg-spiel-lf-08-indien-party) – "Lumi in Indien mit Partyhut 🐦 Lumi Fly #shorts" | bc6eb7d7-b3ea-44ef-85cd-55ed5d40150f | 63caf8f1 | 19.12. 12:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
