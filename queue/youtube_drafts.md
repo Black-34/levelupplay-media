@@ -492,3 +492,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF Japan (queue/99ze-spiel-lf-07-japan-monocle) – "Lumi in Japan mit Monokel 🐦 Lumi Fly #shorts" | e2c209be-7061-4fbd-b9f6-f60511a4e5ff | 49ed21c7 | 18.12. 15:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 18.12. 10:50 – Entwurf (wartet auf Ja; Windsor-Tageslimit 1/Tag schon verbraucht)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GF Rook (queue/99zf-spiel-gf-rook) – "Rook in Mexiko 🔥 Global Fighters Elemental #shorts" | 0f3c8d78-a5b3-4e5d-ac66-07a782b59fb3 | bcaf3841 | 19.12. 09:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
