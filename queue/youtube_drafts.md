@@ -512,3 +512,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF USA (queue/99zi-spiel-lf-09-usa-robo) – "Lumi in den USA mit Robo-Brille 🐦 Lumi Fly #shorts" | b7886faf-0bce-4bce-9241-b811105eee3a | 5e3e94c4 | 19.12. 18:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 18.12. 23:20 MEZ – Nutzer: "Ja ja"
+- Veröffentlicht (vidIQ, läuft im Hintergrund): Rook 0f3c8d78, Indien bc6eb7d7, Iris 62e40cd9 (Tageslimit 3/3 verbraucht).
+- LF USA b7886faf (rev 5e3e94c4): Limit → Erinnerung in dieser Sitzung für 19.12. 09:05 MEZ (nach Reset Mitternacht Pacific) zum Veröffentlichen.
