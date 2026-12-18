@@ -502,3 +502,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF Indien (queue/99zg-spiel-lf-08-indien-party) – "Lumi in Indien mit Partyhut 🐦 Lumi Fly #shorts" | bc6eb7d7-b3ea-44ef-85cd-55ed5d40150f | 63caf8f1 | 19.12. 12:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 18.12. 18:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GF Iris (queue/99zh-spiel-gf-iris) – "Iris in Brasilien 🔥 Global Fighters Elemental #shorts" | 62e40cd9-82e7-4621-80d9-8eec28699468 | e8cd651d | 19.12. 15:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
