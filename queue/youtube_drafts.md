@@ -521,3 +521,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GF Viper (queue/99zj-spiel-gf-viper) – "Viper in Ägypten 🔥 Global Fighters Elemental #shorts" | a0d324a1-ec33-4de2-8090-dea53bfdd2e8 | 2dd77ff6 | 20.12. 09:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+- 19.12. 09:06 MEZ: alle 4 online – Rook https://www.youtube.com/watch?v=LyLG6PrlToc · Indien https://www.youtube.com/watch?v=a5cVOYOmSkQ · Iris https://www.youtube.com/watch?v=U9JQ51i0BZk · LF USA https://www.youtube.com/watch?v=b0MjODEy5PU (vidIQ heute noch 2 frei).
