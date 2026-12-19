@@ -516,3 +516,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 18.12. 23:20 MEZ – Nutzer: "Ja ja"
 - Veröffentlicht (vidIQ, läuft im Hintergrund): Rook 0f3c8d78, Indien bc6eb7d7, Iris 62e40cd9 (Tageslimit 3/3 verbraucht).
 - LF USA b7886faf (rev 5e3e94c4): Limit → Erinnerung in dieser Sitzung für 19.12. 09:05 MEZ (nach Reset Mitternacht Pacific) zum Veröffentlichen.
+
+# 19.12. 10:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GF Viper (queue/99zj-spiel-gf-viper) – "Viper in Ägypten 🔥 Global Fighters Elemental #shorts" | a0d324a1-ec33-4de2-8090-dea53bfdd2e8 | 2dd77ff6 | 20.12. 09:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
