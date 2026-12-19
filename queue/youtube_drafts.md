@@ -532,3 +532,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF Frankreich (queue/99zl-spiel-lf-11-frankreich-janissary) – "Lumi in Frankreich mit Janitscharen-Look 🐦 Lumi Fly #shorts" | 6792958b-8f13-49cb-8555-e0d0c99a8682 | cd11e433 | 20.12. 16:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+
+# 19.12. 21:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF Türkei (queue/99zm-spiel-lf-12-tuerkei-crown) – "Lumi in der Türkei mit Krone 🐦 Lumi Fly #shorts" | ef93aba0-c1d2-49bd-8401-1cdb7306a7e9 | ba646809 | 20.12. 20:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
