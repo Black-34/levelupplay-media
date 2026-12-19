@@ -537,3 +537,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF Türkei (queue/99zm-spiel-lf-12-tuerkei-crown) – "Lumi in der Türkei mit Krone 🐦 Lumi Fly #shorts" | ef93aba0-c1d2-49bd-8401-1cdb7306a7e9 | ba646809 | 20.12. 20:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+- 19.12. ~22:00 MEZ Nutzer: "Ja" → veröffentlicht: GF Viper a0d324a1, LF Griechenland 857cdb3e (vidIQ-Tageslimit 3/3). LF Frankreich 6792958b + LF Türkei ef93aba0: Limit → Erinnerung in dieser Sitzung für 20.12. 09:05 MEZ zum Veröffentlichen.
