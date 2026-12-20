@@ -554,3 +554,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | LF Italien (queue/99zo-spiel-lf-14-italien-robot) – "Lumi in Italien mit Roboter-Look 🐦 Lumi Fly #shorts" | 3a865dd9-c6c0-4bbf-89b5-69f511f8cad7 | d8d10d38 | 21.12. 16:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
 - 20.12. Nutzer: "Ja" zu LF Deutschland 346ce715 → vidIQ-Tageslimit 3/3, Erinnerung in dieser Sitzung für 21.12. 09:05 MEZ zum Veröffentlichen.
 - 20.12. ~13:00 MEZ Nutzer: "Ja" → LF Italien 3a865dd9 hochgeladen https://www.youtube.com/watch?v=SK1dpZjRcAM (bis 21.12. 16:30 MEZ privat, dann öffentlich; vidIQ-Tageslimit 3/3, nächster Upload ab 21.12. 09:00 MEZ).
+
+# 20.12. 18:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Tuning-Shops (queue/91-guide-tuning-reel) – "GTA 6: 14 Tuning-Shops – nur einer hat ALLE Teile 🔧 #shorts" | 4d027237-1745-43d7-a9af-e14d193acd40 | 742cfc99 | 21.12. 20:30 MEZ (vidIQ heute 3/3) |
