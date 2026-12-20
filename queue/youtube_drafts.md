@@ -539,3 +539,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | LF Türkei (queue/99zm-spiel-lf-12-tuerkei-crown) – "Lumi in der Türkei mit Krone 🐦 Lumi Fly #shorts" | ef93aba0-c1d2-49bd-8401-1cdb7306a7e9 | ba646809 | 20.12. 20:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
 - 19.12. ~22:00 MEZ Nutzer: "Ja" → veröffentlicht: GF Viper a0d324a1, LF Griechenland 857cdb3e (vidIQ-Tageslimit 3/3). LF Frankreich 6792958b + LF Türkei ef93aba0: Limit → Erinnerung in dieser Sitzung für 20.12. 09:05 MEZ zum Veröffentlichen.
 - 19.12. 19:10 – Nutzer: "Ja". Viper https://www.youtube.com/watch?v=GlLOnk74NXg und LF Griechenland https://www.youtube.com/watch?v=bYre7Wsd7bc waren schon online. LF Frankreich 6792958b: Tageslimit 3/3 → Erinnerung in dieser Sitzung für 20.12. 09:05 MEZ zum Veröffentlichen.
+
+# 20.12. 10:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF Deutschland (queue/99zn-spiel-lf-13-deutschland-shadow) – "Lumi in Deutschland mit Shadow-Look 🐦 Lumi Fly #shorts" | 346ce715-971c-44b5-915d-450d8e43a4b0 | aea335f1 | 21.12. 12:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
