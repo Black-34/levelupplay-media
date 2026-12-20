@@ -544,3 +544,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | LF Deutschland (queue/99zn-spiel-lf-13-deutschland-shadow) – "Lumi in Deutschland mit Shadow-Look 🐦 Lumi Fly #shorts" | 346ce715-971c-44b5-915d-450d8e43a4b0 | aea335f1 | 21.12. 12:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
+- 20.12. 09:06 MEZ: LF Frankreich hochgeladen https://www.youtube.com/watch?v=uZH9K3gOVYs (bis 16:30 MEZ privat, dann öffentlich; vidIQ heute noch 2 frei).
