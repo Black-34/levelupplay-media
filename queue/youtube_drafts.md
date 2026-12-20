@@ -559,3 +559,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Tuning-Shops (queue/91-guide-tuning-reel) – "GTA 6: 14 Tuning-Shops – nur einer hat ALLE Teile 🔧 #shorts" | 4d027237-1745-43d7-a9af-e14d193acd40 | 742cfc99 | 21.12. 20:30 MEZ (vidIQ heute 3/3) |
+- 20.12. Nutzer: "Ja" zu Tuning-Shops 4d027237 → vidIQ-Tageslimit 3/3, Erinnerung in dieser Sitzung für 21.12. 09:06 MEZ zum Veröffentlichen.
