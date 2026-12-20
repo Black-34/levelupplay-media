@@ -547,3 +547,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - 20.12. 09:06 MEZ: LF Frankreich hochgeladen https://www.youtube.com/watch?v=uZH9K3gOVYs (bis 16:30 MEZ privat, dann öffentlich; vidIQ heute noch 2 frei).
 - 20.12. 09:07 MEZ: online – GF Viper https://www.youtube.com/watch?v=GlLOnk74NXg · LF Griechenland https://www.youtube.com/watch?v=bYre7Wsd7bc · LF Frankreich https://www.youtube.com/watch?v=uZH9K3gOVYs. LF Türkei ef93aba0 veröffentlicht, hängt aber an YouTube "rateLimitExceeded" (vidIQ versucht es im Hintergrund weiter).
 - 20.12. 12:09 MEZ: LF Türkei online – https://www.youtube.com/watch?v=1mSKuuXrXSs (2. Versuch nach YouTube-Limit).
+
+# 20.12. 14:50 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| LF Italien (queue/99zo-spiel-lf-14-italien-robot) – "Lumi in Italien mit Roboter-Look 🐦 Lumi Fly #shorts" | 3a865dd9-c6c0-4bbf-89b5-69f511f8cad7 | d8d10d38 | 21.12. 16:30 MEZ (Banner-Video mit Musik, Store-Link in Beschreibung) |
