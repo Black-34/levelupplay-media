@@ -568,3 +568,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 - 21.12. 09:05 MEZ: LF Deutschland 346ce715 veröffentlicht → https://www.youtube.com/watch?v=cQ6VCmPBB9Y (privat bis 21.12. 12:30 MEZ, dann öffentlich). vidIQ heute 1/3.
 - 21.12. 09:08 MEZ: Tuning-Shops hochgeladen https://www.youtube.com/watch?v=y19_PxT7QU4 (bis 21.12. 20:30 MEZ privat, dann öffentlich; 2. Versuch nach YouTube-Limit; vidIQ heute noch 1 frei).
 - 21.12. Nutzer: "Ja" → Guide Kleidung 5f3d9c0a veröffentlicht (bis 19:30 MEZ privat, dann öffentlich; vidIQ heute 3/3, nächster Upload ab 22.12. 09:00 MEZ).
+
+# 21.12. 18:55 – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Geheimer Ort UFO Ambrosia (queue/99zq-ort-ufo-ambrosia-reel) – "GTA 6: Dieses UFO sieht fast niemand 🛸 (Ambrosia Easter Egg) #shorts" | faa802a4-664e-460f-a2eb-bbf3c54d5558 | 6bc15c68 | 22.12. 12:00 MEZ (vidIQ heute 3/3) |
