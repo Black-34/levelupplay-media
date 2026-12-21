@@ -1,0 +1,600 @@
+{
+"source": "playwithmuteeb.com/map-data.json (Pins), Kategorien nach MapGenie; Umrechnung auf assets/maps/leonida_karte_nutzer.jpg per Ausgleichsrechnung (Fitnessstudio-Symbole + Ortsnamen, Abweichung ~2-10 px)",
+"stores": [
+{
+"name": "Stock 305",
+"cat": "casual",
+"mx": 750.2,
+"my": 536.4,
+"where": "In Stockyard, Vice-Dale County."
+},
+{
+"name": "Lost Mines Souvenirs",
+"cat": "souvenir",
+"mx": 327.8,
+"my": 708.3,
+"where": "In Mariana County."
+},
+{
+"name": "Slinger - Southside",
+"cat": "casual",
+"mx": 648.5,
+"my": 838.5,
+"where": "See the pin on the map."
+},
+{
+"name": "Slinger - Peacock Bay",
+"cat": "casual",
+"mx": 681.7,
+"my": 782.2,
+"where": "In Peacock Bay, Vice-Dale County."
+},
+{
+"name": "Slinger - Tequesta",
+"cat": "casual",
+"mx": 710.8,
+"my": 738.6,
+"where": "In Tequesta, Vice-Dale County."
+},
+{
+"name": "Slinger - Downtown",
+"cat": "casual",
+"mx": 719.9,
+"my": 684.4,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Suburban",
+"cat": "casual",
+"mx": 735.4,
+"my": 667.2,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Urban Legendz",
+"cat": "casual",
+"mx": 728.8,
+"my": 578.9,
+"where": "In Salton, Vice-Dale County."
+},
+{
+"name": "Drip Drops",
+"cat": "casual",
+"mx": 702.5,
+"my": 555.4,
+"where": "In La Perle, Vice-Dale County."
+},
+{
+"name": "Slinger - Decor District",
+"cat": "casual",
+"mx": 750.4,
+"my": 512.4,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "This / That - Decor District",
+"cat": "casual",
+"mx": 758.1,
+"my": 496.3,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Slinger - Ocean Beach",
+"cat": "casual",
+"mx": 894.4,
+"my": 569.1,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Mid - Ocean Beach 1",
+"cat": "casual",
+"mx": 902.2,
+"my": 568.6,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "This / That - Ocean Beach 1",
+"cat": "casual",
+"mx": 898.7,
+"my": 624.5,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Mid - Ocean Beach 2",
+"cat": "casual",
+"mx": 891.1,
+"my": 650.1,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "This / That - Ocean Beach 2",
+"cat": "casual",
+"mx": 895.9,
+"my": 677.3,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "This / That - Waning Sands",
+"cat": "casual",
+"mx": 757.8,
+"my": 377.8,
+"where": "In Waning Sands, Leonard County."
+},
+{
+"name": "Mid - Waning Sands",
+"cat": "casual",
+"mx": 764.0,
+"my": 372.5,
+"where": "In Waning Sands, Leonard County."
+},
+{
+"name": "Alpha Sports - Downtown",
+"cat": "sport",
+"mx": 727.1,
+"my": 684.4,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Endzone - Downtown",
+"cat": "sport",
+"mx": 762.5,
+"my": 671.7,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Eris",
+"cat": "sport",
+"mx": 761.4,
+"my": 634.9,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Alpha Sports - Ocean Beach 1",
+"cat": "sport",
+"mx": 897.6,
+"my": 677.3,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Endzone - Ocean Beach 1",
+"cat": "sport",
+"mx": 887.1,
+"my": 650.5,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Alpha Sports - Ocean Beach 2",
+"cat": "sport",
+"mx": 888.2,
+"my": 648.9,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Endzone - Ocean Beach 2",
+"cat": "sport",
+"mx": 898.6,
+"my": 635.1,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Alpha Sports - Ocean Beach 3",
+"cat": "sport",
+"mx": 898.1,
+"my": 580.9,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Alpha Sports - Ocean Beach 4",
+"cat": "sport",
+"mx": 904.6,
+"my": 571.4,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Endzone - Washington Beach",
+"cat": "sport",
+"mx": 909.1,
+"my": 567.2,
+"where": "In Washington Beach, Vice-Dale County."
+},
+{
+"name": "Alpha Sports - Waning Sands",
+"cat": "sport",
+"mx": 764.0,
+"my": 377.9,
+"where": "In Waning Sands, Leonard County."
+},
+{
+"name": "Nola - Capri",
+"cat": "formal",
+"mx": 282.2,
+"my": 637.5,
+"where": "In Capri, Mariana County."
+},
+{
+"name": "Ferruccio Tucci - Capri",
+"cat": "formal",
+"mx": 279.2,
+"my": 630.7,
+"where": "In Capri, Mariana County."
+},
+{
+"name": "Nola - Peacock Bay",
+"cat": "formal",
+"mx": 681.0,
+"my": 781.8,
+"where": "In Peacock Bay, Vice-Dale County."
+},
+{
+"name": "Nola - Ocean Beach 1",
+"cat": "formal",
+"mx": 900.0,
+"my": 677.2,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Ferruccio Tucci - Ocean Beach 1",
+"cat": "formal",
+"mx": 907.4,
+"my": 616.5,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Nola - Ocean Beach 2",
+"cat": "formal",
+"mx": 894.0,
+"my": 570.9,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Ferruccio Tucci - Ocean Beach 2",
+"cat": "formal",
+"mx": 888.2,
+"my": 571.6,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Nola - Decor District",
+"cat": "formal",
+"mx": 757.5,
+"my": 506.8,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Ferruccio Tucci - Decor District",
+"cat": "formal",
+"mx": 756.9,
+"my": 504.2,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Ferruccio Tucci - Waning Sands",
+"cat": "formal",
+"mx": 762.1,
+"my": 371.1,
+"where": "In Waning Sands, Leonard County."
+},
+{
+"name": "Leroy’s",
+"cat": "souvenir",
+"mx": 547.3,
+"my": 1143.6,
+"where": "In Key Lento, Mariana County."
+},
+{
+"name": "The Wonder Whale",
+"cat": "souvenir",
+"mx": 564.1,
+"my": 1125.8,
+"where": "In Key Lento, Mariana County."
+},
+{
+"name": "Billie’s Key Lento Gift Shop",
+"cat": "souvenir",
+"mx": 603.5,
+"my": 1086.7,
+"where": "In Key Lento, Mariana County."
+},
+{
+"name": "Key Lento Kahuna",
+"cat": "souvenir",
+"mx": 618.8,
+"my": 1080.3,
+"where": "In Mariana County."
+},
+{
+"name": "Souvenir Shop",
+"cat": "souvenir",
+"mx": 575.9,
+"my": 605.0,
+"where": "In Tisha-Wocka, Vice-Dale County."
+},
+{
+"name": "Dollar Domain",
+"cat": "souvenir",
+"mx": 576.0,
+"my": 608.7,
+"where": "In Tisha-Wocka, Vice-Dale County."
+},
+{
+"name": "Little Cuba Souvenir Store",
+"cat": "souvenir",
+"mx": 687.9,
+"my": 662.1,
+"where": "In Little Cuba, Vice-Dale County."
+},
+{
+"name": "Telegraphe",
+"cat": "souvenir",
+"mx": 751.9,
+"my": 653.1,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Sea Swell Gifts",
+"cat": "souvenir",
+"mx": 752.5,
+"my": 662.1,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Starboard Souvenirs",
+"cat": "souvenir",
+"mx": 752.3,
+"my": 664.4,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Vice Style",
+"cat": "souvenir",
+"mx": 752.8,
+"my": 664.4,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Sunshine Sally’s",
+"cat": "souvenir",
+"mx": 752.6,
+"my": 665.2,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Dock Ring Souvenirs",
+"cat": "souvenir",
+"mx": 752.9,
+"my": 665.6,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Coquina Box",
+"cat": "souvenir",
+"mx": 754.6,
+"my": 667.5,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Knick Knack Paddle Shack",
+"cat": "souvenir",
+"mx": 755.4,
+"my": 668.2,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Island Gifts",
+"cat": "souvenir",
+"mx": 755.7,
+"my": 667.8,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Washed Ashore Souvenirs",
+"cat": "souvenir",
+"mx": 759.5,
+"my": 669.4,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Coastal Souvenirs",
+"cat": "souvenir",
+"mx": 903.9,
+"my": 629.7,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "De’luge Swimwear",
+"cat": "souvenir",
+"mx": 908.8,
+"my": 604.6,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Larry’s Lagoon",
+"cat": "souvenir",
+"mx": 906.6,
+"my": 571.7,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Waves",
+"cat": "souvenir",
+"mx": 906.6,
+"my": 568.8,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Gifts A GoGo",
+"cat": "souvenir",
+"mx": 895.3,
+"my": 576.5,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Beach Please",
+"cat": "souvenir",
+"mx": 887.0,
+"my": 571.7,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Nifty Threads Island Wear",
+"cat": "thrift",
+"mx": 582.9,
+"my": 1104.9,
+"where": "In Key Lento, Mariana County."
+},
+{
+"name": "Hamlet Thrift",
+"cat": "thrift",
+"mx": 588.0,
+"my": 922.2,
+"where": "In Hamlet, Vice-Dale County."
+},
+{
+"name": "Aline’s Thrift Store",
+"cat": "thrift",
+"mx": 702.2,
+"my": 560.1,
+"where": "In La Perle, Vice-Dale County."
+},
+{
+"name": "Dr Froogal",
+"cat": "thrift",
+"mx": 747.6,
+"my": 533.1,
+"where": "In Stockyard, Vice-Dale County."
+},
+{
+"name": "Bargain World",
+"cat": "thrift",
+"mx": 320.6,
+"my": 456.8,
+"where": "In Port Gellhorn, Kelly County."
+},
+{
+"name": "Flip Flop House",
+"cat": "shoes",
+"mx": 600.8,
+"my": 1088.7,
+"where": "In Key Lento, Mariana County."
+},
+{
+"name": "Callus - Capri",
+"cat": "shoes",
+"mx": 278.9,
+"my": 633.6,
+"where": "In Capri, Mariana County."
+},
+{
+"name": "WHS - Downtown 1",
+"cat": "shoes",
+"mx": 734.4,
+"my": 669.1,
+"where": "In Downtown, Vice-Dale County."
+},
+{
+"name": "Podium Sports - Downtown",
+"cat": "shoes",
+"mx": 751.7,
+"my": 655.7,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "WHS - Downtown 2",
+"cat": "shoes",
+"mx": 752.0,
+"my": 646.7,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Callus - Decor District",
+"cat": "shoes",
+"mx": 759.8,
+"my": 502.1,
+"where": "In Vice City, Vice-Dale County."
+},
+{
+"name": "Callus - Ocean Beach 1",
+"cat": "shoes",
+"mx": 877.3,
+"my": 572.8,
+"where": "In Vice-Dale County."
+},
+{
+"name": "Podium Sports - Ocean Beach 1",
+"cat": "shoes",
+"mx": 878.7,
+"my": 572.6,
+"where": "In Vice-Dale County."
+},
+{
+"name": "WHS - Ocean Beach",
+"cat": "shoes",
+"mx": 887.2,
+"my": 577.5,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Callus - Ocean Beach 2",
+"cat": "shoes",
+"mx": 900.9,
+"my": 620.6,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Podium Sports - Ocean Beach 2",
+"cat": "shoes",
+"mx": 890.6,
+"my": 650.8,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "Podium Sports - Waning Sands",
+"cat": "shoes",
+"mx": 755.0,
+"my": 377.3,
+"where": "In Waning Sands, Leonard County."
+},
+{
+"name": "Callus - Waning Sands",
+"cat": "shoes",
+"mx": 758.2,
+"my": 372.0,
+"where": "In Waning Sands, Leonard County."
+},
+{
+"name": "WHS - Port Gellhorn",
+"cat": "shoes",
+"mx": 320.3,
+"my": 376.3,
+"where": "In Port Gellhorn, Kelly County."
+},
+{
+"name": "WHS - Little Cuba",
+"cat": "shoes",
+"mx": 690.0,
+"my": 659.1,
+"where": "In Little Cuba, Vice-Dale County."
+},
+{
+"name": "Podium Sports - Tequesta",
+"cat": "shoes",
+"mx": 709.2,
+"my": 735.9,
+"where": "In Tequesta, Vice-Dale County."
+},
+{
+"name": "Podium Sports - Southside",
+"cat": "shoes",
+"mx": 650.4,
+"my": 837.8,
+"where": "In Southside, Vice-Dale County."
+},
+{
+"name": "Thrillbilly Merch Store",
+"cat": "casual",
+"mx": 433.7,
+"my": 338.1,
+"where": "In Kelly County."
+}
+]
+}

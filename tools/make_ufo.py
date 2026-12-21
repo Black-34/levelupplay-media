@@ -16,9 +16,9 @@ OY = (H - m.height) // 2
 world = m.resize((int(m.width * H / m.height), H)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(30))
 d = ImageDraw.Draw(world, "RGBA"); d.rectangle((0, 0, W, H), fill=(0, 0, 0, 110))
 world.paste(m, (0, OY))
-KL = (548, 388 + OY)          # UFO-Haus, Westseite Ambrosia nahe Liquor Store (ungefaehr)
+KL = (546, 366 + OY)          # UFO-Haus (Hund im Alien-Kostuem), Pin aus playwithmuteeb.com/map-data.json umgerechnet
 
-KF = [(0.0, 540, 960, 1.0), (3.0, 540, 960, 1.0), (5.0, 560, 385 + OY, 2.6), (DUR, 560, 385 + OY, 2.7)]
+KF = [(0.0, 540, 960, 1.0), (3.0, 540, 960, 1.0), (5.0, 560, 366 + OY, 2.6), (DUR, 560, 366 + OY, 2.7)]
 def ease(t): return t*t*(3-2*t)
 def cam(t):
     for (t0,x0,y0,s0),(t1,x1,y1,s1) in zip(KF, KF[1:]):
