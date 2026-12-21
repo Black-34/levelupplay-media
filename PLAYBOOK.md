@@ -49,6 +49,10 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Caption von Spiele-Reels beginnt mit "👉 Gratis-Download: Link in Bio!" und nennt die Store-URL ausgeschrieben; YouTube-Beschreibung enthält den direkten Store-Link (https://...).
 - Nach dem Posten eines Spiele-Reels einen eigenen Kommentar mit "📲 Link in Bio → Google Play" setzen (create_comment).
 
+### Orte immer auf der Karte markieren (21.12., Nutzer: "immer alles auf der Karte markieren und nicht nur beschreiben, das bringt ja nichts")
+- Jeder Beitrag, der Orte nennt (Läden, Fundorte, Easter Eggs, Garagen usw.), zeigt sie als Markierung auf der Leonida-Karte des Nutzers (assets/maps/leonida_karte_nutzer.jpg), nicht nur als Text. Vorlage: tools/make_ufo.py / make_ghostship.py (pulsierender Punkt + Name). Positionen aus belegten Quellen (Karten bei IGN, MapGenie, Dexerto), in der Caption "Markierung ungefähr".
+- Ungepostete Reels ohne Karte, die Orte nennen (93 Friseur, 94 Tiere, 97 Impound), vor dem Posten mit Karte neu bauen; 95 Speichern/96 Wechsel haben keine festen Orte und dürfen so raus.
+
 ### Jeder Durchlauf zusätzlich
 - Ordner mit einer Datei HOLD nicht posten (Nutzer will vorher sehen); erst nach seinem Ja HOLD löschen.
 - Nutzer-Uploads mit Sex-/Nacktszenen (z. B. Duschszene Jason/Lucia) nicht posten: verstößt gegen Instagram-/YouTube-Regeln und ist Rockstar-Zwischensequenz.
