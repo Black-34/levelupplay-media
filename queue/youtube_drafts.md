@@ -565,3 +565,4 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Kleidung (queue/92-guide-kleidung-reel) – "GTA 6: 67 Kleidungsläden – hier findest du die besten Looks 👕 #shorts" | 5f3d9c0a-0749-4ecf-a96a-123030d343cf | f88a1ba9 | 21.12. 19:30 MEZ |
+- 21.12. 09:05 MEZ: LF Deutschland 346ce715 veröffentlicht → https://www.youtube.com/watch?v=cQ6VCmPBB9Y (privat bis 21.12. 12:30 MEZ, dann öffentlich). vidIQ heute 1/3.
