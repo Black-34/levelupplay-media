@@ -50,7 +50,7 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Nach dem Posten eines Spiele-Reels einen eigenen Kommentar mit "📲 Link in Bio → Google Play" setzen (create_comment).
 
 ### Orte immer auf der Karte markieren (21.12., Nutzer: "immer alles auf der Karte markieren und nicht nur beschreiben, das bringt ja nichts")
-- Jeder Beitrag, der Orte nennt (Läden, Fundorte, Easter Eggs, Garagen usw.), zeigt sie als Markierung auf der Leonida-Karte des Nutzers (assets/maps/leonida_karte_nutzer.jpg), nicht nur als Text. Vorlage: tools/make_ufo.py / make_ghostship.py (pulsierender Punkt + Name). Positionen aus belegten Quellen (Karten bei IGN, MapGenie, Dexerto), in der Caption "Markierung ungefähr".
+- Jeder Beitrag, der Orte nennt (Läden, Fundorte, Easter Eggs, Garagen usw.), zeigt sie als Markierung auf der Leonida-Karte des Nutzers (assets/maps/leonida_karte_nutzer.jpg), nicht nur als Text. Vorlage: tools/make_ufo.py / make_ghostship.py (pulsierender Punkt + Name). Positionen: Pins aus https://www.playwithmuteeb.com/map-data.json (6.700 Orte mit x/y, per Firecrawl rawHtml laden) mit assets/maps/leonida_kalibrierung.json auf die Nutzer-Karte umrechnen; Beispiel assets/maps/kleidung_pins.json + tools/make_kleidung_map.py. In der Caption "Markierungen ungefähr".
 - Ungepostete Reels ohne Karte, die Orte nennen (93 Friseur, 94 Tiere, 97 Impound), vor dem Posten mit Karte neu bauen; 95 Speichern/96 Wechsel haben keine festen Orte und dürfen so raus.
 
 ### Jeder Durchlauf zusätzlich

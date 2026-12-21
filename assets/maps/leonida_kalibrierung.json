@@ -1,0 +1,17 @@
+{
+ "info": "Spielkoordinaten (x,y aus https://www.playwithmuteeb.com/map-data.json, per Firecrawl laden) -> Pixel auf assets/maps/leonida_karte_nutzer.jpg (1080x1213): [px,py] = [x,y,1] @ M. Kalibriert 21.12. mit 9 Fitnessstudio-Symbolen + 5 Ortsnamen, Abweichung ~2-10 px. Im Reel (1080x1920) noch OY=353 zu py addieren.",
+ "M": [
+  [
+   0.07136634204805803,
+   0.001042250251490702
+  ],
+  [
+   0.00010576751961191566,
+   -0.07241988033765767
+  ],
+  [
+   774.1231000159597,
+   664.6844951119599
+  ]
+ ]
+}
