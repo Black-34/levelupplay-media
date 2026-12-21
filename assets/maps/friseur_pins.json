@@ -1,0 +1,113 @@
+{
+"source": "playwithmuteeb.com/map-data.json (Pins), Salon-Liste nach MapGenie/MeowDB (18); umgerechnet mit leonida_kalibrierung.json",
+"stores": [
+{
+"name": "Sara's Unisex Salon",
+"mx": 590.8,
+"my": 908.4,
+"where": "In Hamlet, Vice-Dale County."
+},
+{
+"name": "Kurt's Barber Shop",
+"mx": 590.1,
+"my": 919.3,
+"where": "In Hamlet, Vice-Dale County."
+},
+{
+"name": "Barnacle Beauties",
+"mx": 544.8,
+"my": 1145.7,
+"where": "In Key Lento, Mariana County."
+},
+{
+"name": "Lori Scott Hair & Beauty",
+"mx": 420.1,
+"my": 902.6,
+"where": "In Watson Bay, Mariana County."
+},
+{
+"name": "Hair By Clair",
+"mx": 279.1,
+"my": 644.4,
+"where": "In Capri, Mariana County."
+},
+{
+"name": "AU Courant",
+"mx": 688.3,
+"my": 790.2,
+"where": "In Peacock Bay, Vice-Dale County."
+},
+{
+"name": "Salon Pérez",
+"mx": 699.1,
+"my": 652.7,
+"where": "In Little Cuba, Vice-Dale County."
+},
+{
+"name": "Bellissima Hair Salon",
+"mx": 573.9,
+"my": 607.1,
+"where": "In Tisha-Wocka, Vice-Dale County."
+},
+{
+"name": "Salon Belle",
+"mx": 681.5,
+"my": 604.3,
+"where": "In Rockridge, Vice-Dale County."
+},
+{
+"name": "Fabiola’s Unisex Salon",
+"mx": 688.0,
+"my": 581.5,
+"where": "In Rockridge, Vice-Dale County."
+},
+{
+"name": "Crosstown Cutz",
+"mx": 729.8,
+"my": 577.7,
+"where": "In Crosstown, Vice-Dale County."
+},
+{
+"name": "Clip & Fade",
+"mx": 753.6,
+"my": 533.5,
+"where": "In Stockyard, Vice-Dale County."
+},
+{
+"name": "Oomph!",
+"mx": 910.6,
+"my": 549.4,
+"where": "In Washington Beach, Vice-Dale County."
+},
+{
+"name": "Gabriel Wexler",
+"mx": 906.5,
+"my": 623.2,
+"where": "In Ocean Beach, Vice-Dale County."
+},
+{
+"name": "A Better You",
+"mx": 686.5,
+"my": 453.4,
+"where": "In Belville, Leonard County."
+},
+{
+"name": "Pearl House Hair Salon",
+"mx": 323.0,
+"my": 419.9,
+"where": "In Port Gellhorn, Kelly County."
+},
+{
+"name": "Captain Starlings Barber Shop",
+"mx": 576.6,
+"my": 347.6,
+"where": "In Ambrosia, Kelly County."
+},
+{
+"name": "Onyx Salon",
+"mx": 763.0,
+"my": 506.0,
+"where": "In Vice City, Vice-Dale County."
+}
+]
+}
