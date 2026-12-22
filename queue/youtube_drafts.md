@@ -578,3 +578,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Friseure mit Karte (queue/93-guide-friseur-reel) – "Alle 18 Friseure in GTA 6 auf einer Karte 💈 Wo gibt's den besten Look? #shorts" | c06cb58e-84e7-46c8-b173-be0d8dd10d2e | 7c719d2a | 22.12. 19:30 MEZ |
+
+# 22.12. 14:50 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Speichern (queue/95-guide-speichern-reel) – "GTA 6: So verlierst du nie wieder deinen Fortschritt 💾 Speichern erklärt #shorts" | 9aedadc9-c899-459b-ad4f-b7300eece16d | 2cf28db3 | 23.12. 15:30 MEZ |
