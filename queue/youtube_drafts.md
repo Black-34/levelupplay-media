@@ -588,3 +588,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Kleidungsläden mit Karte (queue/99zr-ort-kleidung-karte-reel) – "GTA 6: ALLE Kleidungsläden auf der Karte 👕🗺️ #shorts" | 56841978-4557-4f44-ac85-444e8dbca231 | 57e1b1b8 | 23.12. 19:30 MEZ |
+
+# 22.12. 21:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Jason/Lucia wechseln (queue/96-guide-wechsel-reel) – "GTA 6: So wechselst du zwischen Jason und Lucia 🔄 + 4 Tricks #shorts" | c61fde4f-3cbc-475f-98b6-4a45f8c42387 | f8313300 | 23.12. 22:30 MEZ |
