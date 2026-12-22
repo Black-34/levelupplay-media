@@ -573,3 +573,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geheimer Ort UFO Ambrosia (queue/99zq-ort-ufo-ambrosia-reel) – "GTA 6: Dieses UFO sieht fast niemand 🛸 (Ambrosia Easter Egg) #shorts" | faa802a4-664e-460f-a2eb-bbf3c54d5558 | 6bc15c68 | 22.12. 12:00 MEZ (vidIQ heute 3/3) |
+
+# 22.12. 08:58 MEZ – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Guide Friseure mit Karte (queue/93-guide-friseur-reel) – "Alle 18 Friseure in GTA 6 auf einer Karte 💈 Wo gibt's den besten Look? #shorts" | c06cb58e-84e7-46c8-b173-be0d8dd10d2e | 7c719d2a | 22.12. 19:30 MEZ |
