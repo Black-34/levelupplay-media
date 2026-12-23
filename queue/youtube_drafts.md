@@ -603,3 +603,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Cool-Dog-Jetski (queue/99zt-ort-jetski-hund-reel) – "GTA 6: Dieser Hund schenkt dir 1.218 $ 🐶🌊 (Cool Dog Easter Egg) #shorts" | 34f83b85-e032-4196-881d-21f73bdba129 | ec8530f5 | 24.12. 19:30 MEZ |
+
+# 23.12. 18:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Dexter-Wohnung (queue/99zu-ort-dexter-wohnung-reel) – "GTA 6: Dexter wohnt in Vice City 🔪 (Dexter Easter Egg mit Karte) #shorts" | 94f800ad-01e3-4cdf-9f83-c7fa54d69aa3 | 3586ada7 | 25.12. 15:30 MEZ |
