@@ -593,3 +593,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Guide Jason/Lucia wechseln (queue/96-guide-wechsel-reel) – "GTA 6: So wechselst du zwischen Jason und Lucia 🔄 + 4 Tricks #shorts" | c61fde4f-3cbc-475f-98b6-4a45f8c42387 | f8313300 | 23.12. 22:30 MEZ |
+
+# 23.12. 10:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Funkturm-Osterei (queue/99zs-ort-turm-osterei-reel) – "GTA 6: Rockstar hat ein echtes Osterei versteckt 🥚 (Funkturm Easter Egg) #shorts" | 074243eb-15af-48c0-b485-e46808168dd8 | 512f1093 | 24.12. 15:30 MEZ |
