@@ -598,3 +598,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Funkturm-Osterei (queue/99zs-ort-turm-osterei-reel) – "GTA 6: Rockstar hat ein echtes Osterei versteckt 🥚 (Funkturm Easter Egg) #shorts" | 074243eb-15af-48c0-b485-e46808168dd8 | 512f1093 | 24.12. 15:30 MEZ |
+
+# 23.12. 14:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Cool-Dog-Jetski (queue/99zt-ort-jetski-hund-reel) – "GTA 6: Dieser Hund schenkt dir 1.218 $ 🐶🌊 (Cool Dog Easter Egg) #shorts" | 34f83b85-e032-4196-881d-21f73bdba129 | ec8530f5 | 24.12. 19:30 MEZ |
