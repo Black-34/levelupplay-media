@@ -608,3 +608,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Dexter-Wohnung (queue/99zu-ort-dexter-wohnung-reel) – "GTA 6: Dexter wohnt in Vice City 🔪 (Dexter Easter Egg mit Karte) #shorts" | 94f800ad-01e3-4cdf-9f83-c7fa54d69aa3 | 3586ada7 | 25.12. 15:30 MEZ |
+
+# 23.12. 21:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Belville-Haus (queue/99zv-ort-belville-haus-reel) – "GTA 6: Rockstar hat dieses Rätsel 2021 versteckt 🏠 (San-Andreas-Haus) #shorts" | eb4e9d31-a0e3-498e-8883-f0c112be2ac5 | fa624b95 | 25.12. 19:30 MEZ |
