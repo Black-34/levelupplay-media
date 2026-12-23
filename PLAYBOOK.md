@@ -108,7 +108,8 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Funkturm-Osterei (queue/99zs, tools/make_tower_egg.py)
 - [x] Jetski-Hund (99zt), Dexter-Wohnung (99zu), Belville-Haus (99zv), Riesenkrabbe (99zw), Pferde-Monument (99zx) – tools/make_secret_spot.py + tools/secret_spots.json (neue Orte dort eintragen)
 - [x] Red Dead (99zy), Paul-Walker-Auto (99zz), Vice City 2002 (99zza) – 23.12., make_secret_spot.py
-- [ ] Weitere "geheimer Ort"-Ideen: GTA-4-Memoiren + GTA-5-Anspielungen (Michaels Boot bei Jasons Haus, Key Lento; nur Kapitel 1!), ASS-MAN-Kennzeichen (Red Bull Abschnitte 12, 13, 15)
+- [x] Jasons Haus: Michaels Boot + GTA-4-Memoiren + Body Copy (99zzb), ASS-MAN-Kennzeichen (99zzc) – 23.12., make_secret_spot.py
+- [ ] Weitere "geheimer Ort"-Ideen: Briefkasten Jasons Haus ($8.880, Kapitel 1), Dolores die Schlange, Jasons PlayStation (playwithmuteeb map-data, zweite Quelle suchen)
 - [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94), Speichern (queue/95), Jason/Lucia wechseln (queue/96)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
 - [x] Häuser/Garagen (queue/79), Handy-Apps (queue/80), Autos klauen (queue/81), Boote & Jetskis (queue/82), Tattoo-Studios (queue/83), Freizeit-Aktivitäten (queue/84)
