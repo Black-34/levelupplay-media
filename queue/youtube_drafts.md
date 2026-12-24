@@ -613,3 +613,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Belville-Haus (queue/99zv-ort-belville-haus-reel) – "GTA 6: Rockstar hat dieses Rätsel 2021 versteckt 🏠 (San-Andreas-Haus) #shorts" | eb4e9d31-a0e3-498e-8883-f0c112be2ac5 | fa624b95 | 25.12. 19:30 MEZ |
+
+# 24.12. 10:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Riesenkrabbe (queue/99zw-ort-riesenkrabbe-reel) – "GTA 6: Dreh dich hier NICHT um 🦀 (Riesenkrabbe Easter Egg) #shorts" | 3e4d8dac-1f1a-4a92-9c6a-052e83dd5c20 | 529c1567 | 26.12. 15:30 MEZ |
