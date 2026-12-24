@@ -618,3 +618,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Riesenkrabbe (queue/99zw-ort-riesenkrabbe-reel) – "GTA 6: Dreh dich hier NICHT um 🦀 (Riesenkrabbe Easter Egg) #shorts" | 3e4d8dac-1f1a-4a92-9c6a-052e83dd5c20 | 529c1567 | 26.12. 15:30 MEZ |
+
+# 24.12. 14:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Pferde-Monument (queue/99zx-ort-pferde-monument-reel) – "GTA 6: Dieses Rätsel hat noch NIEMAND gelöst 🐎 (Monument Mystery) #shorts" | 30ac4b2a-7c3b-4d01-90ca-601077cce8e4 | 182c4785 | 26.12. 19:30 MEZ |
