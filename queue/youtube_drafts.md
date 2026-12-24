@@ -628,3 +628,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Red Dead (queue/99zy-ort-red-dead-reel) – "GTA 6: Arthur Morgans Hut für 5 $?! 🤠 Red Dead Easter Eggs #shorts" | 96610c28-8fb3-48fa-a468-7172ca1fbcfd | 74a1bb9a | 27.12. 15:30 MEZ |
+
+# 24.12. 21:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Paul-Walker-Auto (queue/99zz-ort-paul-walker-auto-reel) – "GTA 6: Paul Walkers Auto ist versteckt 🚗💚 (Fast & Furious Easter Egg) #shorts" | 2a4a0dec-3d00-4ef9-af46-b88a8782b244 | d4b2667a | 27.12. 19:30 MEZ |
