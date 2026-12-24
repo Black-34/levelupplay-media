@@ -623,3 +623,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Pferde-Monument (queue/99zx-ort-pferde-monument-reel) – "GTA 6: Dieses Rätsel hat noch NIEMAND gelöst 🐎 (Monument Mystery) #shorts" | 30ac4b2a-7c3b-4d01-90ca-601077cce8e4 | 182c4785 | 26.12. 19:30 MEZ |
+
+# 24.12. 18:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Red Dead (queue/99zy-ort-red-dead-reel) – "GTA 6: Arthur Morgans Hut für 5 $?! 🤠 Red Dead Easter Eggs #shorts" | 96610c28-8fb3-48fa-a468-7172ca1fbcfd | 74a1bb9a | 27.12. 15:30 MEZ |
