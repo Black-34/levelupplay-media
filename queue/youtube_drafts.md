@@ -638,3 +638,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Vice City 2002 (queue/99zza-ort-vice-city-2002-reel) – "GTA 6: Tommys Hotel ist zurück 🌴 Vice City 2002 Easter Eggs #shorts" | 3a8fbc51-43a0-4d0c-a417-e2f3bc49fd42 | ed8016c1 | 28.12. 15:30 MEZ |
+
+# 25.12. 14:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Jasons Haus (queue/99zzb-ort-jason-haus-reel) – "GTA 6: Michaels Boot steht hinter Jasons Haus 🚤 (+2 GTA-Geheimnisse) #shorts" | c9768d1c-9128-4381-ac64-26327a4ca29f | 99b0b426 | 28.12. 19:30 MEZ |
