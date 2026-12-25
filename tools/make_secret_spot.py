@@ -42,7 +42,7 @@ def box(d, y, t, sz, col, outline=None, font="Inter-Black.otf"):
 
 def card(num, title, lines, accent):
     im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
-    y0 = 1120; h = 150 + len(lines) * 66
+    y0 = C.get("card_y", 1120); h = 150 + len(lines) * 66
     d.rounded_rectangle((50, y0, W-50, y0+h), 30, fill=(8, 8, 14, 235), outline=accent, width=6)
     d.text((90, y0+28), num, font=F("Inter-Black.otf", 64), fill=accent)
     d.text((90 + d.textlength(num, font=F("Inter-Black.otf", 64)) + 24, y0+28), title, font=F("Inter-Black.otf", 64), fill=WHITE)
@@ -55,8 +55,8 @@ box(d, 130, C["top"], 60, WHITE, BLUE)
 c1, c2, c3 = [card("#%d" % (k + 1), cc[0], cc[1], col) for k, (cc, col) in enumerate(zip(C["cards"], (BLUE, VIOLET, RED)))]
 end = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(end)
 box(d, C.get("save_y", 300), "SAVE THIS FOR LATER!", 76, WHITE, RED)
-box(d, 1300, C["question"], 60, WHITE)
-d.text((W/2, 1450), "@levelupplay2026 auf YouTube, TikTok & Instagram", font=F("Inter-Bold.otf", 34), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
+box(d, C.get("question_y", 1300), C["question"], 60, WHITE)
+d.text((W/2, C.get("question_y", 1300) + 150), "@levelupplay2026 auf YouTube, TikTok & Instagram", font=F("Inter-Bold.otf", 34), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
 wm = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(wm)
 logo = Image.open(f"{REPO}/assets/brand/watermark.png").convert("RGBA"); logo.thumbnail((170, 170)); wm.alpha_composite(logo, (W-logo.width-36, 1680))
 d.text((W/2, H-60), "Fan content · not affiliated with Rockstar Games", font=F("Inter-Regular.otf", 26), fill=(255,255,255,170), anchor="mm")
