@@ -112,6 +112,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Dolores die Schlange (99zzd), '96 Infernus in der Polizeigarage (99zze) – 24.12., make_secret_spot.py
 - [x] Gratis-Panzer Bunker mit 3 Codes (99zzf), 6 Flaschenposten (99zzg) – 25.12., make_secret_spot.py (neu: Optionen center/save_y in secret_spots.json)
 - [x] SOS-Insel (99zzh), 7 Tauchspots/41 Schätze (99zzi) – 25.12., make_secret_spot.py (neu: card_y/question_y)
+- [x] Randys Wunschliste Vitello + Furia (99zzj), Rotes Lagerhaus Apollo Aggregates Kapitel-1-Geld (99zzk) – 25.12., make_secret_spot.py
 - [ ] Weitere "geheimer Ort"-Ideen: Kentons Wracks einzeln mit Schatzliste, weitere einsame Inseln (gta6smash), Legendäre Waffen (map-data cat legendary-guns), weitere Randy-Autos mit Koordinaten (map-data cat randys-cars), Gold Rope Infernus Ambrosia; Briefkasten Jasons Haus ($8.880, Kapitel 1), Jasons PlayStation (playwithmuteeb map-data, zweite Quelle suchen)
 - [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94), Speichern (queue/95), Jason/Lucia wechseln (queue/96)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
