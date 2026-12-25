@@ -633,3 +633,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Paul-Walker-Auto (queue/99zz-ort-paul-walker-auto-reel) – "GTA 6: Paul Walkers Auto ist versteckt 🚗💚 (Fast & Furious Easter Egg) #shorts" | 2a4a0dec-3d00-4ef9-af46-b88a8782b244 | d4b2667a | 27.12. 19:30 MEZ |
+
+# 25.12. 10:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Vice City 2002 (queue/99zza-ort-vice-city-2002-reel) – "GTA 6: Tommys Hotel ist zurück 🌴 Vice City 2002 Easter Eggs #shorts" | 3a8fbc51-43a0-4d0c-a417-e2f3bc49fd42 | ed8016c1 | 28.12. 15:30 MEZ |
