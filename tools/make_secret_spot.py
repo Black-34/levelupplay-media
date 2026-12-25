@@ -24,6 +24,7 @@ def P2(gx, gy): return (gx*_M[0][0] + gy*_M[1][0] + _M[2][0], gx*_M[0][1] + gy*_
 COLS = {"red": (230, 25, 35), "blue": (58, 160, 255), "violet": (155, 92, 255), "yellow": (255, 210, 40)}
 PINS = [(P2(p["x"], p["y"]), COLS[p.get("color", "red")], p["label"], p.get("side", "left")) for p in C["pins"]]
 KL = (sum(p[0][0] for p in PINS) / len(PINS), sum(p[0][1] for p in PINS) / len(PINS))
+if "center" in C: KL = (C["center"][0], C["center"][1])  # optional: Kamera-Mitte in Kartenpixeln (inkl. OY), damit Pins nicht unter den Karten liegen
 
 KF = [(0.0, 540, 960, 1.0), (3.0, 540, 960, 1.0), (5.0, KL[0], KL[1], C.get('zoom', 2.6)), (DUR, KL[0], KL[1], C.get('zoom', 2.6) + 0.1)]
 def ease(t): return t*t*(3-2*t)
@@ -53,7 +54,7 @@ top = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(top)
 box(d, 130, C["top"], 60, WHITE, BLUE)
 c1, c2, c3 = [card("#%d" % (k + 1), cc[0], cc[1], col) for k, (cc, col) in enumerate(zip(C["cards"], (BLUE, VIOLET, RED)))]
 end = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(end)
-box(d, 300, "SAVE THIS FOR LATER!", 76, WHITE, RED)
+box(d, C.get("save_y", 300), "SAVE THIS FOR LATER!", 76, WHITE, RED)
 box(d, 1300, C["question"], 60, WHITE)
 d.text((W/2, 1450), "@levelupplay2026 auf YouTube, TikTok & Instagram", font=F("Inter-Bold.otf", 34), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0,0,0))
 wm = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(wm)

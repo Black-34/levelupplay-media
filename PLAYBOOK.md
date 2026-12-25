@@ -110,6 +110,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] Red Dead (99zy), Paul-Walker-Auto (99zz), Vice City 2002 (99zza) – 23.12., make_secret_spot.py
 - [x] Jasons Haus: Michaels Boot + GTA-4-Memoiren + Body Copy (99zzb), ASS-MAN-Kennzeichen (99zzc) – 23.12., make_secret_spot.py
 - [x] Dolores die Schlange (99zzd), '96 Infernus in der Polizeigarage (99zze) – 24.12., make_secret_spot.py
+- [x] Gratis-Panzer Bunker mit 3 Codes (99zzf), 6 Flaschenposten (99zzg) – 25.12., make_secret_spot.py (neu: Optionen center/save_y in secret_spots.json)
 - [ ] Weitere "geheimer Ort"-Ideen: weitere Randy-Autos mit Koordinaten (map-data cat randys-cars), Gold Rope Infernus Ambrosia; Briefkasten Jasons Haus ($8.880, Kapitel 1), Jasons PlayStation (playwithmuteeb map-data, zweite Quelle suchen)
 - [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94), Speichern (queue/95), Jason/Lucia wechseln (queue/96)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
