@@ -114,7 +114,8 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] SOS-Insel (99zzh), 7 Tauchspots/41 Schätze (99zzi) – 25.12., make_secret_spot.py (neu: card_y/question_y)
 - [x] Randys Wunschliste Vitello + Furia (99zzj), Rotes Lagerhaus Apollo Aggregates Kapitel-1-Geld (99zzk) – 25.12., make_secret_spot.py
 - [x] Papagei-Geldversteck Three Sheets Liquor (99zzl), Gary der Alligator mit Hut (99zzm) – 26.12., make_secret_spot.py
-- [ ] Weitere "geheimer Ort"-Ideen: Kentons Wracks einzeln mit Schatzliste, weitere einsame Inseln (gta6smash), Legendäre Waffen (map-data cat legendary-guns), weitere Randy-Autos mit Koordinaten (map-data cat randys-cars), Gold Rope Infernus Ambrosia; Briefkasten Jasons Haus ($8.880, Kapitel 1), Jasons PlayStation (playwithmuteeb map-data, zweite Quelle suchen)
+- [x] 2 Gratis-Waffen Permit Keys: Assassin Nipper .38 + Smuggler Gorse 425 (99zzn) – 26.12., make_secret_spot.py
+- [ ] Weitere "geheimer Ort"-Ideen (Crab Lab = 99zw schon erledigt, Russo-Bunker überschneidet sich mit 99zzf): Kentons Wracks einzeln mit Schatzliste, weitere einsame Inseln (gta6smash), Legendäre Waffen (map-data cat legendary-guns), weitere Randy-Autos mit Koordinaten (map-data cat randys-cars), Gold Rope Infernus Ambrosia; Briefkasten Jasons Haus ($8.880, Kapitel 1), Jasons PlayStation (playwithmuteeb map-data, zweite Quelle suchen)
 - [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94), Speichern (queue/95), Jason/Lucia wechseln (queue/96)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
 - [x] Häuser/Garagen (queue/79), Handy-Apps (queue/80), Autos klauen (queue/81), Boote & Jetskis (queue/82), Tattoo-Studios (queue/83), Freizeit-Aktivitäten (queue/84)
