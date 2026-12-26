@@ -653,3 +653,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Dolores die Schlange (queue/99zzd-ort-dolores-schlange-reel) – "GTA 6: Jasons Schlange Dolores lebt noch?! 🐍 (Nest mit Eiern) #shorts" | d47878dd-e3ba-42c6-a09a-ccfc3472f1dd | 19ace6b4 | 29.12. 19:30 MEZ |
+
+# 26.12. 10:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Infernus Polizeigarage (queue/99zze-ort-infernus-polizei-reel) – "GTA 6: Dieses Auto steht in der POLIZEIGARAGE 🚔 ('96 Infernus für Randy) #shorts" | e85f4f8f-4d8b-46cd-802e-423f08bf86a6 | 6b08351b | 30.12. 15:30 MEZ |
