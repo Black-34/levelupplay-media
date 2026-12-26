@@ -663,3 +663,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Panzer-Bunker (queue/99zzf-ort-panzer-bunker-reel) – "GTA 6: GRATIS PANZER mit diesen 3 Codes 🪖 (geheimer Bunker) #shorts" | 75c20140-e48f-4715-9469-c36f914b106c | 1d96d9a2 | 30.12. 19:30 MEZ |
+
+# 26.12. 18:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Flaschenposten (queue/99zzg-ort-flaschenpost-reel) – "GTA 6: 6 Flaschenposten vom Meeresgrund 🍾 Alle Fundorte #shorts" | 1d7e8f00-f9d3-4d19-a990-cddb390c51a8 | a3b21a5d | 31.12. 15:30 MEZ |
