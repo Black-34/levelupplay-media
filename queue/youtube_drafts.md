@@ -668,3 +668,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Flaschenposten (queue/99zzg-ort-flaschenpost-reel) – "GTA 6: 6 Flaschenposten vom Meeresgrund 🍾 Alle Fundorte #shorts" | 1d7e8f00-f9d3-4d19-a990-cddb390c51a8 | a3b21a5d | 31.12. 15:30 MEZ |
+
+# 26.12. 21:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| SOS-Insel (queue/99zzh-ort-sos-insel-reel) – "GTA 6: Diese SOS-Insel hat noch niemand gelöst 🏝️🆘 (#SEND BEER) #shorts" | 9b6aa93d-57ca-42de-a9e8-c903fc2868af | 5cbf330e | 31.12. 19:30 MEZ |
