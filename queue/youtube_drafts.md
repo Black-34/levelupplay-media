@@ -688,3 +688,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Lagerhaus-Geld (queue/99zzk-ort-lagerhaus-geld-reel) – "GTA 6: Das beste Geld in Kapitel 1 💵 Rotes Lagerhaus bei Hamlet #shorts" | d20523dc-b6ac-4aff-9015-a4e267c1cdf4 | c7c55c1a | 02.01. 15:30 MEZ |
+
+# 27.12. 21:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Papagei-Geld (queue/99zzl-ort-papagei-geld-reel) – "GTA 6: Dieser Papagei verrät ein Geldversteck 🦜 ($2.000 in Kapitel 1) #shorts" | 90617e6f-131a-4b76-9df2-3593ad6b1f2b | 6cf7412f | 02.01. 19:30 MEZ |
