@@ -683,3 +683,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Randys Wunschliste (queue/99zzj-ort-randy-autos-reel) – "GTA 6: 37.000 $ für 2 Autos 🚗 Randys Wunschliste (Vitello + Furia) #shorts" | 0b61be5a-5331-4467-8c9b-00ebfef43e81 | aa57b829 | 01.01. 19:30 MEZ |
+
+# 27.12. 18:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Lagerhaus-Geld (queue/99zzk-ort-lagerhaus-geld-reel) – "GTA 6: Das beste Geld in Kapitel 1 💵 Rotes Lagerhaus bei Hamlet #shorts" | d20523dc-b6ac-4aff-9015-a4e267c1cdf4 | c7c55c1a | 02.01. 15:30 MEZ |
