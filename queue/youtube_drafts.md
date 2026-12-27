@@ -673,3 +673,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | SOS-Insel (queue/99zzh-ort-sos-insel-reel) – "GTA 6: Diese SOS-Insel hat noch niemand gelöst 🏝️🆘 (#SEND BEER) #shorts" | 9b6aa93d-57ca-42de-a9e8-c903fc2868af | 5cbf330e | 31.12. 19:30 MEZ |
+
+# 27.12. 10:51 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Schiffswracks/Schätze (queue/99zzi-ort-schiffswracks-schatz-reel) – "GTA 6: 41 Schätze unter Wasser 🤿💰 Alle 7 Tauchspots auf der Karte #shorts" | 9b27a0f7-6d03-4a3f-8461-a78165ef6f9d | cde28e96 | 01.01. 15:30 MEZ |
