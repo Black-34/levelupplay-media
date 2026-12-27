@@ -678,3 +678,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Schiffswracks/Schätze (queue/99zzi-ort-schiffswracks-schatz-reel) – "GTA 6: 41 Schätze unter Wasser 🤿💰 Alle 7 Tauchspots auf der Karte #shorts" | 9b27a0f7-6d03-4a3f-8461-a78165ef6f9d | cde28e96 | 01.01. 15:30 MEZ |
+
+# 27.12. 14:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Randys Wunschliste (queue/99zzj-ort-randy-autos-reel) – "GTA 6: 37.000 $ für 2 Autos 🚗 Randys Wunschliste (Vitello + Furia) #shorts" | 0b61be5a-5331-4467-8c9b-00ebfef43e81 | aa57b829 | 01.01. 19:30 MEZ |
