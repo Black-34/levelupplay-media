@@ -708,3 +708,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Luxusuhren (queue/99zzo-ort-luxusuhren-reel) – "GTA 6: 3 GRATIS Luxusuhren an den verrücktesten Orten ⌚😳 #shorts" | 462d32e0-43a7-4425-9450-8324f34b689f | 873fcf87 | 04.01. 15:30 MEZ |
+
+# 28.12. 21:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Geld-Jobs (queue/99zzp-ort-geld-jobs-reel) – "GTA 6: 3 Geld-Jobs = über 30.000 $ 💸 ganz ohne Überfall #shorts" | 153c3574-e8f8-474e-8f30-cc33f1b2f614 | a8e542f4 | 04.01. 19:30 MEZ |
