@@ -698,3 +698,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Gary der Alligator (queue/99zzm-ort-gary-alligator-reel) – "GTA 6: Ein Alligator mit HUT wohnt neben Jason 🐊 (verpassbar!) #shorts" | a5610c5e-1e33-42d4-b929-309bb7d0bbee | 20e814eb | 03.01. 15:30 MEZ |
+
+# 28.12. 14:55 TR – Entwurf (wartet auf Ja)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Gratis-Waffen (queue/99zzn-ort-gratis-waffen-reel) – "GTA 6: 2 GEHEIME Waffen GRATIS in Kapitel 1 🔫 (Assassin Nipper + Gorse) #shorts" | c5a3642a-9dd1-49a1-83d0-c034f1d0c014 | 94b04f60 | 03.01. 19:30 MEZ |
