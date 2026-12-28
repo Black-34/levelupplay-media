@@ -53,6 +53,11 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Jeder Beitrag, der Orte nennt (Läden, Fundorte, Easter Eggs, Garagen usw.), zeigt sie als Markierung auf der Leonida-Karte des Nutzers (assets/maps/leonida_karte_nutzer.jpg), nicht nur als Text. Vorlage: tools/make_ufo.py / make_ghostship.py (pulsierender Punkt + Name). Positionen: Pins aus https://www.playwithmuteeb.com/map-data.json (6.700 Orte mit x/y, per Firecrawl rawHtml laden) mit assets/maps/leonida_kalibrierung.json auf die Nutzer-Karte umrechnen; Beispiel assets/maps/kleidung_pins.json + tools/make_kleidung_map.py. In der Caption "Markierungen ungefähr".
 - Ungepostete Reels ohne Karte, die Orte nennen (94 Tiere, 97 Impound), vor dem Posten mit Karte neu bauen (93 Friseur erledigt 21.12., tools/make_friseur_map.py); 95 Speichern/96 Wechsel haben keine festen Orte und dürfen so raus.
 
+### YouTube: Ja für immer (28.12.2026)
+- Nutzer: "Hier und jetzt gebe ich dir ein ja für immer bei Youtube Videos, reels etc." → YouTube-Entwürfe ohne Rückfrage veröffentlichen (vidiq_social_post_publish).
+- vidIQ-Gratis: 3 Uploads pro Pacific-Tag (Reset 0:00 PT = 9:00 MEZ / 11:00 TR), gezählt beim Veröffentlichen. Jeder Durchlauf: offene Entwürfe aus queue/youtube_drafts.md ("wartet auf Veröffentlichung"), älteste zuerst, so lange veröffentlichen, bis das Tageslimit erreicht ist; vorher publishAt per draft_update auf ≥10 Min. in der Zukunft setzen. Status in youtube_drafts.md auf "veröffentlicht <Datum>" ändern.
+- Ältere Entwürfe vor dem 23.12. (Guide-Listen-Format, eingestellt) nur veröffentlichen, wenn keine neueren mehr warten.
+
 ### Jeder Durchlauf zusätzlich
 - Ordner mit einer Datei HOLD nicht posten (Nutzer will vorher sehen); erst nach seinem Ja HOLD löschen.
 - Nutzer-Uploads mit Sex-/Nacktszenen (z. B. Duschszene Jason/Lucia) nicht posten: verstößt gegen Instagram-/YouTube-Regeln und ist Rockstar-Zwischensequenz.
