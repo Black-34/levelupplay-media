@@ -725,3 +725,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GTA-Nostalgie (queue/99zzr-ort-gta-nostalgie-reel) – "GTA 6: Michaels Boot, Tommy-Zwerg & GTA-4-Piano versteckt ⛵ #shorts" | 61be770c-4378-4780-9476-b3380ec1a6dc | fc965e1b | – |
+
+# 29.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit erreicht, ab 30.12. 09:00 MEZ veröffentlichen
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Monument v2 mit Stimme (queue/99zzy-ort-monument-v2-reel) – "GTA 6: Dieses Denkmal piept wie MORSECODE – niemand hat es gelöst 🐎 #shorts" | 2b489c69-8e35-4ff7-8c8d-0a422349fb27 | 64e94575 | – |

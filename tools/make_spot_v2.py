@@ -108,6 +108,7 @@ def map_frame(t):
     # Namensschild über der Nadel
     f = F("Inter-Black.otf", 58); lab = C["pin"]["label"]; tw = d.textlength(lab, font=f)
     lx = min(max(sx, tw / 2 + 50), W - tw / 2 - 50); ly = sy - 2.3 * 46 - 46 - 110
+    if ly < 230: ly = sy + 40  # Nadel ganz oben: Schild unter die Nadel, sonst überdeckt es den Titel
     d.rounded_rectangle((lx - tw/2 - 26, ly - 12, lx + tw/2 + 26, ly + 76), 20, fill=YEL, outline=(0, 0, 0), width=5)
     d.text((lx, ly + 2), lab, font=f, fill=(0, 0, 0), anchor="ma")
     top = Image.new("RGBA", (W, H)); textbox(top, 120, C["map_title"], 60, WHITE, outline=RED)
