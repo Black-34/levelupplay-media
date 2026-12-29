@@ -17,6 +17,9 @@ Reichweite aufbauen mit GTA 6 (später weitere Spiele), dann eigene Spiele bewer
 4. Tipps für den Start / Geld verdienen / Cheats (nur mit belegten Fakten)
 5. PC-/Konsolen-Fakten
 
+## OBERSTE REGEL (29.12., Nutzer): NICHTS OHNE SPRACHE
+Jedes Video, das auf Instagram oder YouTube geht, braucht eine Sprecherstimme (Nicole). Musik allein zählt NICHT als Ton. Vor jedem Posten prüfen: Stimme vorhanden? Wenn nicht → nicht posten, HOLD.
+
 ## QUALITÄTSPRÜFUNG – vor jedem Bauen und Posten (29.12., Nutzer: "Lerne zu analysieren, die Fehler zu erkennen und dann den Fehler zu beheben")
 Nicht auf Anweisungen warten. Jeder Lauf prüft selbst, ob das, was wir machen, funktioniert, und ändert es, wenn nicht.
 1. Zuschauer-Test vor dem Posten: Video mit Ton von vorn bis hinten ansehen (Standbilder alle 2-3 s + Tonspur). Nur posten, wenn ALLES gilt:
