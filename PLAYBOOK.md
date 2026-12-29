@@ -25,6 +25,8 @@ Jedes Video, das auf Instagram oder YouTube geht, braucht eine Sprecherstimme (N
 - GTA-Nostalgie (Nutzer 29.12.): nur als echter Vergleich – altes Bild aus GTA 5/GTA 4 neben dem gleichen Ding in GTA 6 (Split-Screen), nicht als Text-/Kartenliste.
 - Jede Woche (Montag) neu mit vidiq_instagram_tiktok_outlier_search + vidiq_outliers (short) nachsehen, was gerade läuft, und Themen anpassen.
 
+- TON (29.12., Nutzer: "Hintergrundmusik viel zu laut"): Stimme muss klar vorne sein. make_spot_v2 normalisiert die Stimme auf -16 LUFS, Musik ~-32 LUFS und wird unter der Stimme per Sidechain weiter geduckt (~22 dB Abstand). Vor jedem Posten Abstand messen (Stimme vs. Musik ohne Stimme), mindestens 15 dB.
+
 ## QUALITÄTSPRÜFUNG – vor jedem Bauen und Posten (29.12., Nutzer: "Lerne zu analysieren, die Fehler zu erkennen und dann den Fehler zu beheben")
 Nicht auf Anweisungen warten. Jeder Lauf prüft selbst, ob das, was wir machen, funktioniert, und ändert es, wenn nicht.
 1. Zuschauer-Test vor dem Posten: Video mit Ton von vorn bis hinten ansehen (Standbilder alle 2-3 s + Tonspur). Nur posten, wenn ALLES gilt:
