@@ -1,0 +1,28 @@
+{
+ "monument": {
+  "folder": "99zzy-ort-monument-v2-reel",
+  "photo": "assets/gtadb/L3754_monument.jpg",
+  "photo_x": 0.47,
+  "photo_fx": 0.5,
+  "photo_fy": 0.0,
+  "end_fx": 0.5,
+  "end_fy": 0.75,
+  "hook": "THIS MONUMENT BEEPS",
+  "facts": [
+   "Get close: your controller beeps like MORSE CODE",
+   "4 horses with strange symbols",
+   "Nobody has solved it yet"
+  ],
+  "pin": {
+   "x": -5871.9,
+   "y": 5552,
+   "label": "MONUMENT"
+  },
+  "zoom": 3.0,
+  "map_title": "WHERE? KELLY COUNTY",
+  "map_hint": "Manifest Canyon, far north-west of Leonida",
+  "question": "What does the Morse code say?",
+  "hook_y": 440,
+  "facts_y": 1560
+ }
+}
