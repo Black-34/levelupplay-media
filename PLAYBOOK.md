@@ -72,6 +72,10 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Werkzeug: tools/make_spot_v2.py (Konfig tools/spots_v2.json, Feld subs = deutsche Untertitel mit Zeiten) → Raw-URL pushen → vidiq_voiceover_generate (Stimme Liam TX3LPaxmHKxFdv7VOQHJ, ~14 Credits) → vidiq_compose (Szene = Raw-Video, keepNativeAudio true, voiceover = mcpJobId, captions none, ~5 Credits) → URL als voice_video_url in meta.json, beim Posten diese URL verwenden. Kosten ~19 Credits/Reel, Gratis-Guthaben 150/Monat.
 - Neues Format (Vorschlag, wartet auf Nutzer): Sekunde 0 zeigt das echte Ding im Spiel (GTADB-Foto des Ortes, Feld "ph" in map-data.json, Lizenz CC BY 4.0 → "Foto: GTADB" einblenden), ein Thema pro Reel, große Schrift, Sprecherstimme, Karte nur kurz als Wegweiser.
 
+- 29.12. abends: Erste v2-Reels gebaut und postbereit: 99zzza Leuchtturm-Geister, 99zzzb Geisterkatze Grayson, 99zzzc Meteorit Tallaloko, 99zzzd Devil's Rope Gauntlet (ersetzen die pausierten Themen Spuk/Meteor/No-Tracker). 99zzy Monument-v2 gepostet.
+- ACHTUNG Fotos: In map-data.json zeigen "ph"-Links mit Ordner /photos/5/ auf GTA-V-Bilder (falsches Spiel!) – nur /photos/6/ (GTA 6, 3840x2160) verwenden und jedes Foto vorher ansehen. Fotos L2899 o. ä. können Kartenbilder sein.
+- Zahlen-Test: Windsor-Lesezugriff gesperrt (Gratisplan erlaubt nur 1 Konto, verbunden sind Instagram + YouTube); vidIQ hat kein Instagram verbunden. Bis der Nutzer ein Konto bei Windsor trennt/upgradet, ist kein Zahlen-Test möglich – jedes Mal melden.
+
 ### YouTube: Ja für immer (28.12.2026)
 - Nutzer: "Hier und jetzt gebe ich dir ein ja für immer bei Youtube Videos, reels etc." → YouTube-Entwürfe ohne Rückfrage veröffentlichen (vidiq_social_post_publish).
 - vidIQ-Gratis: 3 Uploads pro Pacific-Tag (Reset 0:00 PT = 9:00 MEZ / 11:00 TR), gezählt beim Veröffentlichen. Jeder Durchlauf: offene Entwürfe aus queue/youtube_drafts.md ("wartet auf Veröffentlichung"), älteste zuerst, so lange veröffentlichen, bis das Tageslimit erreicht ist; vorher publishAt per draft_update auf ≥10 Min. in der Zukunft setzen. Status in youtube_drafts.md auf "veröffentlicht <Datum>" ändern.

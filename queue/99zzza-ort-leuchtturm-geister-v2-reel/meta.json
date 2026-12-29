@@ -2,7 +2,7 @@
  "type": "reel",
  "thumb_offset_ms": 1000,
  "series": "geheimer-ort-v2",
- "note": "29.12. neues Format v2, Stimme Andrea (vidIQ), Untertitel deutsch. Nach compose voice_video_url setzen.",
+ "note": "29.12. Format v2, Stimme Andrea (vidIQ) per compose, Untertitel deutsch, Zuschauer-Test bestanden (Standbilder + 2 Tonspuren geprüft). Beim Posten voice_video_url nehmen.",
  "sources": [
   "https://www.gamespot.com/articles/gta-6-ghost-ship-haunted-lighthouse",
   "https://www.powerpyx.com/gta-6-ghost-ship-easter-egg-walkthrough",
@@ -18,5 +18,6 @@
   "gta 6 secrets",
   "gtavi",
   "gta 6 deutsch"
- ]
+ ],
+ "voice_video_url": "https://assets.vidiq.com/compositions/04e69f88-ef37-451c-ba8f-0af6828b8b16/n3t1fl7x6hqv7drv0y5kajva.mp4"
 }
