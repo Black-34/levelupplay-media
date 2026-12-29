@@ -53,6 +53,11 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - Jeder Beitrag, der Orte nennt (Läden, Fundorte, Easter Eggs, Garagen usw.), zeigt sie als Markierung auf der Leonida-Karte des Nutzers (assets/maps/leonida_karte_nutzer.jpg), nicht nur als Text. Vorlage: tools/make_ufo.py / make_ghostship.py (pulsierender Punkt + Name). Positionen: Pins aus https://www.playwithmuteeb.com/map-data.json (6.700 Orte mit x/y, per Firecrawl rawHtml laden) mit assets/maps/leonida_kalibrierung.json auf die Nutzer-Karte umrechnen; Beispiel assets/maps/kleidung_pins.json + tools/make_kleidung_map.py. In der Caption "Markierungen ungefähr".
 - Ungepostete Reels ohne Karte, die Orte nennen (94 Tiere, 97 Impound), vor dem Posten mit Karte neu bauen (93 Friseur erledigt 21.12., tools/make_friseur_map.py); 95 Speichern/96 Wechsel haben keine festen Orte und dürfen so raus.
 
+### STOPP Karten-Format (29.12., Nutzer zum Monument-Short: "da versteht man überhaupt nichts, da ist keine Information, man weiß nicht, was du meinst")
+- Reels aus tools/make_secret_spot.py (Figurenbild ohne Bezug + Karte + kleine englische Textkarten) NICHT mehr posten und NICHT mehr auf YouTube veröffentlichen. Ungepostete Ordner 99zzs-99zzx haben HOLD.
+- Offene YouTube-Entwürfe in queue/youtube_drafts.md sind dasselbe Format → nicht veröffentlichen, bis der Nutzer über das neue Format entschieden hat.
+- Neues Format (Vorschlag, wartet auf Nutzer): Sekunde 0 zeigt das echte Ding im Spiel (GTADB-Foto des Ortes, Feld "ph" in map-data.json, Lizenz CC BY 4.0 → "Foto: GTADB" einblenden), ein Thema pro Reel, große Schrift, Sprecherstimme, Karte nur kurz als Wegweiser.
+
 ### YouTube: Ja für immer (28.12.2026)
 - Nutzer: "Hier und jetzt gebe ich dir ein ja für immer bei Youtube Videos, reels etc." → YouTube-Entwürfe ohne Rückfrage veröffentlichen (vidiq_social_post_publish).
 - vidIQ-Gratis: 3 Uploads pro Pacific-Tag (Reset 0:00 PT = 9:00 MEZ / 11:00 TR), gezählt beim Veröffentlichen. Jeder Durchlauf: offene Entwürfe aus queue/youtube_drafts.md ("wartet auf Veröffentlichung"), älteste zuerst, so lange veröffentlichen, bis das Tageslimit erreicht ist; vorher publishAt per draft_update auf ≥10 Min. in der Zukunft setzen. Status in youtube_drafts.md auf "veröffentlicht <Datum>" ändern.
