@@ -56,6 +56,8 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 ### STOPP Karten-Format (29.12., Nutzer zum Monument-Short: "da versteht man überhaupt nichts, da ist keine Information, man weiß nicht, was du meinst")
 - Reels aus tools/make_secret_spot.py (Figurenbild ohne Bezug + Karte + kleine englische Textkarten) NICHT mehr posten und NICHT mehr auf YouTube veröffentlichen. Ungepostete Ordner 99zzs-99zzx haben HOLD.
 - Offene YouTube-Entwürfe in queue/youtube_drafts.md sind dasselbe Format → nicht veröffentlichen, bis der Nutzer über das neue Format entschieden hat.
+- 29.12. Nutzer: Jedes Video braucht eine Sprecherstimme, die erklärt (keine Roboterstimme), am besten Englisch + deutsche Untertitel; Karten nur mit eindeutigen Markierungen. Fremde YouTube-/TikTok-Clips weiterhin NICHT (siehe Kurswechsel 12.12.).
+- Werkzeug: tools/make_spot_v2.py (Konfig tools/spots_v2.json, Feld subs = deutsche Untertitel mit Zeiten) → Raw-URL pushen → vidiq_voiceover_generate (Stimme Liam TX3LPaxmHKxFdv7VOQHJ, ~14 Credits) → vidiq_compose (Szene = Raw-Video, keepNativeAudio true, voiceover = mcpJobId, captions none, ~5 Credits) → URL als voice_video_url in meta.json, beim Posten diese URL verwenden. Kosten ~19 Credits/Reel, Gratis-Guthaben 150/Monat.
 - Neues Format (Vorschlag, wartet auf Nutzer): Sekunde 0 zeigt das echte Ding im Spiel (GTADB-Foto des Ortes, Feld "ph" in map-data.json, Lizenz CC BY 4.0 → "Foto: GTADB" einblenden), ein Thema pro Reel, große Schrift, Sprecherstimme, Karte nur kurz als Wegweiser.
 
 ### YouTube: Ja für immer (28.12.2026)
