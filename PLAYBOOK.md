@@ -20,6 +20,11 @@ Reichweite aufbauen mit GTA 6 (später weitere Spiele), dann eigene Spiele bewer
 ## OBERSTE REGEL (29.12., Nutzer): NICHTS OHNE SPRACHE
 Jedes Video, das auf Instagram oder YouTube geht, braucht eine Sprecherstimme (Nicole). Musik allein zählt NICHT als Ton. Vor jedem Posten prüfen: Stimme vorhanden? Wenn nicht → nicht posten, HOLD.
 
+## ERFOLGSRECHERCHE 29.12. (Details reports/2026-12-29-erfolgsrecherche.md)
+- Erfolgreiche GTA-6-Reels (0,5-5 Mio) zeigen fast alle BEWEGTES GAMEPLAY ab Sekunde 0. Stärkstes Thema: gratis/geheime Autos, dann Waffen, "Did you know", Vergleiche, lustige Momente. Serien mit Teil-Nummer.
+- GTA-Nostalgie (Nutzer 29.12.): nur als echter Vergleich – altes Bild aus GTA 5/GTA 4 neben dem gleichen Ding in GTA 6 (Split-Screen), nicht als Text-/Kartenliste.
+- Jede Woche (Montag) neu mit vidiq_instagram_tiktok_outlier_search + vidiq_outliers (short) nachsehen, was gerade läuft, und Themen anpassen.
+
 ## QUALITÄTSPRÜFUNG – vor jedem Bauen und Posten (29.12., Nutzer: "Lerne zu analysieren, die Fehler zu erkennen und dann den Fehler zu beheben")
 Nicht auf Anweisungen warten. Jeder Lauf prüft selbst, ob das, was wir machen, funktioniert, und ändert es, wenn nicht.
 1. Zuschauer-Test vor dem Posten: Video mit Ton von vorn bis hinten ansehen (Standbilder alle 2-3 s + Tonspur). Nur posten, wenn ALLES gilt:
