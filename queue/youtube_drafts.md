@@ -629,7 +629,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 24.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
-| Red Dead (queue/99zy-ort-red-dead-reel) – "GTA 6: Arthur Morgans Hut für 5 $?! 🤠 Red Dead Easter Eggs #shorts" | 96610c28-8fb3-48fa-a468-7172ca1fbcfd | 74a1bb9a | 27.12. 15:30 MEZ |
+| Red Dead (queue/99zy-ort-red-dead-reel) – "GTA 6: Arthur Morgans Hut für 5 $?! 🤠 Red Dead Easter Eggs #shorts" | 96610c28-8fb3-48fa-a468-7172ca1fbcfd | e7baacd8 | 29.12. 13:15 MEZ (Publish 29.12. 14:55 TR: Tageslimit erreicht, Reset 30.12. 11:00 TR) |
 
 # 24.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
 | Teil | postId | revision | geplant |
@@ -720,3 +720,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Film-Easter-Eggs (queue/99zzq-ort-film-eastereggs-reel) – "GTA 6: Ninja Turtles, Breaking Bad & Stranger Things versteckt 🐢 #shorts" | a9f31cc6-3e2c-4ffb-8538-d58ab955dda2 | a6ee0400 | – |
+
+# 29.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| GTA-Nostalgie (queue/99zzr-ort-gta-nostalgie-reel) – "GTA 6: Michaels Boot, Tommy-Zwerg & GTA-4-Piano versteckt ⛵ #shorts" | 61be770c-4378-4780-9476-b3380ec1a6dc | fc965e1b | – |
