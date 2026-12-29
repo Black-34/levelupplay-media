@@ -319,5 +319,68 @@
   "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
   "voice_file": "audio/voice/gauntlet_nicole.wav",
   "andrea_voice_job_alt": null
+ },
+ "jungbrunnen": {
+  "folder": "99zzze-ort-jungbrunnen-v2-reel",
+  "photo": "assets/gtadb/L3734_jungbrunnen.jpg",
+  "photo_x": 0.47,
+  "photo_fx": 0.5,
+  "photo_fy": 0.4,
+  "end_fx": 0.5,
+  "end_fy": 0.5,
+  "hook": "FOUNTAIN OF YOUTH IN GTA 6",
+  "facts": [
+   "x"
+  ],
+  "pin": {
+   "x": -6839,
+   "y": -63,
+   "label": "FOUNTAIN"
+  },
+  "zoom": 3.0,
+  "map_title": "WHERE? CAPRI",
+  "map_hint": "South Capri, next to Woodhatch gun store",
+  "question": "Would you drink it before a big mission?",
+  "hook_y": 440,
+  "facts_y": 1560,
+  "dur": 27.8,
+  "map_start": 19.8,
+  "map_end": 24.97,
+  "music_vol": 0.3,
+  "voice_text": "Okay, free power-up, right here. This is the Fountain of Youth in GTA 6. A little stone fountain under a gazebo. Take one sip, and Health, Stamina and Focus all get buffed at once. It wears off after a while, and you have to wait a few days for the next drink. It's in a small park in south Capri, right next to the Woodhatch gun store. Would you drink it before a big mission?",
+  "subs": [
+   [
+    0.2,
+    2.48,
+    "Okay: Gratis-Power-up, genau hier."
+   ],
+   [
+    2.58,
+    9.39,
+    "Das ist der Jungbrunnen in GTA 6 – ein kleiner Steinbrunnen unter einem Pavillon."
+   ],
+   [
+    9.49,
+    14.89,
+    "Ein Schluck – und Gesundheit, Ausdauer und Fokus werden gleichzeitig gestärkt."
+   ],
+   [
+    14.99,
+    19.89,
+    "Der Effekt hält nicht ewig, und auf den nächsten Schluck wartest du ein paar Tage."
+   ],
+   [
+    19.99,
+    25.07,
+    "Er steht in einem kleinen Park im Süden von Capri, direkt beim Waffenladen Woodhatch."
+   ],
+   [
+    25.17,
+    27.11,
+    "Würdest du vor einer großen Mission davon trinken?"
+   ]
+  ],
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/jungbrunnen_nicole.wav"
  }
 }
