@@ -611,20 +611,20 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Dexter-Wohnung (queue/99zu-ort-dexter-wohnung-reel) – "GTA 6: Dexter wohnt in Vice City 🔪 (Dexter Easter Egg mit Karte) #shorts" | 94f800ad-01e3-4cdf-9f83-c7fa54d69aa3 | 3586ada7 | 25.12. 15:30 MEZ |
 
-# 23.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 23.12. 21:55 TR – veröffentlicht 29.12. (Ja für immer), geplant 29.12. 09:30 MEZ
 | Teil | postId | revision | geplant |
 |---|---|---|---|
-| Belville-Haus (queue/99zv-ort-belville-haus-reel) – "GTA 6: Rockstar hat dieses Rätsel 2021 versteckt 🏠 (San-Andreas-Haus) #shorts" | eb4e9d31-a0e3-498e-8883-f0c112be2ac5 | fa624b95 | 25.12. 19:30 MEZ |
+| Belville-Haus (queue/99zv-ort-belville-haus-reel) – "GTA 6: Rockstar hat dieses Rätsel 2021 versteckt 🏠 (San-Andreas-Haus) #shorts" | eb4e9d31-a0e3-498e-8883-f0c112be2ac5 | 1d089ab7 | 25.12. 19:30 MEZ |
 
-# 24.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 24.12. 10:55 TR – veröffentlicht 29.12. (Ja für immer), geplant 29.12. 10:00 MEZ
 | Teil | postId | revision | geplant |
 |---|---|---|---|
-| Riesenkrabbe (queue/99zw-ort-riesenkrabbe-reel) – "GTA 6: Dreh dich hier NICHT um 🦀 (Riesenkrabbe Easter Egg) #shorts" | 3e4d8dac-1f1a-4a92-9c6a-052e83dd5c20 | 529c1567 | 26.12. 15:30 MEZ |
+| Riesenkrabbe (queue/99zw-ort-riesenkrabbe-reel) – "GTA 6: Dreh dich hier NICHT um 🦀 (Riesenkrabbe Easter Egg) #shorts" | 3e4d8dac-1f1a-4a92-9c6a-052e83dd5c20 | 587c9f77 | 26.12. 15:30 MEZ |
 
-# 24.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 24.12. 14:55 TR – veröffentlicht 29.12. (Ja für immer), geplant 29.12. 10:30 MEZ
 | Teil | postId | revision | geplant |
 |---|---|---|---|
-| Pferde-Monument (queue/99zx-ort-pferde-monument-reel) – "GTA 6: Dieses Rätsel hat noch NIEMAND gelöst 🐎 (Monument Mystery) #shorts" | 30ac4b2a-7c3b-4d01-90ca-601077cce8e4 | 182c4785 | 26.12. 19:30 MEZ |
+| Pferde-Monument (queue/99zx-ort-pferde-monument-reel) – "GTA 6: Dieses Rätsel hat noch NIEMAND gelöst 🐎 (Monument Mystery) #shorts" | 30ac4b2a-7c3b-4d01-90ca-601077cce8e4 | 141ae99e | 26.12. 19:30 MEZ |
 
 # 24.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
 | Teil | postId | revision | geplant |
@@ -715,3 +715,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geld-Jobs (queue/99zzp-ort-geld-jobs-reel) – "GTA 6: 3 Geld-Jobs = über 30.000 $ 💸 ganz ohne Überfall #shorts" | 153c3574-e8f8-474e-8f30-cc33f1b2f614 | a8e542f4 | 04.01. 19:30 MEZ |
+
+# 29.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Film-Easter-Eggs (queue/99zzq-ort-film-eastereggs-reel) – "GTA 6: Ninja Turtles, Breaking Bad & Stranger Things versteckt 🐢 #shorts" | a9f31cc6-3e2c-4ffb-8538-d58ab955dda2 | a6ee0400 | – |
