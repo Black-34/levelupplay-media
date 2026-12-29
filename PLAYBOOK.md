@@ -17,6 +17,18 @@ Reichweite aufbauen mit GTA 6 (später weitere Spiele), dann eigene Spiele bewer
 4. Tipps für den Start / Geld verdienen / Cheats (nur mit belegten Fakten)
 5. PC-/Konsolen-Fakten
 
+## QUALITÄTSPRÜFUNG – vor jedem Bauen und Posten (29.12., Nutzer: "Lerne zu analysieren, die Fehler zu erkennen und dann den Fehler zu beheben")
+Nicht auf Anweisungen warten. Jeder Lauf prüft selbst, ob das, was wir machen, funktioniert, und ändert es, wenn nicht.
+1. Zuschauer-Test vor dem Posten: Video mit Ton von vorn bis hinten ansehen (Standbilder alle 2-3 s + Tonspur). Nur posten, wenn ALLES gilt:
+   - Sekunde 0 zeigt das echte Ding aus dem Spiel (Ort, Gegenstand, Figur), kein Bild ohne Bezug.
+   - Eine Stimme erklärt, was man sieht und warum es sich lohnt (Englisch), deutsche Untertitel laufen mit.
+   - Ein fremder Zuschauer versteht ohne Vorwissen: was ist es, wo ist es, was bringt es.
+   - Karte nur mit eindeutiger Markierung (große Stecknadel, Namensschild, Spot-Licht, Übersichtskarte).
+   Fällt ein Punkt durch: nicht posten, reparieren.
+2. Zahlen-Test jeden Lauf (nicht nur montags): Windsor get_data instagram für die letzten 10 Reels (Aufrufe/Reichweite, Saves, Follower). Liegt ein Format bei 5+ Reels unter 200 Reichweite, ist es gescheitert: sofort stoppen, Ursache aufschreiben (reports/), Lösung bauen und dem Nutzer per Meldung sagen, was geändert wurde. Nicht weiter dasselbe produzieren.
+3. Warnen statt still weitermachen: Wenn etwas nicht funktioniert oder ein Limit (Credits, Uploads, Rechte) droht, das in der Schlussmeldung als erstes sagen, mit Vorschlag.
+4. Stimme: vidIQ (Liam, ~14 Credits + compose ~5) solange Guthaben ≥ 40; darunter kostenlose lokale Stimme tools/voice_kokoro.py (am_michael) + make_spot_v2 Feld voice_file (mischt selbst, keine Credits). Beim Posten: meta.json "voice_video_url" falls vorhanden, sonst Raw-URL des video.mp4 (das dann die Stimme schon enthält).
+
 ## Wachstumsplan (ab 21.11.2026)
 Ziel: in 30 Tagen die ersten 1.000 Follower auf Instagram, dann Reichweite auf YouTube Shorts aufbauen.
 

@@ -152,10 +152,19 @@ for i in range(N):
         if a <= t < b: fr.alpha_composite(fade(im, win(t, a, b, 0.12)))
     fr.convert("RGB").save(f"{TMP}/{i:04d}.jpg", quality=92)
 
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{TMP}/%04d.jpg",
-                "-i", f"{REPO}/audio/levelup_vicecity_synthwave.mp3", "-t", str(DUR),
-                "-af", f"volume={C.get('music_vol', 1.0)},afade=t=in:d=0.3,afade=t=out:st={DUR-1.2}:d=1.2", "-c:v", "libx264", "-pix_fmt", "yuv420p",
-                "-profile:v", "high", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
-                f"{OUT}/video.mp4"], check=True)
+AUD = f"{REPO}/audio/levelup_vicecity_synthwave.mp3"
+if C.get("voice_file"):  # lokale Stimme (tools/voice_kokoro.py) direkt einmischen, Musik leise darunter
+    af = (f"[1:a]volume={C.get('music_vol', 0.25)},afade=t=in:d=0.3,afade=t=out:st={DUR-1.2}:d=1.2[m];"
+          f"[2:a]adelay=200|200,volume=1.6[v];[m][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{TMP}/%04d.jpg", "-i", AUD,
+                    "-i", f"{REPO}/" + C["voice_file"], "-t", str(DUR), "-filter_complex", af, "-map", "0:v", "-map", "[a]",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", f"{OUT}/video.mp4"], check=True)
+else:
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{TMP}/%04d.jpg",
+                    "-i", f"{REPO}/audio/levelup_vicecity_synthwave.mp3", "-t", str(DUR),
+                    "-af", f"volume={C.get('music_vol', 1.0)},afade=t=in:d=0.3,afade=t=out:st={DUR-1.2}:d=1.2", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                    "-profile:v", "high", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+                    f"{OUT}/video.mp4"], check=True)
 subprocess.run(["rm", "-rf", TMP])
 print("ok", OUT)
