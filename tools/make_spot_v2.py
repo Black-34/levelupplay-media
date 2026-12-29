@@ -114,13 +114,18 @@ def map_frame(t):
     fr.alpha_composite(top)
     if k > 0.6:
         fr.alpha_composite(fade(_inset_layer, (k - 0.6) / 0.4))
-    hint = Image.new("RGBA", (W, H)); textbox(hint, 1500, C["map_hint"], 50, WHITE, font="Inter-Bold.otf")
-    fr.alpha_composite(fade(hint, min(1, (t - T_MAP0 - 1.0) / 0.4)))
+    if not SUBS:
+        hint = Image.new("RGBA", (W, H)); textbox(hint, 1500, C["map_hint"], 50, WHITE, font="Inter-Bold.otf")
+        fr.alpha_composite(fade(hint, min(1, (t - T_MAP0 - 1.0) / 0.4)))
     return fr
 _inset_layer = Image.new("RGBA", (W, H)); _inset_layer.paste(inset_b, (W - inset_b.width - 30, 260))
 ImageDraw.Draw(_inset_layer).text((W - inset_b.width / 2 - 30, 260 + inset_b.height + 10), "LEONIDA", font=F("Inter-Black.otf", 30), fill=WHITE, anchor="ma", stroke_width=4, stroke_fill=(0, 0, 0))
 
-L_end = Image.new("RGBA", (W, H)); y = textbox(L_end, 1360, C["question"], 70, WHITE, outline=RED)
+SUBS = C.get("subs", [])  # [[start, end, "Deutscher Untertitel"], ...] passend zur englischen Sprecherstimme
+L_subs = []
+for a, b, txt in SUBS:
+    im = Image.new("RGBA", (W, H)); textbox(im, C.get("subs_y", 1600), txt, 54, WHITE, bg=(0, 0, 0, 200), font="Inter-Bold.otf", maxw=900); L_subs.append((a, b, im))
+L_end = Image.new("RGBA", (W, H)); y = textbox(L_end, 1150 if SUBS else 1360, C["question"], 70, WHITE, outline=RED)
 ImageDraw.Draw(L_end).text((W/2, y + 40), "Follow @levelupplay2026 for more", font=F("Inter-Bold.otf", 40), fill=YEL, anchor="ma", stroke_width=5, stroke_fill=(0, 0, 0))
 
 nf = len(C["facts"]); fact_span = (T_MAP0 - 0.3 - 0.8) / nf
@@ -133,7 +138,7 @@ for i in range(N):
         fr.alpha_composite(L_hook)
         for k in range(nf):
             a = 0.8 + k * fact_span; b = a + fact_span
-            if a <= t < b + 0.3: fr.alpha_composite(fade(L_facts[k], win(t, a, b + (0.3 if k < nf - 1 else 0.6))))
+            if not SUBS and a <= t < b + 0.3: fr.alpha_composite(fade(L_facts[k], win(t, a, b + (0.3 if k < nf - 1 else 0.6))))
         if t > T_MAP0 - 0.3: fr = Image.alpha_composite(fr, fade(map_frame(t), (t - T_MAP0 + 0.3) / 0.3))
     elif t < T_MAP1:
         fr = map_frame(t)
@@ -143,11 +148,13 @@ for i in range(N):
         fr.alpha_composite(fade(L_end, min(1, (t - T_MAP1) / 0.4)))
         if t < T_MAP1 + 0.3: fr = Image.alpha_composite(fr, fade(map_frame(t), (T_MAP1 + 0.3 - t) / 0.3))
     fr.alpha_composite(wm)
+    for a, b, im in L_subs:
+        if a <= t < b: fr.alpha_composite(fade(im, win(t, a, b, 0.12)))
     fr.convert("RGB").save(f"{TMP}/{i:04d}.jpg", quality=92)
 
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{TMP}/%04d.jpg",
                 "-i", f"{REPO}/audio/levelup_vicecity_synthwave.mp3", "-t", str(DUR),
-                "-af", f"afade=t=in:d=0.3,afade=t=out:st={DUR-1.2}:d=1.2", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                "-af", f"volume={C.get('music_vol', 1.0)},afade=t=in:d=0.3,afade=t=out:st={DUR-1.2}:d=1.2", "-c:v", "libx264", "-pix_fmt", "yuv420p",
                 "-profile:v", "high", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
                 f"{OUT}/video.mp4"], check=True)
 subprocess.run(["rm", "-rf", TMP])

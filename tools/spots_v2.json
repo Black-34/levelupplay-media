@@ -23,6 +23,39 @@
   "map_hint": "Manifest Canyon, far north-west of Leonida",
   "question": "What does the Morse code say?",
   "hook_y": 440,
-  "facts_y": 1560
+  "facts_y": 1560,
+  "dur": 18.5,
+  "map_start": 10.6,
+  "map_end": 15.4,
+  "music_vol": 0.3,
+  "voice_job": "job_affb7917-1e25-41f7-b72d-91718221a7a1",
+  "voice_text": "This GTA 6 monument hides a secret. Walk up close, and your controller starts beeping, like Morse code. Four horses, strange symbols, and nobody has cracked it yet. You'll find it in Kelly County, at Manifest Canyon, in the far north-west. What do you think the code says?",
+  "subs": [
+   [
+    0.0,
+    2.3,
+    "Dieses GTA-6-Denkmal hat ein Geheimnis."
+   ],
+   [
+    2.4,
+    6.7,
+    "Geh nah ran – dein Controller piept wie Morsezeichen."
+   ],
+   [
+    6.8,
+    10.7,
+    "Vier Pferde, seltsame Symbole – niemand hat es bisher geknackt."
+   ],
+   [
+    10.8,
+    15.4,
+    "Du findest es im Kelly County, Manifest Canyon, ganz im Nordwesten."
+   ],
+   [
+    15.5,
+    18.4,
+    "Was sagt der Code? Schreib es in die Kommentare!"
+   ]
+  ]
  }
 }
