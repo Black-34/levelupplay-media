@@ -123,6 +123,7 @@ Jedes Thema vorher mit Firecrawl recherchieren (mind. 2 seriöse Quellen: IGN-Wi
 - [x] 3 Gratis-Luxusuhren: Domestobot, Hund Ocean Beach, Flughafen-Fundbüro (99zzo) – 27.12., make_secret_spot.py (weitere 32 Uhren in map-data cat luxury-watches)
 - [x] 3 Geld-Jobs ohne Überfall: Moses, Demolition Derby, Pilot Pete (99zzp) – 27.12., make_secret_spot.py (key jobs)
 - [x] Meteoriten (99zzt), Geldautomat abschleppen (99zzu), Gratis-Geld Key Lento: Briefkasten/Donnie/Kenton (99zzv) – 28.12., make_secret_spot.py (keys meteor/atm/keylento)
+- [x] 3 Autos ohne Tracker: Royal Ruby/Purple Drank Emerus, Bourbon Windsor (99zzw), Kapitel-1-Verpassbares: Gun-Nut-Haus, Ring the Bell, Manatee Motel (99zzx) – 29.12., make_secret_spot.py (keys notracker/keylento2; map-data cats no-tracker-cars, missables)
 - [ ] Weitere "geheimer Ort"-Ideen (Crab Lab = 99zw schon erledigt, Russo-Bunker überschneidet sich mit 99zzf): Kentons Wracks einzeln mit Schatzliste, weitere einsame Inseln (gta6smash), Legendäre Waffen (map-data cat legendary-guns), weitere Randy-Autos mit Koordinaten (map-data cat randys-cars), Gold Rope Infernus Ambrosia; Briefkasten Jasons Haus ($8.880, Kapitel 1), Jasons PlayStation (playwithmuteeb map-data, zweite Quelle suchen)
 - [x] Friseure & Salons (queue/93), Tiere streicheln (queue/94), Speichern (queue/95), Jason/Lucia wechseln (queue/96)
 - [x] Trophäen/Platin-Tipps (queue/85), Ultimate Edition (queue/86), GTA+ (queue/87), Helikopter/Flugzeuge (queue/88), Heilen/Schutzweste (queue/89)
