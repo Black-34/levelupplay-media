@@ -87,45 +87,46 @@
   "question": "Would you go there alone?",
   "hook_y": 440,
   "facts_y": 1560,
-  "dur": 24.6,
-  "map_start": 17.07,
-  "map_end": 21.79,
+  "dur": 25.3,
+  "map_start": 17.93,
+  "map_end": 22.76,
   "music_vol": 0.3,
-  "voice_job": "job_1f4b3b2a-4254-44df-ace9-35597bdedf27",
   "voice_text": "Okay, this one's creepy. This is St. Lucia Lighthouse in GTA 6, on Little Hardin Island. Come here at night, around midnight. Fog rolls in, and you hear two men arguing. Climb to the top: two ghost keepers fight, and one falls off. It's way up in the north-east, Leonard County. You'll need a boat. So... would you go there alone?",
   "subs": [
    [
-    0,
-    2.25,
+    0.2,
+    1.76,
     "Okay, das hier ist gruselig."
    ],
    [
-    2.35,
-    6.93,
+    1.86,
+    7.19,
     "Das ist der St.-Lucia-Leuchtturm in GTA 6, auf Little Hardin Island."
    ],
    [
-    7.03,
-    12.41,
+    7.29,
+    13.31,
     "Komm nachts, gegen Mitternacht: Nebel zieht auf, zwei Männer streiten."
    ],
    [
-    12.51,
-    17.17,
+    13.41,
+    18.03,
     "Kletter nach oben: Zwei Geister-Wärter kämpfen – einer stürzt ab."
    ],
    [
-    17.27,
-    21.69,
+    18.13,
+    22.66,
     "Ganz im Nordosten, Leonard County. Du brauchst ein Boot."
    ],
    [
-    21.79,
-    23.88,
+    22.76,
+    24.56,
     "Also… würdest du allein hingehen?"
    ]
   ],
-  "voice_id": "qHkrJuifPpn95wK3rm2A (Andrea)"
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/leuchtturm_nicole.wav",
+  "andrea_voice_job_alt": null
  },
  "geisterkatze": {
   "folder": "99zzzb-ort-geisterkatze-v2-reel",
@@ -150,45 +151,46 @@
   "question": "Would you follow the cat?",
   "hook_y": 440,
   "facts_y": 1560,
-  "dur": 24.8,
-  "map_start": 17.22,
-  "map_end": 20.58,
+  "dur": 27.4,
+  "map_start": 18.95,
+  "map_end": 22.94,
   "music_vol": 0.3,
-  "voice_job": "job_677e7f74-c1cf-4b5e-a26b-cd93b279bf7e",
   "voice_text": "Okay, listen. This town is haunted. A black cat shows up around Grayson in GTA 6, even behind this old church. Chase it, and it vanishes in a puff of blue smoke. See it twice, on two different days, and it leads you to a secret pet cemetery. Grayson is in Lummox County, way up north. Light the last candle at night... and see what happens.",
   "subs": [
    [
-    0,
-    3.3,
+    0.2,
+    2.94,
     "Okay, hör zu. Diese Stadt spukt."
    ],
    [
-    3.4,
-    8.55,
+    3.04,
+    9.5,
     "Eine schwarze Katze taucht in Grayson auf – sogar hinter dieser alten Kirche."
    ],
    [
-    8.65,
-    12.18,
+    9.6,
+    13.16,
     "Jag ihr nach, und sie verschwindet in blauem Rauch."
    ],
    [
-    12.28,
-    17.32,
+    13.26,
+    19.05,
     "Sieh sie zweimal, an zwei Tagen – dann führt sie dich zu einem geheimen Tierfriedhof."
    ],
    [
-    17.42,
-    20.48,
+    19.15,
+    22.84,
     "Grayson liegt im Lummox County, ganz im Norden."
    ],
    [
-    20.58,
-    24.12,
+    22.94,
+    26.67,
     "Zünde nachts die letzte Kerze an… und schau, was passiert."
    ]
   ],
-  "voice_id": "qHkrJuifPpn95wK3rm2A (Andrea)"
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/geisterkatze_nicole.wav",
+  "andrea_voice_job_alt": null
  },
  "meteorit": {
   "folder": "99zzzc-ort-meteorit-v2-reel",
@@ -213,45 +215,46 @@
   "question": "Did you know they sell?",
   "hook_y": 440,
   "facts_y": 1560,
-  "dur": 20.5,
-  "map_start": 14.9,
-  "map_end": 18.18,
+  "dur": 23.1,
+  "map_start": 17.13,
+  "map_end": 20.7,
   "music_vol": 0.3,
-  "voice_job": "job_84266de8-191a-4a09-be59-533571416dc7",
   "voice_text": "Wait, don't walk past the glowing rocks. This is the Tallaloko Amphitheater in GTA 6. Up by the old bell, there's a glowing meteorite fragment. Each one sells for about fifty bucks, to Kenton in Key Lento or at a pawn shop. It's in Lummox County, south-east of Moreau. Did you know you can sell them?",
   "subs": [
    [
-    0,
-    2.67,
+    0.2,
+    2.51,
     "Warte, lauf nicht an den leuchtenden Steinen vorbei."
    ],
    [
-    2.77,
-    6.22,
+    2.61,
+    6.92,
     "Das ist das Tallaloko-Amphitheater in GTA 6."
    ],
    [
-    6.32,
-    9.93,
+    7.02,
+    10.98,
     "Oben bei der alten Glocke liegt ein leuchtendes Meteoritenstück."
    ],
    [
-    10.03,
-    15.0,
+    11.08,
+    17.23,
     "Jedes bringt ca. 50 $ – bei Kenton in Key Lento oder im Pfandhaus."
    ],
    [
-    15.1,
-    18.08,
+    17.33,
+    20.6,
     "Lummox County, südöstlich von Moreau."
    ],
    [
-    18.18,
-    19.81,
+    20.7,
+    22.41,
     "Wusstest du, dass man sie verkaufen kann?"
    ]
   ],
-  "voice_id": "qHkrJuifPpn95wK3rm2A (Andrea)"
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/meteorit_nicole.wav",
+  "andrea_voice_job_alt": null
  },
  "gauntlet": {
   "folder": "99zzzd-ort-gauntlet-v2-reel",
@@ -276,44 +279,45 @@
   "question": "Would you fight the bikers?",
   "hook_y": 440,
   "facts_y": 1560,
-  "dur": 22.6,
-  "map_start": 15.87,
-  "map_end": 20.04,
+  "dur": 24.8,
+  "map_start": 17.35,
+  "map_end": 22.25,
   "music_vol": 0.3,
-  "voice_job": "job_fd33d0e5-4156-4466-b4a3-1efa6b49afaa",
   "voice_text": "Okay, free muscle car, no tracker. This is Hog Stars Garage in GTA 6, a biker hideout. Climb the ladder in the back, and drop in through the open skylight. Inside: the Devil's Rope Gauntlet. No tracker, so you can keep it. It's in Ambrosia, Kelly County, behind Big Joe's Car Wash. Would you fight the bikers for it?",
   "subs": [
    [
-    0,
-    2.98,
+    0.2,
+    2.8,
     "Okay: Gratis-Muscle-Car, ohne Tracker."
    ],
    [
-    3.08,
-    7.19,
+    2.9,
+    7.97,
     "Das ist die Hog Stars Garage in GTA 6, ein Biker-Versteck."
    ],
    [
-    7.29,
-    10.98,
+    8.07,
+    12.36,
     "Kletter hinten die Leiter hoch und spring durchs offene Dachfenster."
    ],
    [
-    11.08,
-    15.97,
+    12.46,
+    17.45,
     "Drinnen: der Devil's Rope Gauntlet. Kein Tracker – du kannst ihn behalten."
    ],
    [
-    16.07,
-    19.94,
+    17.55,
+    22.15,
     "In Ambrosia, Kelly County, hinter Big Joe's Car Wash."
    ],
    [
-    20.04,
-    21.9,
+    22.25,
+    24.11,
     "Würdest du dafür gegen die Biker kämpfen?"
    ]
   ],
-  "voice_id": "qHkrJuifPpn95wK3rm2A (Andrea)"
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/gauntlet_nicole.wav",
+  "andrea_voice_job_alt": null
  }
 }
