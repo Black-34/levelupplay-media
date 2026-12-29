@@ -78,7 +78,7 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 
 - 29.12. abends: Erste v2-Reels gebaut und postbereit: 99zzza Leuchtturm-Geister, 99zzzb Geisterkatze Grayson, 99zzzc Meteorit Tallaloko, 99zzzd Devil's Rope Gauntlet (ersetzen die pausierten Themen Spuk/Meteor/No-Tracker). 99zzy Monument-v2 gepostet.
 - ACHTUNG Fotos: In map-data.json zeigen "ph"-Links mit Ordner /photos/5/ auf GTA-V-Bilder (falsches Spiel!) – nur /photos/6/ (GTA 6, 3840x2160) verwenden und jedes Foto vorher ansehen. Fotos L2899 o. ä. können Kartenbilder sein.
-- Zahlen-Test: Windsor-Lesezugriff gesperrt (Gratisplan erlaubt nur 1 Konto, verbunden sind Instagram + YouTube); vidIQ hat kein Instagram verbunden. Bis der Nutzer ein Konto bei Windsor trennt/upgradet, ist kein Zahlen-Test möglich – jedes Mal melden.
+- Zahlen-Test: Windsor-Lesen geht wieder (29.12.: YouTube-Konto 111535 in Windsor abgewählt, Gratisplan = nur 1 Konto = Instagram). YouTube NUR noch über vidIQ, nicht mehr über Windsor upload_video. Kein zweites Konto bei Windsor auswählen!
 
 ### YouTube: Ja für immer (28.12.2026)
 - Nutzer: "Hier und jetzt gebe ich dir ein ja für immer bei Youtube Videos, reels etc." → YouTube-Entwürfe ohne Rückfrage veröffentlichen (vidiq_social_post_publish).
