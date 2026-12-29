@@ -586,7 +586,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Guide Speichern (queue/95-guide-speichern-reel) – "GTA 6: So verlierst du nie wieder deinen Fortschritt 💾 Speichern erklärt #shorts" | 9aedadc9-c899-459b-ad4f-b7300eece16d | 2cf28db3 | 23.12. 15:30 MEZ |
 
-# 22.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 22.12. 18:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Kleidungsläden mit Karte (queue/99zr-ort-kleidung-karte-reel) – "GTA 6: ALLE Kleidungsläden auf der Karte 👕🗺️ #shorts" | 56841978-4557-4f44-ac85-444e8dbca231 | 57e1b1b8 | 23.12. 19:30 MEZ |
@@ -626,102 +626,102 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Pferde-Monument (queue/99zx-ort-pferde-monument-reel) – "GTA 6: Dieses Rätsel hat noch NIEMAND gelöst 🐎 (Monument Mystery) #shorts" | 30ac4b2a-7c3b-4d01-90ca-601077cce8e4 | 141ae99e | 26.12. 19:30 MEZ |
 
-# 24.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 24.12. 18:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Red Dead (queue/99zy-ort-red-dead-reel) – "GTA 6: Arthur Morgans Hut für 5 $?! 🤠 Red Dead Easter Eggs #shorts" | 96610c28-8fb3-48fa-a468-7172ca1fbcfd | e7baacd8 | 29.12. 13:15 MEZ (Publish 29.12. 14:55 TR: Tageslimit erreicht, Reset 30.12. 11:00 TR) |
 
-# 24.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 24.12. 21:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Paul-Walker-Auto (queue/99zz-ort-paul-walker-auto-reel) – "GTA 6: Paul Walkers Auto ist versteckt 🚗💚 (Fast & Furious Easter Egg) #shorts" | 2a4a0dec-3d00-4ef9-af46-b88a8782b244 | d4b2667a | 27.12. 19:30 MEZ |
 
-# 25.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 25.12. 10:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Vice City 2002 (queue/99zza-ort-vice-city-2002-reel) – "GTA 6: Tommys Hotel ist zurück 🌴 Vice City 2002 Easter Eggs #shorts" | 3a8fbc51-43a0-4d0c-a417-e2f3bc49fd42 | ed8016c1 | 28.12. 15:30 MEZ |
 
-# 25.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 25.12. 14:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Jasons Haus (queue/99zzb-ort-jason-haus-reel) – "GTA 6: Michaels Boot steht hinter Jasons Haus 🚤 (+2 GTA-Geheimnisse) #shorts" | c9768d1c-9128-4381-ac64-26327a4ca29f | 99b0b426 | 28.12. 19:30 MEZ |
 
-# 25.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 25.12. 18:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | ASS-MAN-Kennzeichen (queue/99zzc-ort-assman-kennzeichen-reel) – "GTA 6: Dieses Kennzeichen sagt ASS MAN 🦩 (Seinfeld Easter Egg) #shorts" | fa4517f5-6012-41f4-ad5b-d5cf7980d1ca | bd503797 | 29.12. 15:30 MEZ |
 
-# 25.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 25.12. 21:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Dolores die Schlange (queue/99zzd-ort-dolores-schlange-reel) – "GTA 6: Jasons Schlange Dolores lebt noch?! 🐍 (Nest mit Eiern) #shorts" | d47878dd-e3ba-42c6-a09a-ccfc3472f1dd | 19ace6b4 | 29.12. 19:30 MEZ |
 
-# 26.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 26.12. 10:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Infernus Polizeigarage (queue/99zze-ort-infernus-polizei-reel) – "GTA 6: Dieses Auto steht in der POLIZEIGARAGE 🚔 ('96 Infernus für Randy) #shorts" | e85f4f8f-4d8b-46cd-802e-423f08bf86a6 | 6b08351b | 30.12. 15:30 MEZ |
 
-# 26.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 26.12. 14:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Panzer-Bunker (queue/99zzf-ort-panzer-bunker-reel) – "GTA 6: GRATIS PANZER mit diesen 3 Codes 🪖 (geheimer Bunker) #shorts" | 75c20140-e48f-4715-9469-c36f914b106c | 1d96d9a2 | 30.12. 19:30 MEZ |
 
-# 26.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 26.12. 18:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Flaschenposten (queue/99zzg-ort-flaschenpost-reel) – "GTA 6: 6 Flaschenposten vom Meeresgrund 🍾 Alle Fundorte #shorts" | 1d7e8f00-f9d3-4d19-a990-cddb390c51a8 | a3b21a5d | 31.12. 15:30 MEZ |
 
-# 26.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 26.12. 21:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | SOS-Insel (queue/99zzh-ort-sos-insel-reel) – "GTA 6: Diese SOS-Insel hat noch niemand gelöst 🏝️🆘 (#SEND BEER) #shorts" | 9b6aa93d-57ca-42de-a9e8-c903fc2868af | 5cbf330e | 31.12. 19:30 MEZ |
 
-# 27.12. 10:51 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 27.12. 10:51 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Schiffswracks/Schätze (queue/99zzi-ort-schiffswracks-schatz-reel) – "GTA 6: 41 Schätze unter Wasser 🤿💰 Alle 7 Tauchspots auf der Karte #shorts" | 9b27a0f7-6d03-4a3f-8461-a78165ef6f9d | cde28e96 | 01.01. 15:30 MEZ |
 
-# 27.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 27.12. 14:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Randys Wunschliste (queue/99zzj-ort-randy-autos-reel) – "GTA 6: 37.000 $ für 2 Autos 🚗 Randys Wunschliste (Vitello + Furia) #shorts" | 0b61be5a-5331-4467-8c9b-00ebfef43e81 | aa57b829 | 01.01. 19:30 MEZ |
 
-# 27.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 27.12. 18:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Lagerhaus-Geld (queue/99zzk-ort-lagerhaus-geld-reel) – "GTA 6: Das beste Geld in Kapitel 1 💵 Rotes Lagerhaus bei Hamlet #shorts" | d20523dc-b6ac-4aff-9015-a4e267c1cdf4 | c7c55c1a | 02.01. 15:30 MEZ |
 
-# 27.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 27.12. 21:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Papagei-Geld (queue/99zzl-ort-papagei-geld-reel) – "GTA 6: Dieser Papagei verrät ein Geldversteck 🦜 ($2.000 in Kapitel 1) #shorts" | 90617e6f-131a-4b76-9df2-3593ad6b1f2b | 6cf7412f | 02.01. 19:30 MEZ |
 
-# 28.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 28.12. 10:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Gary der Alligator (queue/99zzm-ort-gary-alligator-reel) – "GTA 6: Ein Alligator mit HUT wohnt neben Jason 🐊 (verpassbar!) #shorts" | a5610c5e-1e33-42d4-b929-309bb7d0bbee | 20e814eb | 03.01. 15:30 MEZ |
 
-# 28.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 28.12. 14:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Gratis-Waffen (queue/99zzn-ort-gratis-waffen-reel) – "GTA 6: 2 GEHEIME Waffen GRATIS in Kapitel 1 🔫 (Assassin Nipper + Gorse) #shorts" | c5a3642a-9dd1-49a1-83d0-c034f1d0c014 | 94b04f60 | 03.01. 19:30 MEZ |
 
-# 28.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 28.12. 18:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Luxusuhren (queue/99zzo-ort-luxusuhren-reel) – "GTA 6: 3 GRATIS Luxusuhren an den verrücktesten Orten ⌚😳 #shorts" | 462d32e0-43a7-4425-9450-8324f34b689f | 873fcf87 | 04.01. 15:30 MEZ |
 
-# 28.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 28.12. 21:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geld-Jobs (queue/99zzp-ort-geld-jobs-reel) – "GTA 6: 3 Geld-Jobs = über 30.000 $ 💸 ganz ohne Überfall #shorts" | 153c3574-e8f8-474e-8f30-cc33f1b2f614 | a8e542f4 | 04.01. 19:30 MEZ |
 
-# 29.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 29.12. 10:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Film-Easter-Eggs (queue/99zzq-ort-film-eastereggs-reel) – "GTA 6: Ninja Turtles, Breaking Bad & Stranger Things versteckt 🐢 #shorts" | a9f31cc6-3e2c-4ffb-8538-d58ab955dda2 | a6ee0400 | – |
 
-# 29.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 29.12. 14:55 TR – Entwurf PAUSIERT (Karten-Format, Nutzer-Kritik 29.12. – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | GTA-Nostalgie (queue/99zzr-ort-gta-nostalgie-reel) – "GTA 6: Michaels Boot, Tommy-Zwerg & GTA-4-Piano versteckt ⛵ #shorts" | 61be770c-4378-4780-9476-b3380ec1a6dc | fc965e1b | – |
