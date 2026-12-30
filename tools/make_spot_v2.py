@@ -129,12 +129,34 @@ for a, b, txt in SUBS:
 L_end = Image.new("RGBA", (W, H)); y = textbox(L_end, 1150 if SUBS else 1360, C["question"], 70, WHITE, outline=RED)
 ImageDraw.Draw(L_end).text((W/2, y + 40), "Follow @levelupplay2026 for more", font=F("Inter-Bold.otf", 40), fill=YEL, anchor="ma", stroke_width=5, stroke_fill=(0, 0, 0))
 
+# 30.12. Qualitäts-Fix: statt 20 s EIN Standbild -> Schnitt alle ~3 s auf andere Bildausschnitte
+# (und optional weitere Fotos "extra_photos"), mit deutlich schnellerem Zoom/Schwenk = Bewegung ab Sekunde 0.
+def _load9x16(path, px=0.5):
+    im = Image.open(f"{REPO}/" + path).convert("RGB"); c = int(im.height * 9 / 16)
+    x = max(0, min(im.width - c, int(im.width * px - c / 2)))
+    return im.crop((x, 0, x + c, im.height)).resize((W * 2, H * 2), Image.LANCZOS)
+_PHOTOS = [photo] + [_load9x16(e["photo"], e.get("photo_x", 0.5)) for e in C.get("extra_photos", [])]
+_DEF = [(1.00, 1.22, 0.5, C.get("photo_fy", 0.4), 0.5, C.get("photo_fy", 0.4)),
+        (1.45, 1.20, 0.15, 0.45, 0.35, 0.45), (1.25, 1.50, 0.85, 0.35, 0.65, 0.40),
+        (1.55, 1.30, 0.5, 0.75, 0.5, 0.55), (1.15, 1.40, 0.3, 0.25, 0.7, 0.30)]
+SHOT_LEN = C.get("shot_len", 3.0)
+def shot_frame(t):
+    k = int(t // SHOT_LEN); u = (t - k * SHOT_LEN) / SHOT_LEN
+    src = _PHOTOS[k % len(_PHOTOS)] if len(_PHOTOS) > 1 else photo
+    z0, z1, fx0, fy0, fx1, fy1 = C["shots"][k % len(C["shots"])] if C.get("shots") else _DEF[k % len(_DEF)]
+    z = z0 + (z1 - z0) * u; fx = fx0 + (fx1 - fx0) * u; fy = fy0 + (fy1 - fy0) * u
+    w, h = src.width / z, src.height / z; x0 = (src.width - w) * fx; y0 = (src.height - h) * fy
+    fr = src.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h)).convert("RGBA")
+    if k > 0 and t - k * SHOT_LEN < 0.10:  # kurzer Blitz am Schnitt
+        fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(110 * (1 - (t - k * SHOT_LEN) / 0.10)))))
+    return fr
+
 nf = len(C["facts"]); fact_span = (T_MAP0 - 0.3 - 0.8) / nf
 N = int(DUR * FPS)
 for i in range(N):
     t = i / FPS
     if t < T_MAP0:
-        fr = photo_at(1.0 + 0.10 * t / T_MAP0, C.get("photo_fx", 0.5), C.get("photo_fy", 0.5))
+        fr = shot_frame(t)
         fr.alpha_composite(shade); fr.alpha_composite(credit)
         fr.alpha_composite(L_hook)
         for k in range(nf):
