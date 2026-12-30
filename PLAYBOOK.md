@@ -87,6 +87,8 @@ Zahlen 21.11.–12.12.: 91 Reels, 8 Follower. Normale Reels ~110 Reichweite, Ski
 - ACHTUNG Fotos: In map-data.json zeigen "ph"-Links mit Ordner /photos/5/ auf GTA-V-Bilder (falsches Spiel!) – nur /photos/6/ (GTA 6, 3840x2160) verwenden und jedes Foto vorher ansehen. Fotos L2899 o. ä. können Kartenbilder sein.
 - Zahlen-Test: Windsor-Lesen geht wieder (29.12.: YouTube-Konto 111535 in Windsor abgewählt, Gratisplan = nur 1 Konto = Instagram). YouTube NUR noch über vidIQ, nicht mehr über Windsor upload_video. Kein zweites Konto bei Windsor auswählen!
 
+- 30.12. 14:47: Standbild-Fehler behoben – make_spot_v2 schneidet jetzt alle ~3 s auf einen anderen Bildausschnitt (schneller Zoom/Schwenk, kurzer Blitz am Schnitt; optional "extra_photos"/"shots" in spots_v2.json). 99zzzc-99zzzf neu gerendert, 99zzzg Martha-Pistole neu. GTADB-Fotos vorher auf Größe prüfen (L2453 Apollo nur 1224x600 → unscharf, nicht verwenden). map-data.json nur über Firecrawl (Host im Netz gesperrt).
+
 ### YouTube: Ja für immer (28.12.2026)
 - Nutzer: "Hier und jetzt gebe ich dir ein ja für immer bei Youtube Videos, reels etc." → YouTube-Entwürfe ohne Rückfrage veröffentlichen (vidiq_social_post_publish).
 - vidIQ-Gratis: 3 Uploads pro Pacific-Tag (Reset 0:00 PT = 9:00 MEZ / 11:00 TR), gezählt beim Veröffentlichen. Jeder Durchlauf: offene Entwürfe aus queue/youtube_drafts.md ("wartet auf Veröffentlichung"), älteste zuerst, so lange veröffentlichen, bis das Tageslimit erreicht ist; vorher publishAt per draft_update auf ≥10 Min. in der Zukunft setzen. Status in youtube_drafts.md auf "veröffentlicht <Datum>" ändern.

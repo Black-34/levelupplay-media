@@ -740,3 +740,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geisterkatze v2 Nicole (queue/99zzzb-ort-geisterkatze-v2-reel) – "GTA 6: Diese Stadt SPUKT – folg der schwarzen Geisterkatze 🐈‍⬛ #shorts" | 1a4f908f-97f2-4fae-9cba-57dfd24ff5f5 | 2dae9a39 | – |
+
+# 30.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit 3/3 erreicht, ab 31.12. 11:00 TR veröffentlichen
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Meteorit v2 Nicole mit Schnitten (queue/99zzzc-ort-meteorit-v2-reel) – "GTA 6: Dieser leuchtende Stein = GELD 💜 (Meteorit am Amphitheater) #shorts" | 4ac0b924-7296-4c14-81bc-7e4842ed33b4 | ed9db236 | – |

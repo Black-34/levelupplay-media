@@ -6,3 +6,9 @@
 - Erkannter Fehler: Die v2-Reels zeigen 20+ Sekunden nur EIN Standfoto mit leichtem Zoom. Die Erfolgsrecherche (29.12.) sagt: bewegtes Bild ab Sekunde 0. Reichweite klebt seit Wochen bei ~110 = Instagram zeigt die Reels fast nur Nicht-Followern im Testpool, die nach 1–2 s wischen.
 - Lösung (nächste Läufe): pro Reel 3–4 verschiedene GTADB-Fotos/Bildausschnitte mit Schnitt alle 3–4 s und schnellerem Zoom/Schwenk; Länge auf 20–25 s kürzen (Goldene AK 34 s ist zu lang). Beste Lösung bleibt echtes Gameplay des Nutzers (PS5-Clips).
 - Neu gebaut: 99zzzf Goldene AK (Nova Auto, Hamlet) – Thema "gratis Waffe" laut Recherche stark.
+
+# 14:47-Lauf
+- Fehler aus 10:47 (Standbild 20+ s) behoben: make_spot_v2 schneidet alle 3 s auf andere Ausschnitte. 99zzzc Meteorit neu gerendert und gepostet (media 17951581818382760); 99zzzd/e/f neu gerendert.
+- Neu: 99zzzg Martha-Pistole (Outlaw's Cabin, legendäre Waffe = starkes Thema), Zuschauer-Test bestanden.
+- Zahlen: v2 Monument 103, Leuchtturm 104, Geisterkatze 110 (4 Saves, bester Save-Wert). Weiter ~110 wie altes Format; ab 5 v2-Reels (morgen) bewerten, ob die Schnitt-Version mehr bringt.
+- YouTube: 3/3 heute verbraucht, Meteorit-Entwurf wartet (ab 31.12. 11:00 TR).
