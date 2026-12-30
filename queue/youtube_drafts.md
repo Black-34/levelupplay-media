@@ -746,6 +746,12 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Meteorit v2 Nicole mit Schnitten (queue/99zzzc-ort-meteorit-v2-reel) – "GTA 6: Dieser leuchtende Stein = GELD 💜 (Meteorit am Amphitheater) #shorts" | 4ac0b924-7296-4c14-81bc-7e4842ed33b4 | b73fb234 | – |
 
+# 30.12. 22:30 TR – VORRANG neue Serie Fehlersuche (Nutzer-Idee) – Entwurf (wartet auf Veröffentlichung, Ja liegt vor), direkt nach Meteorit veröffentlichen
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fehlersuche Teil 1 Streichelzoo (queue/99zzzia-fehlersuche-01-streichelzoo-reel) – "Finde die 10 Fehler in GTA 6 🔍 Nur 1% schaffen alle! (Teil 1) #shorts" | 920e048f-aeaa-4af8-a6d1-a113cd20ed6c | 609e18b2 | – |
+| Fehlersuche Teil 2 Pizzeria (queue/99zzzib-fehlersuche-02-pizzeria-reel) – "Finde die 10 Fehler in GTA 6 🔍🍕 Schaffst du alle? (Teil 2) #shorts" | d197cb34-889c-4ec8-82d7-dce2621e470d | 43497ce0 | – |
+
 # 30.12. 18:55 TR – Entwurf PAUSIERT (Nutzer 30.12.: Auto wird im Video nicht gezeigt – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
