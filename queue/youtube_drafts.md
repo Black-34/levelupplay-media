@@ -735,3 +735,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Leuchtturm-Geister v2 Nicole (queue/99zzza-ort-leuchtturm-geister-v2-reel) – "GTA 6: Um Mitternacht kämpfen an diesem Leuchtturm 2 GEISTER 👻 #shorts" | ec80181b-7891-40f9-9042-044775d8a8cb | 337b64dc (neu gemischt, Musik leiser) | – |
+
+# 30.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Geisterkatze v2 Nicole (queue/99zzzb-ort-geisterkatze-v2-reel) – "GTA 6: Diese Stadt SPUKT – folg der schwarzen Geisterkatze 🐈‍⬛ #shorts" | 1a4f908f-97f2-4fae-9cba-57dfd24ff5f5 | 2dae9a39 | – |
