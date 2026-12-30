@@ -1,0 +1,162 @@
+{
+ "zoo": {
+  "folder": "99zzzia-fehlersuche-01-streichelzoo-reel",
+  "photo": "assets/gtadb/L3816_petting_zoo.jpg",
+  "crop": [
+   440,
+   420,
+   3320,
+   1860
+  ],
+  "hook": "FIND 10 DIFFERENCES",
+  "question": "How many did you find?",
+  "diffs": [
+   {
+    "op": "clone",
+    "box": [
+     530,
+     1120,
+     628,
+     1228
+    ],
+    "dx": -115,
+    "dy": 0,
+    "feather": 14
+   },
+   {
+    "op": "hue",
+    "box": [
+     870,
+     1580,
+     1130,
+     1715
+    ],
+    "shift": 0.12,
+    "sat_min": 0.2
+   },
+   {
+    "op": "mirror",
+    "box": [
+     1100,
+     1270,
+     1250,
+     1490
+    ]
+   },
+   {
+    "op": "clone",
+    "box": [
+     1375,
+     1095,
+     1468,
+     1180
+    ],
+    "dx": 0,
+    "dy": 95
+   },
+   {
+    "op": "tint",
+    "box": [
+     1975,
+     1375,
+     2050,
+     1585
+    ],
+    "rgb": [
+     60,
+     120,
+     235
+    ],
+    "a": 0.85
+   },
+   {
+    "op": "hue",
+    "box": [
+     1985,
+     785,
+     2240,
+     872
+    ],
+    "shift": 0.62,
+    "sat_min": 0.45
+   },
+   {
+    "op": "clone",
+    "box": [
+     2190,
+     1095,
+     2285,
+     1180
+    ],
+    "dx": 0,
+    "dy": 95
+   },
+   {
+    "op": "mirror",
+    "box": [
+     2495,
+     1195,
+     2665,
+     1275
+    ]
+   },
+   {
+    "op": "clone",
+    "box": [
+     2645,
+     1245,
+     2725,
+     1315
+    ],
+    "dx": 0,
+    "dy": 80
+   },
+   {
+    "op": "clone",
+    "box": [
+     3012,
+     1120,
+     3110,
+     1228
+    ],
+    "dx": 125,
+    "dy": 0,
+    "feather": 14
+   }
+  ],
+  "dur": 28.8,
+  "count_start": 5.0,
+  "count_end": 20.0,
+  "reveal_start": 20.0,
+  "end_start": 25.4,
+  "subs_y": 1690,
+  "voice_file": "audio/voice/fehlersuche01_nicole.wav",
+  "subs": [
+   [
+    0.3,
+    4.12,
+    "Finde alle 10 Fehler. Nur 1 % schaffen das."
+   ],
+   [
+    4.22,
+    5.9,
+    "15 Sekunden. Los!"
+   ],
+   [
+    14.8,
+    16.04,
+    "Noch 5 Sekunden!"
+   ],
+   [
+    20.0,
+    21.79,
+    "Zeit um! Hier sind alle 10."
+   ],
+   [
+    25.6,
+    28.14,
+    "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
+   ]
+  ]
+ }
+}
