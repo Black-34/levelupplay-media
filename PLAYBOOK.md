@@ -20,6 +20,13 @@ Reichweite aufbauen mit GTA 6 (später weitere Spiele), dann eigene Spiele bewer
 ## OBERSTE REGEL (29.12., Nutzer): NICHTS OHNE SPRACHE
 Jedes Video, das auf Instagram oder YouTube geht, braucht eine Sprecherstimme (Nicole). Musik allein zählt NICHT als Ton. Vor jedem Posten prüfen: Stimme vorhanden? Wenn nicht → nicht posten, HOLD.
 
+## OBERSTE REGEL 2 (30.12., Nutzer zum Gauntlet-Reel: "Du berichtest über ein Auto, zeigst aber das Auto nicht. Das kann doch nicht sein.")
+Das THEMA selbst muss im Bild sein, nicht nur der Ort, an dem es liegt. Geht es um ein Auto, eine Waffe, einen Gegenstand, muss genau dieses Ding groß zu sehen sein (am besten ab Sekunde 0). Ein GTADB-Foto vom Gebäude reicht dafür NICHT.
+- Autos/Waffen/Gegenstände nur bauen, wenn es ein echtes Bild des Dings gibt: eigene PS5-Screenshots/Clips des Nutzers (bevorzugt) oder offizielle Rockstar-Bilder genau dieses Modells. Keine KI-Bilder als Ersatz (täuscht die Zuschauer).
+- Mit GTADB-Fotos nur Themen, bei denen der Ort selbst das Thema ist (Easter Egg am Gebäude, Brunnen, Denkmal, Leuchtturm) – vorher prüfen: Sieht man auf dem Foto genau das, worüber die Stimme spricht?
+- Zuschauer-Test um diesen Punkt erweitert: "Sieht man das, wovon die Stimme spricht?" Nein → HOLD.
+- HOLD gesetzt (30.12.): 99zzzf Gold-AK, 99zzzg Martha-Pistole, 99zzzh Apfelfarm-Pickup. YouTube-Entwurf Gauntlet pausiert. Gauntlet ist auf Instagram schon online (media 18105248909449451).
+
 ## ERFOLGSRECHERCHE 29.12. (Details reports/2026-12-29-erfolgsrecherche.md)
 - Erfolgreiche GTA-6-Reels (0,5-5 Mio) zeigen fast alle BEWEGTES GAMEPLAY ab Sekunde 0. Stärkstes Thema: gratis/geheime Autos, dann Waffen, "Did you know", Vergleiche, lustige Momente. Serien mit Teil-Nummer.
 - GTA-Nostalgie (Nutzer 29.12.): nur als echter Vergleich – altes Bild aus GTA 5/GTA 4 neben dem gleichen Ding in GTA 6 (Split-Screen), nicht als Text-/Kartenliste.
