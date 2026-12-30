@@ -24,6 +24,7 @@ Jedes Video, das auf Instagram oder YouTube geht, braucht eine Sprecherstimme (N
 Das THEMA selbst muss im Bild sein, nicht nur der Ort, an dem es liegt. Geht es um ein Auto, eine Waffe, einen Gegenstand, muss genau dieses Ding groß zu sehen sein (am besten ab Sekunde 0). Ein GTADB-Foto vom Gebäude reicht dafür NICHT.
 - Autos/Waffen/Gegenstände nur bauen, wenn es ein echtes Bild des Dings gibt: eigene PS5-Screenshots/Clips des Nutzers (bevorzugt) oder offizielle Rockstar-Bilder genau dieses Modells. Keine KI-Bilder als Ersatz (täuscht die Zuschauer).
 - Mit GTADB-Fotos nur Themen, bei denen der Ort selbst das Thema ist (Easter Egg am Gebäude, Brunnen, Denkmal, Leuchtturm) – vorher prüfen: Sieht man auf dem Foto genau das, worüber die Stimme spricht?
+- Aufbau (Nutzer 30.12.): SEKUNDE 0 = das Auto/der Gegenstand groß, "richtig schön schick" (bestes Bild, Nahaufnahme, Glanz/Licht, schneller Zoom), damit Interesse entsteht. ERST DANACH Stimme mit Erklärung, Ort-Foto und Karte.
 - Zuschauer-Test um diesen Punkt erweitert: "Sieht man das, wovon die Stimme spricht?" Nein → HOLD.
 - HOLD gesetzt (30.12.): 99zzzf Gold-AK, 99zzzg Martha-Pistole, 99zzzh Apfelfarm-Pickup. YouTube-Entwurf Gauntlet pausiert. Gauntlet ist auf Instagram schon online (media 18105248909449451).
 
