@@ -17,3 +17,11 @@
 - Gepostet: 99zzzd Gauntlet v2 (media 18105248909449451), Zuschauer-Test bestanden. YouTube-Entwurf angelegt (wartet, Limit 3/3 heute).
 - Zahlen (Windsor): v2 Monument 104, Leuchtturm 107, Geisterkatze 120, Meteorit (mit Schnitten) 111 – Saves 2–4 (besser als altes Format mit 0–1), Reichweite aber weiter ~110. Ab Gauntlet = 5 v2-Reels; morgen früh endgültig bewerten. Wenn weiter <200: Ursache liegt nicht nur im Format, sondern Instagram testet jedes Reel nur bei ~100 Nicht-Followern und die Wischrate ist zu hoch → nächste Stufe: Hook in Sek. 0 noch härter (Zahl/Geld/gratis groß), Reels auf 15–20 s kürzen, und den Nutzer um eigene PS5-Gameplay-Clips bitten (bester Wert bisher 1.128).
 - Neu gebaut: 99zzzh Apfelfarm-Garagencode 360782 (27 s statt 38 s – Skript gekürzt). Hinweis: Gun-Nut-Haus und Stoner K17 verworfen (GTADB-Foto zu klein bzw. falscher Ort).
+
+# 21:47-Lauf
+- 99zzze Jungbrunnen NICHT gepostet → HOLD: Zuschauer-Test durchgefallen (Brunnen auf dem Foto nicht erkennbar, nur Pavillon = Regel 2; alter Render ohne Schnitte).
+- Stattdessen neu gebaut und gepostet: 99zzzi Splattered Vitello (Auto groß ab Sekunde 0, GTADB L3628), media 18126723856983297. Zusätzlich gebaut: 99zzzj Pizza-Auto Akane (gratis, kein Tracker, 23 s).
+- ZAHLEN-TEST: 5 v2-Reels gemessen – Monument 104, Leuchtturm 109, Geisterkatze 128, Meteorit 111, Gauntlet 102 (Saves 0–4). Alle <200 → laut Regel ist auch v2 (Foto + Stimme + Karte) GESCHEITERT. Reichweite seit Wochen ~110, egal welches Format.
+- Ursache (Einschätzung): Instagram zeigt jedes Reel ~100 Nicht-Followern; Standfotos (auch mit Zoom/Schnitt) halten nicht, nur echtes bewegtes Gameplay hatte je >1.000 (Hupe/Polizist 1.128). Auch zu lang (27–31 s).
+- Änderung ab jetzt: (1) nur noch Themen, bei denen das DING (Auto/Gegenstand) groß im Bild ist, Hook = Nutzen ("FREE CAR – NO KEY NEEDED"); (2) Länge ≤ 23 s; (3) Nutzer um eigene PS5-Clips bitten – einziges Format mit nachgewiesen >1.000.
+- YouTube: Limit 3/3 heute; Meteorit, Splattered, Akane warten auf 31.12. 11:00 TR.

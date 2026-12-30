@@ -744,9 +744,19 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 30.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit 3/3 erreicht, ab 31.12. 11:00 TR veröffentlichen
 | Teil | postId | revision | geplant |
 |---|---|---|---|
-| Meteorit v2 Nicole mit Schnitten (queue/99zzzc-ort-meteorit-v2-reel) – "GTA 6: Dieser leuchtende Stein = GELD 💜 (Meteorit am Amphitheater) #shorts" | 4ac0b924-7296-4c14-81bc-7e4842ed33b4 | ed9db236 | – |
+| Meteorit v2 Nicole mit Schnitten (queue/99zzzc-ort-meteorit-v2-reel) – "GTA 6: Dieser leuchtende Stein = GELD 💜 (Meteorit am Amphitheater) #shorts" | 4ac0b924-7296-4c14-81bc-7e4842ed33b4 | b73fb234 | – |
 
 # 30.12. 18:55 TR – Entwurf PAUSIERT (Nutzer 30.12.: Auto wird im Video nicht gezeigt – nicht veröffentlichen)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Gauntlet v2 Nicole (queue/99zzzd-ort-gauntlet-v2-reel) – "GTA 6: Gratis-Muscle-Car OHNE Tracker 🔥 (Devil's Rope Gauntlet) #shorts" | db13ded1-2d3d-4dcd-b076-50a87a69da63 | a8265e13 | – |
+
+# 30.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3, ab 31.12. 11:00 TR (08:00 UTC)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Splattered Vitello v2 Nicole (queue/99zzzi-ort-splatter-vitello-v2-reel) – "GTA 6: Dieses Auto gibt es nur EINMAL 🎨 Splattered Vitello Fundort #shorts" | 35c7efeb-2f71-4646-875f-eb495c121db4 | f823fabc | – |
+
+# 30.12. 22:00 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3, ab 31.12. 11:00 TR
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Pizza-Auto Akane v2 Nicole (queue/99zzzj-ort-pizza-auto-akane-v2-reel) – "GTA 6: GRATIS-Auto ohne Schlüssel 🍕 Pizza-Auto Fundort (kein Tracker) #shorts" | e9756c5b-f2e6-4ed0-9ebd-e4edcb155fb4 | 98a209f9 | – |

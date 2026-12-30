@@ -30,6 +30,9 @@ Das THEMA selbst muss im Bild sein, nicht nur der Ort, an dem es liegt. Geht es 
 - Zuschauer-Test um diesen Punkt erweitert: "Sieht man das, wovon die Stimme spricht?" Nein → HOLD.
 - HOLD gesetzt (30.12.): 99zzzf Gold-AK, 99zzzg Martha-Pistole, 99zzzh Apfelfarm-Pickup. YouTube-Entwurf Gauntlet pausiert. Gauntlet ist auf Instagram schon online (media 18105248909449451).
 
+## ZAHLEN 30.12. abends: auch v2 gescheitert
+- 5 v2-Reels (Foto+Stimme+Karte) alle 102–128 Reichweite = wie altes Format. Ab jetzt: nur Themen mit dem Ding groß ab Sek. 0 (z. B. 99zzzi Splattered Vitello, 99zzzj Pizza-Auto), Hook = konkreter Nutzen, max. 23 s. Höchste Priorität: echte PS5-Clips vom Nutzer (queue/0N-clip-*). GTADB legendary-cars-Fotos vorher ansehen – nur wenige zeigen das Auto (L3628, L3169 ja; L3685, L3767, L3801 nein).
+
 ## ERFOLGSRECHERCHE 29.12. (Details reports/2026-12-29-erfolgsrecherche.md)
 - Erfolgreiche GTA-6-Reels (0,5-5 Mio) zeigen fast alle BEWEGTES GAMEPLAY ab Sekunde 0. Stärkstes Thema: gratis/geheime Autos, dann Waffen, "Did you know", Vergleiche, lustige Momente. Serien mit Teil-Nummer.
 - GTA-Nostalgie (Nutzer 29.12.): nur als echter Vergleich – altes Bild aus GTA 5/GTA 4 neben dem gleichen Ding in GTA 6 (Split-Screen), nicht als Text-/Kartenliste.
