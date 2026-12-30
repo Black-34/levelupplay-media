@@ -46,7 +46,7 @@ def photo_at(z, fx=0.5, fy=0.5):
     return photo.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h)).convert("RGBA")
 shade = Image.new("RGBA", (W, H)); sd = ImageDraw.Draw(shade)
 for y in range(H):  # oben/unten abdunkeln, damit Text lesbar bleibt
-    a = int(170 * max(0, 1 - y / 520) + 200 * max(0, (y - 1250) / 670))
+    a = int(170 * max(0, 1 - y / 520) + C.get("shade_bottom", 200) * max(0, (y - 1250) / 670))  # shade_bottom klein, wenn das Thema (z. B. Auto) unten im Bild ist
     sd.line((0, y, W, y), fill=(0, 0, 0, min(220, a)))
 
 logo = Image.open(f"{REPO}/assets/brand/watermark.png").convert("RGBA"); logo.thumbnail((150, 150))
