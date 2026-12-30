@@ -726,17 +726,17 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | GTA-Nostalgie (queue/99zzr-ort-gta-nostalgie-reel) – "GTA 6: Michaels Boot, Tommy-Zwerg & GTA-4-Piano versteckt ⛵ #shorts" | 61be770c-4378-4780-9476-b3380ec1a6dc | fc965e1b | – |
 
-# 29.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit erreicht, ab 30.12. 09:00 MEZ veröffentlichen
+# 29.12. 18:55 TR – veröffentlicht 30.12.2026 (rev 0babfc78)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Monument v2 mit Stimme (queue/99zzy-ort-monument-v2-reel) – "GTA 6: Dieses Denkmal piept wie MORSECODE – niemand hat es gelöst 🐎 #shorts" | 2b489c69-8e35-4ff7-8c8d-0a422349fb27 | 64e94575 | – |
 
-# 29.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit erreicht, ab 30.12. 09:00 MEZ veröffentlichen
+# 29.12. 21:55 TR – veröffentlicht 30.12.2026 (rev 0f496898)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Leuchtturm-Geister v2 Nicole (queue/99zzza-ort-leuchtturm-geister-v2-reel) – "GTA 6: Um Mitternacht kämpfen an diesem Leuchtturm 2 GEISTER 👻 #shorts" | ec80181b-7891-40f9-9042-044775d8a8cb | 337b64dc (neu gemischt, Musik leiser) | – |
 
-# 30.12. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 30.12. 10:55 TR – veröffentlicht 30.12.2026 (rev aee7e9b1)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Geisterkatze v2 Nicole (queue/99zzzb-ort-geisterkatze-v2-reel) – "GTA 6: Diese Stadt SPUKT – folg der schwarzen Geisterkatze 🐈‍⬛ #shorts" | 1a4f908f-97f2-4fae-9cba-57dfd24ff5f5 | 2dae9a39 | – |
