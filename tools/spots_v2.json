@@ -715,5 +715,124 @@
   ],
   "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
   "voice_file": "audio/voice/splatter_nicole.wav"
+ },
+ "akane": {
+  "folder": "99zzzj-ort-pizza-auto-akane-v2-reel",
+  "photo": "assets/gtadb/L3169_cousin_carlos.jpg",
+  "photo_x": 0.16,
+  "extra_photos": [
+   {
+    "photo": "assets/gtadb/L3169_cousin_carlos.jpg",
+    "photo_x": 0.52
+   }
+  ],
+  "shots": [
+   [
+    1.9,
+    2.15,
+    0.34,
+    0.5,
+    0.34,
+    0.5
+   ],
+   [
+    1.1,
+    1.3,
+    0.5,
+    0.45,
+    0.5,
+    0.4
+   ],
+   [
+    2.6,
+    2.3,
+    0.3,
+    0.44,
+    0.36,
+    0.46
+   ],
+   [
+    1.4,
+    1.2,
+    0.4,
+    0.5,
+    0.6,
+    0.5
+   ],
+   [
+    1.5,
+    1.9,
+    0.3,
+    0.5,
+    0.34,
+    0.5
+   ],
+   [
+    1.2,
+    1.0,
+    0.5,
+    0.4,
+    0.5,
+    0.4
+   ]
+  ],
+  "photo_fx": 0.34,
+  "photo_fy": 0.5,
+  "end_fx": 0.34,
+  "end_fy": 0.5,
+  "hook": "FREE CAR – NO KEY NEEDED",
+  "facts": [
+   "x"
+  ],
+  "pin": {
+   "x": -3025.9,
+   "y": -6558.2,
+   "label": "PIZZA CAR"
+  },
+  "zoom": 3.0,
+  "map_title": "WHERE? KEY LENTO",
+  "map_hint": "Cousin Carlo's Pizza, south Key Lento",
+  "question": "Would you drive it?",
+  "hook_y": 200,
+  "facts_y": 1560,
+  "dur": 23.0,
+  "map_start": 15.9,
+  "map_end": 20.4,
+  "music_vol": 0.3,
+  "voice_text": "Free car, no key needed. This is Cousin Carlo's Akane. The pizza car with a giant slice on the roof. It's unlocked, no alarm, and no tracker. Just get in and drive. Register it at a Pay and Spray, and it's yours. It's parked outside Cousin Carlo's Pizza, in south Key Lento. Would you drive it?",
+  "subs": [
+   [
+    0.2,
+    1.89,
+    "Gratis-Auto – ganz ohne Schlüssel."
+   ],
+   [
+    1.99,
+    7.64,
+    "Das ist der Cousin Carlo's Akane – das Pizza-Auto mit dem Riesen-Stück auf dem Dach."
+   ],
+   [
+    7.74,
+    12.52,
+    "Offen, kein Alarm, kein Tracker – einfach einsteigen und losfahren."
+   ],
+   [
+    12.62,
+    15.88,
+    "Bei Pay 'n' Spray registrieren – dann gehört er dir."
+   ],
+   [
+    15.98,
+    20.38,
+    "Er parkt vor Cousin Carlo's Pizza im Süden von Key Lento."
+   ],
+   [
+    20.48,
+    21.67,
+    "Würdest du damit fahren?"
+   ]
+  ],
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/akane_nicole.wav"
  }
 }
