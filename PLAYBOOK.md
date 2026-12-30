@@ -30,6 +30,12 @@ Das THEMA selbst muss im Bild sein, nicht nur der Ort, an dem es liegt. Geht es 
 - Zuschauer-Test um diesen Punkt erweitert: "Sieht man das, wovon die Stimme spricht?" Nein → HOLD.
 - HOLD gesetzt (30.12.): 99zzzf Gold-AK, 99zzzg Martha-Pistole, 99zzzh Apfelfarm-Pickup. YouTube-Entwurf Gauntlet pausiert. Gauntlet ist auf Instagram schon online (media 18105248909449451).
 
+## NEUE SERIE "FINDE DIE 10 FEHLER" (Nutzer 30.12.: "Mach Reels, wo du ein interessantes Foto nimmst und es mit 10 Fehlern duplizierst, sodass die Follower die 10 Fehler finden müssen" – "Alles GTA 6 Fotos")
+- Werkzeug: tools/make_fehlersuche.py <key> (Konfig tools/fehlersuche.json; --preview <datei.jpg> zum Prüfen). Nur GTA-6-Fotos (GTADB /photos/6/, 3840x2160, viele Details). Stimme: tools/voice_timed.py (Zeilen mit Startzeit, Pause während Countdown).
+- Aufbau: Hook "FIND 10 DIFFERENCES" + Stimme, 15 s Countdown mit Balken/Ticks, Auflösung Kreise 1-10, Frage "How many did you find?". Caption fordert Zahl in Kommentaren (Kommentare = Reichweite).
+- Jede Änderung einzeln prüfen (Vergleichskacheln): keine sichtbaren Rechtecke/Schmierflecken; Mischung aus leicht (Farbe) und schwer (Gegenstand weg, gespiegelt).
+- Teil 1 Streichelzoo (99zzzia), Teil 2 Pizzeria (99zzzib) gebaut 30.12. Vorrang beim Posten; nach 3 Teilen Zahlen vergleichen. Weitere gute Fotos: L3628 Splattered House, L3815 Apfelfarm, L3767 Meli Melo Market, L5275 Gator Shack.
+
 ## ZAHLEN 30.12. abends: auch v2 gescheitert
 - 5 v2-Reels (Foto+Stimme+Karte) alle 102–128 Reichweite = wie altes Format. Ab jetzt: nur Themen mit dem Ding groß ab Sek. 0 (z. B. 99zzzi Splattered Vitello, 99zzzj Pizza-Auto), Hook = konkreter Nutzen, max. 23 s. Höchste Priorität: echte PS5-Clips vom Nutzer (queue/0N-clip-*). GTADB legendary-cars-Fotos vorher ansehen – nur wenige zeigen das Auto (L3628, L3169 ja; L3685, L3767, L3801 nein).
 

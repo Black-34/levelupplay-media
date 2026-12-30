@@ -41,9 +41,14 @@ for d in C["diffs"]:
     elif d["op"] == "tint":
         reg = mod.crop((x0, y0, x1, y1)); g = reg.convert("L").convert("RGB")
         col = Image.new("RGB", (w, h), tuple(d["rgb"]))
-        t = Image.blend(reg, Image.composite(col, g, Image.new("L", (w, h), 255)), 0)  # placeholder
         t = Image.fromarray(np.clip(np.asarray(g).astype(np.float32) / 255 * np.array(d["rgb"]) * 1.3, 0, 255).astype(np.uint8))
-        mod.paste(Image.blend(reg, t, d.get("a", 0.7)), (x0, y0), feather_mask(w, h, 4))
+        m = feather_mask(w, h, 4)
+        if d.get("only_gray"):  # nur graue/silberne, helle Pixel (z. B. Autolack), nicht Gras/Boden
+            import matplotlib.colors as mc
+            hsv = mc.rgb_to_hsv(np.asarray(reg).astype(np.float32) / 255)
+            sel = ((hsv[..., 1] < d.get("sat_max", 0.18)) & (hsv[..., 2] > d.get("val_min", 0.35))).astype(np.uint8) * 255
+            m = Image.fromarray(np.minimum(np.asarray(m), np.asarray(Image.fromarray(sel).filter(ImageFilter.GaussianBlur(1.5)))))
+        mod.paste(Image.blend(reg, t, d.get("a", 0.7)), (x0, y0), m)
     elif d["op"] == "mirror":
         mod.paste(mod.crop((x0, y0, x1, y1)).transpose(Image.FLIP_LEFT_RIGHT), (x0, y0), feather_mask(w, h, 3))
     elif d["op"] == "copy":
