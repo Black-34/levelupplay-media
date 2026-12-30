@@ -12,3 +12,8 @@
 - Neu: 99zzzg Martha-Pistole (Outlaw's Cabin, legendäre Waffe = starkes Thema), Zuschauer-Test bestanden.
 - Zahlen: v2 Monument 103, Leuchtturm 104, Geisterkatze 110 (4 Saves, bester Save-Wert). Weiter ~110 wie altes Format; ab 5 v2-Reels (morgen) bewerten, ob die Schnitt-Version mehr bringt.
 - YouTube: 3/3 heute verbraucht, Meteorit-Entwurf wartet (ab 31.12. 11:00 TR).
+
+# 18:47-Lauf
+- Gepostet: 99zzzd Gauntlet v2 (media 18105248909449451), Zuschauer-Test bestanden. YouTube-Entwurf angelegt (wartet, Limit 3/3 heute).
+- Zahlen (Windsor): v2 Monument 104, Leuchtturm 107, Geisterkatze 120, Meteorit (mit Schnitten) 111 – Saves 2–4 (besser als altes Format mit 0–1), Reichweite aber weiter ~110. Ab Gauntlet = 5 v2-Reels; morgen früh endgültig bewerten. Wenn weiter <200: Ursache liegt nicht nur im Format, sondern Instagram testet jedes Reel nur bei ~100 Nicht-Followern und die Wischrate ist zu hoch → nächste Stufe: Hook in Sek. 0 noch härter (Zahl/Geld/gratis groß), Reels auf 15–20 s kürzen, und den Nutzer um eigene PS5-Gameplay-Clips bitten (bester Wert bisher 1.128).
+- Neu gebaut: 99zzzh Apfelfarm-Garagencode 360782 (27 s statt 38 s – Skript gekürzt). Hinweis: Gun-Nut-Haus und Stoner K17 verworfen (GTADB-Foto zu klein bzw. falscher Ort).

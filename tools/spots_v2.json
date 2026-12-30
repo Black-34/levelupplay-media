@@ -518,5 +518,84 @@
   ],
   "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
   "voice_file": "audio/voice/outlaw_nicole.wav"
+ },
+ "orchard": {
+  "folder": "99zzzh-ort-apfelfarm-code-v2-reel",
+  "photo": "assets/gtadb/L3815_red_apple_orchard.jpg",
+  "photo_x": 0.45,
+  "photo_fx": 0.5,
+  "photo_fy": 0.45,
+  "end_fx": 0.5,
+  "end_fy": 0.5,
+  "extra_photos": [
+   {
+    "photo": "assets/gtadb/L3816_petting_zoo.jpg",
+    "photo_x": 0.5
+   }
+  ],
+  "hook": "SECRET CODE: 360782",
+  "facts": [
+   "x"
+  ],
+  "pin": {
+   "x": -5816,
+   "y": 5344,
+   "label": "RED APPLE ORCHARD"
+  },
+  "zoom": 3.0,
+  "map_title": "WHERE? MANIFEST CANYON",
+  "map_hint": "Northeast of Port Gellhorn, Kelly County",
+  "question": "Did you know this code?",
+  "hook_y": 440,
+  "facts_y": 1560,
+  "dur": 28.6,
+  "map_start": 23.86,
+  "map_end": 26.09,
+  "music_vol": 0.3,
+  "voice_text": "This apple farm hides a secret code. Red Apple Orchard in GTA 6. Climb the tractor at the red barn, into the open window. The magazine up there says: issue 36, July 1982. So the code is three, six, zero, seven, eight, two. Type it at the garage keypad, and a unique retro pickup rolls out. It's northeast of Port Gellhorn. Did you know this code?",
+  "subs": [
+   [
+    0.2,
+    2.74,
+    "Diese Apfelfarm versteckt einen geheimen Code."
+   ],
+   [
+    2.84,
+    5.42,
+    "Red Apple Orchard in GTA 6."
+   ],
+   [
+    5.52,
+    9.32,
+    "Kletter über den Traktor an der roten Scheune ins offene Fenster."
+   ],
+   [
+    9.42,
+    15.05,
+    "Das Magazin da oben: Ausgabe 36, Juli 1982."
+   ],
+   [
+    15.15,
+    18.86,
+    "Also lautet der Code: 3-6-0-7-8-2."
+   ],
+   [
+    18.96,
+    23.76,
+    "Tipp ihn ins Garagen-Tastenfeld – ein einzigartiger Retro-Pickup wartet."
+   ],
+   [
+    23.86,
+    25.99,
+    "Die Farm liegt nordöstlich von Port Gellhorn."
+   ],
+   [
+    26.09,
+    27.29,
+    "Kanntest du diesen Code?"
+   ]
+  ],
+  "voice_id": "Kokoro af_nicole, Tempo 1.3 (kostenlos)",
+  "voice_file": "audio/voice/orchard_nicole.wav"
  }
 }
