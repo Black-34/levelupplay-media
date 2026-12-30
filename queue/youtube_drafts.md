@@ -745,3 +745,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Meteorit v2 Nicole mit Schnitten (queue/99zzzc-ort-meteorit-v2-reel) – "GTA 6: Dieser leuchtende Stein = GELD 💜 (Meteorit am Amphitheater) #shorts" | 4ac0b924-7296-4c14-81bc-7e4842ed33b4 | ed9db236 | – |
+
+# 30.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit 3/3 schon erreicht (gleicher Pacific-Tag), ab 31.12. 11:00 TR veröffentlichen
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Gauntlet v2 Nicole (queue/99zzzd-ort-gauntlet-v2-reel) – "GTA 6: Gratis-Muscle-Car OHNE Tracker 🔥 (Devil's Rope Gauntlet) #shorts" | db13ded1-2d3d-4dcd-b076-50a87a69da63 | a8265e13 | – |
