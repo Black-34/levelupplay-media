@@ -123,7 +123,7 @@ for i in range(N):
         d.rounded_rectangle((60, 290, W - 60, 320), 14, fill=(60, 60, 60))
         d.rounded_rectangle((60, 290, 60 + (W - 120) * fx, 320), 14, fill=YEL if rem > 3 else RED)
         pulse = 1 + 0.15 * max(0, 1 - (t % 1) / 0.25)
-        d.text((W / 2, Y2 + PH + 110), f"{int(rem) + 1}", font=F("Inter-Black.otf", int(120 * pulse)), fill=YEL if rem > 3 else RED, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
+        d.text((W / 2, Y2 + PH + 110), f"{max(1, -int(-rem))}", font=F("Inter-Black.otf", int(120 * pulse)), fill=YEL if rem > 3 else RED, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
     if t >= TR: fr.alpha_composite(circles(min(nd, int((t - TR) / step) + 1)))
     if t >= TE: fr.alpha_composite(end)
     for a, b, im in L_subs:

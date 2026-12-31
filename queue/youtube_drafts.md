@@ -741,12 +741,12 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Geisterkatze v2 Nicole (queue/99zzzb-ort-geisterkatze-v2-reel) – "GTA 6: Diese Stadt SPUKT – folg der schwarzen Geisterkatze 🐈‍⬛ #shorts" | 1a4f908f-97f2-4fae-9cba-57dfd24ff5f5 | 2dae9a39 | – |
 
-# 30.12. 14:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Tageslimit 3/3 erreicht, ab 31.12. 11:00 TR veröffentlichen
+# 30.12. 14:55 TR – veröffentlicht 31.12.2026 (rev 8c854bc4)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Meteorit v2 Nicole mit Schnitten (queue/99zzzc-ort-meteorit-v2-reel) – "GTA 6: Dieser leuchtende Stein = GELD 💜 (Meteorit am Amphitheater) #shorts" | 4ac0b924-7296-4c14-81bc-7e4842ed33b4 | b73fb234 | – |
 
-# 30.12. 22:30 TR – VORRANG neue Serie Fehlersuche (Nutzer-Idee) – Entwurf (wartet auf Veröffentlichung, Ja liegt vor), direkt nach Meteorit veröffentlichen
+# 30.12. 22:30 TR – Fehlersuche Teil 1+2 – veröffentlicht 31.12.2026 (rev 39c1545d / ebb3e9b0); Limit 3/3 erreicht, nächste ab 01.01. 11:00 TR
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fehlersuche Teil 1 Streichelzoo (queue/99zzzia-fehlersuche-01-streichelzoo-reel) – "Finde die 10 Fehler in GTA 6 🔍 Nur 1% schaffen alle! (Teil 1) #shorts" | 920e048f-aeaa-4af8-a6d1-a113cd20ed6c | 609e18b2 | – |
