@@ -640,5 +640,166 @@
     "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
    ]
   ]
+ },
+ "hog": {
+  "hook": "FIND 10 DIFFERENCES",
+  "question": "How many did you find?",
+  "subs_y": 1690,
+  "folder": "99zzzie-fehlersuche-05-hogstars-reel",
+  "photo": "assets/gtadb/L5834_hogstars.jpg",
+  "crop": [
+   0,
+   120,
+   3840,
+   2040
+  ],
+  "diffs": [
+   {
+    "op": "clone",
+    "box": [
+     860,
+     1300,
+     960,
+     1400
+    ],
+    "dx": -160,
+    "dy": -30,
+    "feather": 6
+   },
+   {
+    "op": "hue",
+    "box": [
+     2180,
+     1180,
+     2580,
+     1450
+    ],
+    "shift": 0.5,
+    "sat_min": 0.25
+   },
+   {
+    "op": "mirror",
+    "box": [
+     1920,
+     1300,
+     2160,
+     1560
+    ]
+   },
+   {
+    "op": "tint",
+    "box": [
+     1708,
+     1128,
+     1780,
+     1232
+    ],
+    "rgb": [
+     255,
+     60,
+     40
+    ],
+    "a": 0.6
+   },
+   {
+    "op": "hue",
+    "box": [
+     1460,
+     1560,
+     1600,
+     1820
+    ],
+    "shift": 0.55,
+    "sat_min": 0.2
+   },
+   {
+    "op": "clone",
+    "box": [
+     1290,
+     1330,
+     1415,
+     1420
+    ],
+    "dx": -140,
+    "dy": 0,
+    "feather": 8
+   },
+   {
+    "op": "mirror",
+    "box": [
+     2980,
+     840,
+     3248,
+     930
+    ]
+   },
+   {
+    "op": "hue",
+    "box": [
+     2832,
+     380,
+     2992,
+     720
+    ],
+    "shift": 0.55,
+    "sat_min": 0.25
+   },
+   {
+    "op": "clone",
+    "box": [
+     2480,
+     1455,
+     2670,
+     1545
+    ],
+    "dx": 0,
+    "dy": 95,
+    "feather": 10
+   },
+   {
+    "op": "hue",
+    "box": [
+     3520,
+     760,
+     3820,
+     1160
+    ],
+    "shift": -0.12,
+    "sat_min": 0.2
+   }
+  ],
+  "dur": 29.6,
+  "count_start": 5.0,
+  "count_end": 20.0,
+  "reveal_start": 20.0,
+  "end_start": 25.4,
+  "voice_file": "audio/voice/fehlersuche05_nicole.wav",
+  "subs": [
+   [
+    0.3,
+    4.46,
+    "Teil 5. Finde alle 10 Fehler. Schaffst du das?"
+   ],
+   [
+    4.56,
+    6.25,
+    "15 Sekunden. Los!"
+   ],
+   [
+    15.0,
+    16.24,
+    "Noch 5 Sekunden!"
+   ],
+   [
+    20.0,
+    21.79,
+    "Zeit um! Hier sind alle 10."
+   ],
+   [
+    25.6,
+    28.93,
+    "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
+   ]
+  ]
  }
 }
