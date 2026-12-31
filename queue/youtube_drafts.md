@@ -766,3 +766,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Pizza-Auto Akane v2 Nicole (queue/99zzzj-ort-pizza-auto-akane-v2-reel) – "GTA 6: GRATIS-Auto ohne Schlüssel 🍕 Pizza-Auto Fundort (kein Tracker) #shorts" | e9756c5b-f2e6-4ed0-9ebd-e4edcb155fb4 | 98a209f9 | – |
+
+# 31.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3 heute erreicht, ab 01.01. 11:00 TR
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fehlersuche Teil 3 Splatter-Haus (queue/99zzzic-fehlersuche-03-splatter-haus-reel) – "Finde die 10 Fehler in GTA 6 🔍🎨 Schaffst du alle? (Teil 3) #shorts" | 3ab12018-1e20-4270-9468-cec009e1ced7 | e111f4da | – |

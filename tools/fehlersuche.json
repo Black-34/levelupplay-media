@@ -801,5 +801,166 @@
     "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
    ]
   ]
+ },
+ "schrott": {
+  "hook": "FIND 10 DIFFERENCES",
+  "question": "How many did you find?",
+  "subs_y": 1690,
+  "folder": "99zzzif-fehlersuche-06-schrottplatz-reel",
+  "photo": "assets/gtadb/L6080_nova_auto.jpg",
+  "crop": [
+   0,
+   120,
+   3840,
+   2040
+  ],
+  "diffs": [
+   {
+    "op": "hue",
+    "box": [
+     1555,
+     1405,
+     1725,
+     1665
+    ],
+    "shift": 0.38,
+    "sat_min": 0.12
+   },
+   {
+    "op": "hue",
+    "box": [
+     1065,
+     815,
+     1240,
+     895
+    ],
+    "shift": 0.5,
+    "sat_min": 0.12
+   },
+   {
+    "op": "clone",
+    "box": [
+     1955,
+     1360,
+     2030,
+     1470
+    ],
+    "dx": 90,
+    "dy": 0,
+    "feather": 6
+   },
+   {
+    "op": "hue",
+    "box": [
+     3470,
+     550,
+     3548,
+     640
+    ],
+    "shift": 0.45,
+    "sat_min": 0.08
+   },
+   {
+    "op": "hue",
+    "box": [
+     1240,
+     1830,
+     1450,
+     2040
+    ],
+    "shift": 0.5,
+    "sat_min": 0.2
+   },
+   {
+    "op": "hue",
+    "box": [
+     2400,
+     1370,
+     2520,
+     1490
+    ],
+    "shift": 0.5,
+    "sat_min": 0.1
+   },
+   {
+    "op": "hue",
+    "box": [
+     2790,
+     700,
+     2910,
+     810
+    ],
+    "shift": 0.5,
+    "sat_min": 0.25
+   },
+   {
+    "op": "clone",
+    "box": [
+     1180,
+     1950,
+     1245,
+     2005
+    ],
+    "dx": -10,
+    "dy": -60,
+    "feather": 10
+   },
+   {
+    "op": "hue",
+    "box": [
+     3540,
+     785,
+     3700,
+     895
+    ],
+    "shift": 0.5,
+    "sat_min": 0.12
+   },
+   {
+    "op": "clone",
+    "box": [
+     1125,
+     1645,
+     1235,
+     1720
+    ],
+    "dx": 0,
+    "dy": 48,
+    "feather": 10
+   }
+  ],
+  "dur": 29.6,
+  "count_start": 5.0,
+  "count_end": 20.0,
+  "reveal_start": 20.0,
+  "end_start": 25.4,
+  "voice_file": "audio/voice/fehlersuche06_nicole.wav",
+  "subs": [
+   [
+    0.3,
+    4.48,
+    "Teil 6. Finde alle 10 Fehler. Schaffst du das?"
+   ],
+   [
+    4.58,
+    6.27,
+    "15 Sekunden. Los!"
+   ],
+   [
+    15.0,
+    16.24,
+    "Noch 5 Sekunden!"
+   ],
+   [
+    20.0,
+    21.79,
+    "Zeit um! Hier sind alle 10."
+   ],
+   [
+    25.6,
+    28.93,
+    "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
+   ]
+  ]
  }
 }
