@@ -765,7 +765,7 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 # 30.12. 22:00 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3, ab 31.12. 11:00 TR
 | Teil | postId | revision | geplant |
 |---|---|---|---|
-| Pizza-Auto Akane v2 Nicole (queue/99zzzj-ort-pizza-auto-akane-v2-reel) – "GTA 6: GRATIS-Auto ohne Schlüssel 🍕 Pizza-Auto Fundort (kein Tracker) #shorts" | e9756c5b-f2e6-4ed0-9ebd-e4edcb155fb4 | 98a209f9 | – |
+| Pizza-Auto Akane v2 Nicole (queue/99zzzj-ort-pizza-auto-akane-v2-reel) – "GTA 6: GRATIS-Auto ohne Schlüssel 🍕 Pizza-Auto Fundort (kein Tracker) #shorts" | e9756c5b-f2e6-4ed0-9ebd-e4edcb155fb4 | aaaa41be (31.12. 21:50 neues Video: Auto in jedem Schnitt) | – |
 
 # 31.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3 heute erreicht, ab 01.01. 11:00 TR
 | Teil | postId | revision | geplant |
