@@ -757,17 +757,22 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Gauntlet v2 Nicole (queue/99zzzd-ort-gauntlet-v2-reel) – "GTA 6: Gratis-Muscle-Car OHNE Tracker 🔥 (Devil's Rope Gauntlet) #shorts" | db13ded1-2d3d-4dcd-b076-50a87a69da63 | a8265e13 | – |
 
-# 30.12. 21:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3, ab 31.12. 11:00 TR (08:00 UTC)
+# 30.12. 21:55 TR – veröffentlicht 01.01.2027 (rev 69066612)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Splattered Vitello v2 Nicole (queue/99zzzi-ort-splatter-vitello-v2-reel) – "GTA 6: Dieses Auto gibt es nur EINMAL 🎨 Splattered Vitello Fundort #shorts" | 35c7efeb-2f71-4646-875f-eb495c121db4 | f823fabc | – |
 
-# 30.12. 22:00 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3, ab 31.12. 11:00 TR
+# 30.12. 22:00 TR – veröffentlicht 01.01.2027 (rev fb33555c)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Pizza-Auto Akane v2 Nicole (queue/99zzzj-ort-pizza-auto-akane-v2-reel) – "GTA 6: GRATIS-Auto ohne Schlüssel 🍕 Pizza-Auto Fundort (kein Tracker) #shorts" | e9756c5b-f2e6-4ed0-9ebd-e4edcb155fb4 | aaaa41be (31.12. 21:50 neues Video: Auto in jedem Schnitt) | – |
 
-# 31.12. 18:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor) – Limit 3/3 heute erreicht, ab 01.01. 11:00 TR
+# 31.12. 18:55 TR – veröffentlicht 01.01.2027 (rev 6a3bdee1); Limit 3/3 erreicht, nächste ab 02.01. 11:00 TR
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fehlersuche Teil 3 Splatter-Haus (queue/99zzzic-fehlersuche-03-splatter-haus-reel) – "Finde die 10 Fehler in GTA 6 🔍🎨 Schaffst du alle? (Teil 3) #shorts" | 3ab12018-1e20-4270-9468-cec009e1ced7 | e111f4da | – |
+
+# 01.01. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fehlersuche Teil 4 Apfelfarm (queue/99zzzid-fehlersuche-04-apfelfarm-reel) – "Finde die 10 Fehler in GTA 6 🔍🍎 Schaffst du alle? (Teil 4) #shorts" | 3df63e6a-c0f4-4c29-8b1d-c28b4c8036ac | 1be65aec | – |

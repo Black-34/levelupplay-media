@@ -1120,5 +1120,174 @@
     "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
    ]
   ]
+ },
+ "leuchtturm": {
+  "hook": "FIND 10 DIFFERENCES",
+  "question": "How many did you find?",
+  "subs_y": 1690,
+  "folder": "99zzzk-fehlersuche-08-leuchtturm-reel",
+  "photo": "assets/gtadb/L3422_leuchtturm.jpg",
+  "crop": [
+   0,
+   220,
+   3840,
+   2140
+  ],
+  "diffs": [
+   {
+    "op": "tint",
+    "box": [
+     1697,
+     882,
+     1894,
+     1110
+    ],
+    "rgb": [
+     255,
+     200,
+     0
+    ],
+    "a": 0.8,
+    "only_gray": true,
+    "sat_max": 0.35,
+    "val_min": 0.32,
+    "not_blue": true
+   },
+   {
+    "op": "clone",
+    "box": [
+     782,
+     950,
+     858,
+     1014
+    ],
+    "dx": 0,
+    "dy": 66,
+    "feather": 10
+   },
+   {
+    "op": "clone",
+    "box": [
+     2025,
+     1870,
+     2400,
+     1955
+    ],
+    "dx": 0,
+    "dy": 88,
+    "feather": 18
+   },
+   {
+    "op": "clone",
+    "box": [
+     2950,
+     660,
+     3030,
+     735
+    ],
+    "dx": -120,
+    "dy": 0
+   },
+   {
+    "op": "clone",
+    "box": [
+     1776,
+     576,
+     1824,
+     624
+    ],
+    "dx": 0,
+    "dy": 45,
+    "feather": 8
+   },
+   {
+    "op": "hue",
+    "box": [
+     1400,
+     1685,
+     1720,
+     1730
+    ],
+    "shift": 0.5,
+    "sat_min": 0.2
+   },
+   {
+    "op": "clone",
+    "box": [
+     1605,
+     1795,
+     1668,
+     1848
+    ],
+    "dx": 70,
+    "dy": 0,
+    "feather": 8
+   },
+   {
+    "op": "mirror",
+    "box": [
+     1990,
+     1160,
+     2210,
+     1390
+    ]
+   },
+   {
+    "op": "clone",
+    "box": [
+     2870,
+     875,
+     2950,
+     955
+    ],
+    "dx": -110,
+    "dy": 0
+   },
+   {
+    "op": "clone",
+    "box": [
+     3575,
+     655,
+     3645,
+     705
+    ],
+    "dx": 0,
+    "dy": -50,
+    "feather": 10
+   }
+  ],
+  "dur": 29.6,
+  "count_start": 5.0,
+  "count_end": 20.0,
+  "reveal_start": 20.0,
+  "end_start": 25.4,
+  "voice_file": "audio/voice/fehlersuche08_nicole.wav",
+  "subs": [
+   [
+    0.3,
+    4.31,
+    "Teil 8. Finde alle 10 Fehler. Schaffst du das?"
+   ],
+   [
+    4.6,
+    6.29,
+    "15 Sekunden. Los!"
+   ],
+   [
+    15.0,
+    16.24,
+    "Noch 5 Sekunden!"
+   ],
+   [
+    20.0,
+    21.79,
+    "Zeit um! Hier sind alle 10."
+   ],
+   [
+    25.6,
+    28.93,
+    "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
+   ]
+  ]
  }
 }

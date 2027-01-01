@@ -5,6 +5,7 @@
 #   {"op":"clone","box":[x0,y0,x1,y1],"dx":..,"dy":..}   Gegenstand entfernen (Fläche daneben drüberkopieren)
 #   {"op":"hue","box":[..],"shift":0.6,"sat_min":0.25}    Farbe ändern (nur farbige Pixel)
 #   {"op":"tint","box":[..],"rgb":[r,g,b],"a":0.6}        einfärben (auch graue Flächen)
+#   tint-Optionen: only_gray (+sat_max/val_min), not_blue (Himmel ausnehmen)
 #   {"op":"mirror","box":[..]}                            spiegeln
 #   {"op":"copy","box":[..],"to":[x,y]}                   Gegenstand verdoppeln
 #   --preview: nur Vergleichsbild + Lösung als JPG (zum Prüfen)
@@ -46,7 +47,10 @@ for d in C["diffs"]:
         if d.get("only_gray"):  # nur graue/silberne, helle Pixel (z. B. Autolack), nicht Gras/Boden
             import matplotlib.colors as mc
             hsv = mc.rgb_to_hsv(np.asarray(reg).astype(np.float32) / 255)
-            sel = ((hsv[..., 1] < d.get("sat_max", 0.18)) & (hsv[..., 2] > d.get("val_min", 0.35))).astype(np.uint8) * 255
+            sel = ((hsv[..., 1] < d.get("sat_max", 0.18)) & (hsv[..., 2] > d.get("val_min", 0.35)))
+            if d.get("not_blue"):  # Himmel ausschließen (blaue Pixel), z. B. bei Türmen vor Himmel
+                ra = np.asarray(reg).astype(np.int16); sel &= ra[..., 0] >= ra[..., 2] - 3
+            sel = sel.astype(np.uint8) * 255
             m = Image.fromarray(np.minimum(np.asarray(m), np.asarray(Image.fromarray(sel).filter(ImageFilter.GaussianBlur(1.5)))))
         mod.paste(Image.blend(reg, t, d.get("a", 0.7)), (x0, y0), m)
     elif d["op"] == "mirror":
