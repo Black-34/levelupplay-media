@@ -3,7 +3,7 @@
 # Aufruf: python3 tools/make_fehlersuche.py <key>   (Konfig tools/fehlersuche.json)
 # Änderungen ("diffs", Koordinaten im Originalfoto 3840x2160):
 #   {"op":"clone","box":[x0,y0,x1,y1],"dx":..,"dy":..}   Gegenstand entfernen (Fläche daneben drüberkopieren)
-#   {"op":"hue","box":[..],"shift":0.6,"sat_min":0.25}    Farbe ändern (nur farbige Pixel)
+#   {"op":"hue","box":[..],"shift":0.6,"sat_min":0.25}    Farbe ändern (nur farbige Pixel; "only_red":true = nur Rottöne)
 #   {"op":"tint","box":[..],"rgb":[r,g,b],"a":0.6}        einfärben (auch graue Flächen)
 #   tint-Optionen: only_gray (+sat_max/val_min), not_blue (Himmel ausnehmen)
 #   {"op":"mirror","box":[..]}                            spiegeln
@@ -36,6 +36,7 @@ for d in C["diffs"]:
         a = np.asarray(mod.crop((x0, y0, x1, y1))).astype(np.float32) / 255
         import matplotlib.colors as mc
         hsv = mc.rgb_to_hsv(a); sel = hsv[..., 1] > d.get("sat_min", 0.25)
+        if d.get("only_red"): sel &= (hsv[..., 0] < 0.06) | (hsv[..., 0] > 0.93)  # nur Rottöne (z. B. Auto, nicht gelbes Graffiti)
         hsv[..., 0] = np.where(sel, (hsv[..., 0] + d["shift"]) % 1.0, hsv[..., 0])
         out = Image.fromarray((mc.hsv_to_rgb(hsv) * 255).astype(np.uint8))
         mod.paste(out, (x0, y0), feather_mask(w, h, 4))

@@ -781,3 +781,8 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fehlersuche Teil 5 Hog Stars (queue/99zzzie-fehlersuche-05-hogstars-reel) – "Finde die 10 Fehler in GTA 6 🔍🐗 Nur Profis finden alle! (Teil 5) #shorts" | 94c08b93-d64f-4f83-a96d-5c3378f8f6f1 | 16e13d2a | – |
+
+# 02.01. 18:55 TR – veröffentlicht 02.01.2027 (rev 677cd266); Limit heute 3/3, nächster Upload ab 03.01. 11:00 TR
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fehlersuche Teil 6 Schrottplatz (queue/99zzzif-fehlersuche-06-schrottplatz-reel) – "Finde die 10 Fehler in GTA 6 🔍🚗 Schrottplatz-Edition! (Teil 6) #shorts" | 59ccba13-3ada-49f2-8edf-a75f97db2e14 | 677cd266 | 02.01. 16:10 UTC |

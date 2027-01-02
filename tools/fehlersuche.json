@@ -1458,5 +1458,177 @@
     "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
    ]
   ]
+ },
+ "ricardo": {
+  "hook": "FIND 10 DIFFERENCES",
+  "question": "How many did you find?",
+  "subs_y": 1690,
+  "folder": "99zzzm-fehlersuche-10-ricardo-reel",
+  "photo": "assets/gtadb/L3408_ricardos_auto.jpg",
+  "crop": [
+   0,
+   200,
+   3840,
+   2120
+  ],
+  "diffs": [
+   {
+    "op": "hue",
+    "box": [
+     70,
+     1390,
+     600,
+     1760
+    ],
+    "shift": 0.6,
+    "sat_min": 0.35,
+    "only_red": true
+   },
+   {
+    "op": "clone",
+    "box": [
+     628,
+     1350,
+     734,
+     1416
+    ],
+    "dx": 0,
+    "dy": -72,
+    "feather": 8
+   },
+   {
+    "op": "clone",
+    "box": [
+     1010,
+     1016,
+     1100,
+     1085
+    ],
+    "dx": -100,
+    "dy": 0,
+    "feather": 8
+   },
+   {
+    "op": "clone",
+    "box": [
+     3284,
+     1070,
+     3392,
+     1236
+    ],
+    "dx": -84,
+    "dy": 0,
+    "feather": 10
+   },
+   {
+    "op": "clone",
+    "box": [
+     2620,
+     1650,
+     2990,
+     1730
+    ],
+    "dx": 0,
+    "dy": 80,
+    "feather": 12
+   },
+   {
+    "op": "tint",
+    "box": [
+     3105,
+     1236,
+     3730,
+     1600
+    ],
+    "rgb": [
+     60,
+     200,
+     90
+    ],
+    "a": 0.75,
+    "only_gray": true,
+    "val_min": 0.42,
+    "sat_max": 0.36
+   },
+   {
+    "op": "hue",
+    "box": [
+     3076,
+     480,
+     3544,
+     684
+    ],
+    "shift": 0.5,
+    "sat_min": 0.5
+   },
+   {
+    "op": "hue",
+    "box": [
+     1920,
+     1270,
+     2020,
+     1430
+    ],
+    "shift": 0.5,
+    "sat_min": 0.3
+   },
+   {
+    "op": "clone",
+    "box": [
+     96,
+     1852,
+     396,
+     1944
+    ],
+    "dx": 300,
+    "dy": 0,
+    "feather": 8
+   },
+   {
+    "op": "clone",
+    "box": [
+     1350,
+     1550,
+     1530,
+     1602
+    ],
+    "dx": 220,
+    "dy": 0,
+    "feather": 10
+   }
+  ],
+  "dur": 29.6,
+  "count_start": 5.0,
+  "count_end": 20.0,
+  "reveal_start": 20.0,
+  "end_start": 25.4,
+  "voice_file": "audio/voice/fehlersuche10_nicole.wav",
+  "subs": [
+   [
+    0.3,
+    4.33,
+    "Teil 10. Finde alle 10 Fehler. Schaffst du das?"
+   ],
+   [
+    4.6,
+    6.29,
+    "15 Sekunden. Los!"
+   ],
+   [
+    15.0,
+    16.24,
+    "Noch 5 Sekunden!"
+   ],
+   [
+    20.0,
+    21.79,
+    "Zeit um! Hier sind alle 10."
+   ],
+   [
+    25.6,
+    28.29,
+    "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
+   ]
+  ]
  }
 }
