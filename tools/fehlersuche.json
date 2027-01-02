@@ -1289,5 +1289,174 @@
     "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
    ]
   ]
+ },
+ "kirche": {
+  "hook": "FIND 10 DIFFERENCES",
+  "question": "How many did you find?",
+  "subs_y": 1690,
+  "folder": "99zzzl-fehlersuche-09-kirche-grayson-reel",
+  "photo": "assets/gtadb/L3808_kirche_grayson.jpg",
+  "crop": [
+   0,
+   200,
+   3840,
+   2120
+  ],
+  "diffs": [
+   {
+    "op": "clone",
+    "box": [
+     1178,
+     420,
+     1256,
+     506
+    ],
+    "dx": -85,
+    "dy": 0,
+    "feather": 6
+   },
+   {
+    "op": "clone",
+    "box": [
+     938,
+     1115,
+     1008,
+     1218
+    ],
+    "dx": 0,
+    "dy": 120,
+    "feather": 10
+   },
+   {
+    "op": "clone",
+    "box": [
+     1526,
+     1078,
+     1614,
+     1202
+    ],
+    "dx": 0,
+    "dy": 125,
+    "feather": 12
+   },
+   {
+    "op": "tint",
+    "box": [
+     1050,
+     950,
+     1482,
+     1022
+    ],
+    "rgb": [
+     255,
+     40,
+     30
+    ],
+    "a": 0.6
+   },
+   {
+    "op": "clone",
+    "box": [
+     1541,
+     1328,
+     1620,
+     1422
+    ],
+    "dx": 0,
+    "dy": -100,
+    "feather": 6
+   },
+   {
+    "op": "hue",
+    "box": [
+     730,
+     1890,
+     826,
+     1980
+    ],
+    "shift": 0.5,
+    "sat_min": 0.5
+   },
+   {
+    "op": "clone",
+    "box": [
+     2936,
+     1570,
+     2996,
+     1612
+    ],
+    "dx": -64,
+    "dy": 0,
+    "feather": 6
+   },
+   {
+    "op": "hue",
+    "box": [
+     3058,
+     1488,
+     3142,
+     1604
+    ],
+    "shift": 0.5,
+    "sat_min": 0.3
+   },
+   {
+    "op": "clone",
+    "box": [
+     2938,
+     512,
+     3046,
+     682
+    ],
+    "dx": -112,
+    "dy": 0,
+    "feather": 10
+   },
+   {
+    "op": "clone",
+    "box": [
+     2958,
+     412,
+     3012,
+     462
+    ],
+    "dx": -50,
+    "dy": 0,
+    "feather": 6
+   }
+  ],
+  "dur": 29.6,
+  "count_start": 5.0,
+  "count_end": 20.0,
+  "reveal_start": 20.0,
+  "end_start": 25.4,
+  "voice_file": "audio/voice/fehlersuche09_nicole.wav",
+  "subs": [
+   [
+    0.3,
+    4.48,
+    "Teil 9. Finde alle 10 Fehler. Schaffst du das?"
+   ],
+   [
+    4.6,
+    6.29,
+    "15 Sekunden. Los!"
+   ],
+   [
+    15.0,
+    16.24,
+    "Noch 5 Sekunden!"
+   ],
+   [
+    20.0,
+    21.79,
+    "Zeit um! Hier sind alle 10."
+   ],
+   [
+    25.6,
+    28.14,
+    "Wie viele hast du? Schreib deine Zahl in die Kommentare!"
+   ]
+  ]
  }
 }

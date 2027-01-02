@@ -772,7 +772,12 @@ YouTube (23.11. online): Bigfoot v2 https://www.youtube.com/watch?v=X-lBHAI9oXw 
 |---|---|---|---|
 | Fehlersuche Teil 3 Splatter-Haus (queue/99zzzic-fehlersuche-03-splatter-haus-reel) – "Finde die 10 Fehler in GTA 6 🔍🎨 Schaffst du alle? (Teil 3) #shorts" | 3ab12018-1e20-4270-9468-cec009e1ced7 | e111f4da | – |
 
-# 01.01. 10:55 TR – Entwurf (wartet auf Veröffentlichung, Ja liegt vor)
+# 01.01. 10:55 TR – veröffentlicht 02.01.2027 (rev a23dba46)
 | Teil | postId | revision | geplant |
 |---|---|---|---|
 | Fehlersuche Teil 4 Apfelfarm (queue/99zzzid-fehlersuche-04-apfelfarm-reel) – "Finde die 10 Fehler in GTA 6 🔍🍎 Schaffst du alle? (Teil 4) #shorts" | 3df63e6a-c0f4-4c29-8b1d-c28b4c8036ac | 82ece468 (01.01. 18:50 Veröffentlichung versucht: Limit 3/3, ab 02.01. 11:00 TR) | – |
+
+# 02.01. 10:55 TR – veröffentlicht 02.01.2027 (rev 529facae); Limit heute 2/3, Reset 03.01. 11:00 TR
+| Teil | postId | revision | geplant |
+|---|---|---|---|
+| Fehlersuche Teil 5 Hog Stars (queue/99zzzie-fehlersuche-05-hogstars-reel) – "Finde die 10 Fehler in GTA 6 🔍🐗 Nur Profis finden alle! (Teil 5) #shorts" | 94c08b93-d64f-4f83-a96d-5c3378f8f6f1 | 16e13d2a | – |
